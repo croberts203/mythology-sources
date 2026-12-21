@@ -56,7 +56,25 @@ input.search{width:100%;max-width:28rem;padding:.65rem .9rem;border:1px solid va
 .tl .y{position:absolute;left:-6.3rem;width:5.3rem;text-align:right;top:.4rem;font:600 .8rem var(--sans);color:var(--muted)}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .legend{display:flex;gap:.5rem;flex-wrap:wrap;margin:.5rem 0 1.2rem}
-footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+.oracle-btn{position:fixed;right:18px;bottom:18px;z-index:50;display:flex;align-items:center;gap:.5rem;background:var(--accent);color:var(--bg);border:0;border-radius:999px;padding:.75rem 1.1rem;font:600 .95rem var(--sans);box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer}
+.oracle-btn svg{width:22px;height:22px}
+.oracle{position:fixed;right:18px;bottom:18px;z-index:60;width:min(420px,calc(100vw - 24px));height:min(620px,calc(100vh - 36px));background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.3);display:none;flex-direction:column;overflow:hidden}
+.oracle.open{display:flex}
+.oracle header{display:flex;align-items:center;justify-content:space-between;padding:.8rem 1rem;background:var(--accent);color:var(--bg)}
+.oracle header b{font:700 1.1rem var(--serif)}.oracle header button{background:none;border:0;color:inherit;font-size:1.4rem;cursor:pointer;min-width:44px;min-height:44px}
+.oracle .log{flex:1;overflow-y:auto;padding:1rem;display:flex;flex-direction:column;gap:.7rem}
+.oracle .m{padding:.6rem .8rem;border-radius:12px;font-size:.95rem;max-width:92%}
+.oracle .me{align-self:flex-end;background:var(--accent);color:var(--bg)}
+.oracle .bot{align-self:flex-start;background:var(--bg);border:1px solid var(--line)}
+.oracle .bot p{margin:.3rem 0}.oracle .bot ul{margin:.3rem 0;padding-left:1.2rem}
+.oracle .cite{border:0;background:var(--accent2);color:#fff;border-radius:6px;font:600 .72rem var(--sans);padding:0 .35rem;margin:0 1px;cursor:pointer;vertical-align:1px}
+.oracle .src{font-size:.82rem;color:var(--muted);margin-top:.4rem}.oracle .src a{display:block}
+.oracle form{display:flex;gap:.4rem;padding:.7rem;border-top:1px solid var(--line)}
+.oracle textarea{flex:1;resize:none;font:16px var(--sans);padding:.55rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg)}
+.oracle form button{background:var(--accent);color:var(--bg);border:0;border-radius:10px;padding:0 1rem;font-weight:600;min-height:44px;cursor:pointer}
+.oracle .ex{display:flex;flex-wrap:wrap;gap:.35rem}.oracle .ex button{border:1px solid var(--line);background:none;color:var(--fg);border-radius:999px;padding:.3rem .7rem;font-size:.82rem;cursor:pointer;text-align:left}
+.oracle .note{font-size:.75rem;color:var(--muted);padding:0 1rem .6rem}
+footer{padding:2rem 0 6rem;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
 .back{font-size:.9rem;color:var(--muted)}
 @media(max-width:820px){.grid,.cols{grid-template-columns:1fr}dl.f{grid-template-columns:1fr}dl.f dt{padding-top:.6rem}}
 </style>
@@ -76,6 +94,13 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);f
   <p>Dates are scholarly estimates and are often debated. Views summarised here come from academic historians and their published work; follow the scholars named to check them.</p>
 </footer>
 </div>
+<button class="oracle-btn" id="oracleBtn" aria-label="Ask the Oracle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3.2"/></svg>Ask the Oracle</button>
+<div class="oracle" id="oracle" role="dialog" aria-label="Ask the Oracle">
+  <header><b>Ask the Oracle</b><button id="oracleX" aria-label="Close">×</button></header>
+  <div class="log" id="oracleLog"></div>
+  <form id="oracleForm"><textarea id="oracleQ" rows="2" placeholder="Ask about any myth, document or parallel…"></textarea><button>Ask</button></form>
+  <div class="note">AI answers (Claude) can contain mistakes — check the linked entries. Questions are not stored.</div>
+</div>
 <script>/*DATA*/</script>
 <script>
 const $=s=>document.querySelector(s);
@@ -93,7 +118,7 @@ const views={
  home(){return `<section><span class="k">A sister site of Bible Sources and Quran Sources</span>
   <h1>The world's myths, in their oldest documents.</h1>
   <p class="lede">For each mythology: which documents actually survive, how old they are, where they were found, what was happening when they were written, and what academic scholars say — including where they agree, where they argue, and where they parallel the Bible and the Qur'an.</p>
-  <div class="actions"><a class="cta" href="#traditions">Browse the mythologies</a><a class="cta ghost" href="#parallels">See the Bible & Qur'an parallels</a><a class="cta ghost" href="#timeline">Timeline</a></div>
+  <div class="actions"><a class="cta" href="#traditions">Browse the mythologies</a><a class="cta ghost" href="#parallels">See the Bible & Qur'an parallels</a><a class="cta ghost" href="#timeline">Timeline</a><a class="cta ghost" href="#" data-ask="">Ask the Oracle</a></div>
   <div class="stats"><div><b>${MS.traditions.length}</b>mythologies</div><div><b>${MS.texts.length}</b>key documents</div><div><b>${MS.parallels.length}</b>parallels assessed</div></div></section>
   <section><h2>Start with a mythology</h2><p class="sub">Each one explains where our knowledge comes from and the main problem with the evidence.</p>
   <div class="grid">${MS.traditions.map(t=>`<a class="card" href="#t-${t.id}"><span class="k">${esc(t.span)}</span><h3>${esc(t.name)}</h3><p>${esc(t.region)}</p></a>`).join("")}</div></section>
@@ -117,6 +142,7 @@ const views={
   return `<section><a class="back" href="#t-${t.t}">← ${esc(T(t.t).name)}</a><span class="k" style="display:block;margin-top:1rem">${esc(T(t.t).name)}</span><h1>${esc(t.name)}</h1>${flagP(t)}
   <dl class="f"><dt>Date</dt><dd>${esc(t.date)}</dd><dt>Oldest copy & where found</dt><dd>${esc(t.copy)}</dd><dt>Language</dt><dd>${esc(t.lang)}</dd>
   <dt>What it says</dt><dd>${esc(t.what)}</dd><dt>Historical setting</dt><dd>${esc(t.context)}</dd><dt>What scholars say</dt><dd>${esc(t.scholars)}</dd>
+  <dt>Ask</dt><dd><a href="#" data-ask="${esc("Tell me more about "+t.name+": how reliable is the evidence and what do scholars debate?")}">Ask the Oracle about this ›</a></dd>
   <dt>Scholars to read</dt><dd>${esc(t.who)} — <a href="#scholars">full reading list</a></dd>
   ${t.flag?"":`<dt>Read it</dt><dd>${T(t.t).read.map(r=>`<a href="${r[1]}" target="_blank" rel="noopener">${esc(r[0])}</a>`).join("<br>")}</dd>`}</dl>
   ${ps.length?`<h2 style="margin-top:2rem">Parallels</h2><div class="grid">${ps.map(parCard).join("")}</div>`:""}</section>`},
@@ -129,7 +155,7 @@ const views={
   return `<section><a class="back" href="#parallels">← All parallels</a><h1 style="margin-top:1rem">${esc(p.title)}</h1>${pill(p.v)}
   <dl class="f" style="margin-top:1.3rem"><dt>Bible</dt><dd>${esc(p.bible)}${p.bible!=="—"?` · <a href="https://biblestruth.com/">read on Bible Sources</a>`:""}</dd>
   <dt>Qur'an</dt><dd>${esc(p.quran)}${p.quran!=="—"?` · <a href="https://quransources.com/">read on Quran Sources</a>`:""}</dd>
-  <dt>What is the same</dt><dd>${esc(p.same)}</dd><dt>What is different</dt><dd>${esc(p.diff)}</dd><dt>What scholars conclude</dt><dd>${esc(p.view)}</dd></dl>
+  <dt>What is the same</dt><dd>${esc(p.same)}</dd><dt>What is different</dt><dd>${esc(p.diff)}</dd><dt>What scholars conclude</dt><dd>${esc(p.view)}</dd><dt>Ask</dt><dd><a href="#" data-ask="${esc("Explain the parallel: "+p.title+". What is the strongest evidence on each side?")}">Ask the Oracle about this ›</a></dd></dl>
   ${p.texts.length?`<h2 style="margin-top:2rem">The documents</h2><div class="list">${p.texts.map(X).map(textCard).join("")}</div>`:""}</section>`},
  timeline(){const l=[...MS.texts].sort((a,b)=>a.yr-b.yr);
   return `<section><h1>Timeline</h1><p class="sub">Each document placed at its approximate date of composition or oldest copy. Many dates are ranges; see each entry.</p>
@@ -151,6 +177,50 @@ function render(){const h=location.hash.replace(/^#\/?/,"");const i=h.search(/[-
   window.scrollTo(0,0)}
 function bind(){const q=$("#q");if(q&&!q.oninput)q.oninput=()=>{const p=q.selectionStart;$("#app").innerHTML=views.texts(q.value);bind();const n=$("#q");n.focus();n.setSelectionRange(p,p)};
   document.querySelectorAll("[data-tr]").forEach(c=>c.onclick=e=>{e.preventDefault();state.trad=c.dataset.tr;$("#app").innerHTML=views.texts($("#q").value);bind()})}
+// ---------------- Ask the Oracle (AI guide) ----------------
+const ORACLE_URL="https://rkxzfzzjzrnkiyopbdke.supabase.co/functions/v1/ask-myth";
+let OIDX=null;const ohist=[];
+const otok=s=>(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").match(/[a-z0-9]+/g)?.filter(w=>w.length>2&&!OSTOP.has(w))||[];
+const OSTOP=new Set("the and for with what who why how does did was were are this that from about into than then there their they them his her its myth myths mythology story stories tell explain".split(" "));
+function oIndex(){if(OIDX)return OIDX;OIDX=[];
+ for(const t of MS.traditions)OIDX.push({kind:"Mythology",title:t.name,href:"#t-"+t.id,text:[t.region,t.span,t.intro,t.evidence,t.caveat].join(" ")});
+ for(const t of MS.texts)OIDX.push({kind:"Document",title:t.name,href:"#text-"+t.id,text:[T(t.t).name,t.date,t.copy,t.lang,t.what,t.context,t.scholars,"Scholars: "+t.who,t.flag?"Rated: "+MS.verdicts[t.flag].label:""].join(" ")});
+ for(const p of MS.parallels)OIDX.push({kind:"Parallel",title:p.title,href:"#parallel-"+p.id,text:["Verdict: "+MS.verdicts[p.v].label,"Bible: "+p.bible,"Quran: "+p.quran,"Same: "+p.same,"Different: "+p.diff,"Scholars: "+p.view].join(" ")});
+ for(const d of OIDX){d.tf=new Map();for(const w of otok(d.title+" "+d.title+" "+d.text))d.tf.set(w,(d.tf.get(w)||0)+1)}
+ return OIDX}
+function oSearch(q,k=8){const ws=[...new Set(otok(q))];const D=oIndex();
+ return D.map(d=>{let s=0;for(const w of ws){const f=d.tf.get(w)||[...d.tf.keys()].filter(x=>x.startsWith(w)||w.startsWith(x)&&x.length>3).reduce((a,x)=>a+d.tf.get(x),0);if(f)s+=1+Math.log(1+f);if(d.title.toLowerCase().includes(w))s+=2}return[s,d]}).filter(x=>x[0]>1).sort((a,b)=>b[0]-a[0]).slice(0,k).map(x=>x[1])}
+function oMd(text,docs){const wrap=document.createElement("div");
+ const inl=t=>esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\[(\d+)\]/g,(m,n)=>docs[n-1]?`<button class="cite" data-h="${docs[n-1].href}" title="${esc(docs[n-1].title)}">${n}</button>`:m);
+ for(const bl of text.split(/\n{2,}/)){const lines=bl.split("\n").filter(l=>l.trim());if(!lines.length)continue;
+  if(lines.every(l=>/^\s*([-*]|\d+\.)\s/.test(l))){wrap.insertAdjacentHTML("beforeend","<ul>"+lines.map(l=>"<li>"+inl(l.replace(/^\s*([-*]|\d+\.)\s+/,""))+"</li>").join("")+"</ul>")}
+  else wrap.insertAdjacentHTML("beforeend","<p>"+inl(lines.join(" ").replace(/^#+\s*/,""))+"</p>")}
+ wrap.querySelectorAll(".cite").forEach(b=>b.onclick=()=>{location.hash=b.dataset.h});return wrap}
+function oSources(docs){if(!docs.length)return null;const d=document.createElement("div");d.className="src";d.innerHTML="From this site:"+docs.map((x,i)=>`<a href="${x.href}">${i+1}. ${esc(x.title)} <span>(${x.kind})</span></a>`).join("");return d}
+async function oAsk(q){const log=$("#oracleLog");const me=document.createElement("div");me.className="m me";me.textContent=q;
+ const bot=document.createElement("div");bot.className="m bot";bot.innerHTML="<p>Consulting the sources…</p>";log.append(me,bot);bot.scrollIntoView({block:"end"});
+ const docs=oSearch(q);const ctx="LIBRARY ENTRIES:\n"+(docs.map((d,i)=>`[${i+1}] ${d.kind}: ${d.title}\n${d.text.slice(0,1500)}`).join("\n\n")||"(none matched)");
+ const msgs=[...ohist.slice(-6),{role:"user",content:ctx+"\n\nQUESTION: "+q}];let out="";const draw=()=>{bot.replaceChildren(oMd(out||"…",docs));const s=oSources(docs);if(s)bot.append(s)};
+ const btn=$("#oracleForm button");btn.disabled=true;
+ try{const r=await fetch(ORACLE_URL,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({messages:msgs,max_tokens:1500})});
+  if(!r.ok){const er=new Error(r.status===429?await r.text():"unavailable");er.limit=r.status===429;throw er}
+  const rd=r.body.getReader(),dec=new TextDecoder();let buf="",last=0;
+  for(;;){const{value,done}=await rd.read();if(done)break;buf+=dec.decode(value,{stream:true});let i;
+   while((i=buf.indexOf("\n"))>=0){const line=buf.slice(0,i).trim();buf=buf.slice(i+1);if(!line.startsWith("data:"))continue;try{const ev=JSON.parse(line.slice(5));if(ev.type==="content_block_delta"&&ev.delta?.text)out+=ev.delta.text}catch{}}
+   if(Date.now()-last>120){draw();last=Date.now()}}
+  draw();ohist.push({role:"user",content:ctx+"\n\nQUESTION: "+q},{role:"assistant",content:out})}
+ catch(e){bot.innerHTML="<p>"+esc(e.limit?e.message:"The Oracle can't answer right now.")+" Here is what the site has on this:</p>";const s=oSources(docs);if(s)bot.append(s);else bot.insertAdjacentHTML("beforeend","<p>No matching entries — try the Documents search.</p>")}
+ finally{btn.disabled=false}}
+function oOpen(q){const o=$("#oracle");o.classList.add("open");$("#oracleBtn").style.display="none";
+ const log=$("#oracleLog");if(!log.children.length){const w=document.createElement("div");w.className="m bot";
+  w.innerHTML="<p>Ask me about any myth, its oldest documents, or how it compares with the Bible and the Qur'an. I answer from this site's entries and academic scholarship, and link what I use.</p>";
+  const ex=document.createElement("div");ex.className="ex";["How old is the oldest flood story?","Was Jesus copied from Horus or Mithras?","Where does Leviathan come from?","What is the Book of Enoch?","Is the Kalevala ancient?"].forEach(t=>{const b=document.createElement("button");b.type="button";b.textContent=t;b.onclick=()=>oAsk(t);ex.append(b)});w.append(ex);log.append(w)}
+ if(q)oAsk(q);else $("#oracleQ").focus()}
+$("#oracleBtn").onclick=()=>oOpen();
+$("#oracleX").onclick=()=>{$("#oracle").classList.remove("open");$("#oracleBtn").style.display=""};
+$("#oracleForm").onsubmit=e=>{e.preventDefault();const q=$("#oracleQ").value.trim();if(!q)return;$("#oracleQ").value="";oAsk(q)};
+$("#oracleQ").onkeydown=e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();$("#oracleForm").requestSubmit()}};
+document.addEventListener("click",e=>{const a=e.target.closest("[data-ask]");if(a){e.preventDefault();oOpen(a.dataset.ask)}});
 addEventListener("hashchange",render);render();
 </script>
 </body>
