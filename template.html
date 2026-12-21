@@ -56,6 +56,16 @@ input.search{width:100%;max-width:28rem;padding:.65rem .9rem;border:1px solid va
 .tl .y{position:absolute;left:-6.3rem;width:5.3rem;text-align:right;top:.4rem;font:600 .8rem var(--sans);color:var(--muted)}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .legend{display:flex;gap:.5rem;flex-wrap:wrap;margin:.5rem 0 1.2rem}
+.fact-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:1.5rem 0}
+.fact-row div{border-top:3px solid var(--accent2);padding-top:.5rem}.fact-row b{font:700 1.5rem var(--serif);display:block}
+.tl2 .row{display:grid;grid-template-columns:12rem minmax(0,1fr);gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.tl2 .when{font:600 .82rem var(--sans);color:var(--accent2)}
+.tabs12{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.tabs12 .card h3 span{display:inline-block;min-width:2.4rem;color:var(--accent2)}
+.cmp{overflow-x:auto}.cmp table{border-collapse:collapse;width:100%;font-size:.92rem;min-width:760px}
+.cmp th,.cmp td{border-bottom:1px solid var(--line);padding:.55rem .6rem;text-align:left;vertical-align:top}
+.cmp th{font:600 .8rem var(--sans);color:var(--muted)}.cmp td:first-child{font-weight:600;color:var(--muted);font-size:.85rem}
+@media(max-width:820px){.fact-row{grid-template-columns:repeat(2,minmax(0,1fr))}.tl2 .row{grid-template-columns:1fr}.tabs12{grid-template-columns:1fr}}
 .oracle-btn{position:fixed;right:18px;bottom:18px;z-index:50;display:flex;align-items:center;gap:.5rem;background:var(--accent);color:var(--bg);border:0;border-radius:999px;padding:.75rem 1.1rem;font:600 .95rem var(--sans);box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer}
 .oracle-btn svg{width:22px;height:22px}
 .oracle{position:fixed;right:18px;bottom:18px;z-index:60;width:min(420px,calc(100vw - 24px));height:min(620px,calc(100vh - 36px));background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.3);display:none;flex-direction:column;overflow:hidden}
@@ -84,7 +94,7 @@ footer{padding:2rem 0 6rem;border-top:1px solid var(--line);color:var(--muted);f
 <header class="site">
   <a class="logo" href="#home"><svg viewBox="0 0 512 512"><rect width="512" height="512" rx="96" fill="#2f3b52"/><circle cx="256" cy="256" r="176" fill="none" stroke="#e0b07c" stroke-width="18"/><path d="M146 206 256 140 366 206Z" fill="#fbfaf7"/><rect x="150" y="214" width="212" height="18" fill="#fbfaf7"/><rect x="166" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="215" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="271" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="320" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="140" y="356" width="232" height="20" fill="#e0b07c"/></svg> Mythology Sources</a>
   <nav class="tabs" id="nav">
-    <a href="#traditions">Mythologies</a><a href="#texts">Documents</a><a href="#parallels">Parallels</a><a href="#timeline">Timeline</a><a href="#scholars">Scholars</a><a href="#method">How we work</a>
+    <a href="#traditions">Mythologies</a><a href="#texts">Documents</a><a href="#features">Deep dives</a><a href="#parallels">Parallels</a><a href="#timeline">Timeline</a><a href="#scholars">Scholars</a><a href="#method">How we work</a>
   </nav>
 </header>
 <main id="app"></main>
@@ -120,6 +130,7 @@ const views={
   <p class="lede">For each mythology: which documents actually survive, how old they are, where they were found, what was happening when they were written, and what academic scholars say — including where they agree, where they argue, and where they parallel the Bible and the Qur'an.</p>
   <div class="actions"><a class="cta" href="#traditions">Browse the mythologies</a><a class="cta ghost" href="#parallels">See the Bible & Qur'an parallels</a><a class="cta ghost" href="#timeline">Timeline</a><a class="cta ghost" href="#" data-ask="">Ask the Oracle</a></div>
   <div class="stats"><div><b>${MS.traditions.length}</b>mythologies</div><div><b>${MS.texts.length}</b>key documents</div><div><b>${MS.parallels.length}</b>parallels assessed</div></div></section>
+  ${(MS.features||[]).length?`<section><h2>Deep dives</h2><div class="grid">${MS.features.map(f=>`<a class="card" href="#feature-${f.id}"><span class="k">${esc(f.kicker)}</span><h3>${esc(f.title)}</h3><p>${esc(f.lede.slice(0,140))}…</p></a>`).join("")}</div></section>`:""}
   <section><h2>Start with a mythology</h2><p class="sub">Each one explains where our knowledge comes from and the main problem with the evidence.</p>
   <div class="grid">${MS.traditions.map(t=>`<a class="card" href="#t-${t.id}"><span class="k">${esc(t.span)}</span><h3>${esc(t.name)}</h3><p>${esc(t.region)}</p></a>`).join("")}</div></section>
   <section><h2>Strongest links to the Bible and Qur'an</h2><p class="sub">Rated by how strongly scholars think one text drew on another.</p>
@@ -130,7 +141,7 @@ const views={
   return `<section><a class="back" href="#traditions">← All mythologies</a><span class="k" style="display:block;margin-top:1rem">${esc(t.region)} · ${esc(t.span)}</span><h1>${esc(t.name)}</h1><p class="lede">${esc(t.intro)}</p>
   <dl class="f"><dt>Where the evidence comes from</dt><dd>${esc(t.evidence)}</dd><dt>Problem with the evidence</dt><dd>${esc(t.caveat)}</dd>
   <dt>Read the texts</dt><dd>${t.read.map(r=>`<a href="${r[1]}" target="_blank" rel="noopener">${esc(r[0])}</a>`).join("<br>")}</dd></dl></section>
-  <section><h2>Key documents</h2><div class="list">${ts.map(textCard).join("")}</div></section>
+  ${(MS.features||[]).filter(f=>f.t===id).map(f=>`<div class="note"><b>Deep dive:</b> <a href="#feature-${f.id}">${esc(f.title)}</a></div>`).join("")}<section><h2>Key documents</h2><div class="list">${ts.map(textCard).join("")}</div></section>
   ${ps.length?`<section><h2>Parallels</h2><div class="grid">${ps.map(parCard).join("")}</div></section>`:""}`},
  texts(q){const f=(q||"").toLowerCase();const trad=state.trad;
   const list=MS.texts.filter(t=>(!trad||t.t===trad)&&(!f||[t.name,t.what,t.context,t.scholars,t.who,T(t.t).name].join(" ").toLowerCase().includes(f))).sort((a,b)=>a.yr-b.yr);
@@ -140,12 +151,26 @@ const views={
   <div class="list" id="res">${list.map(textCard).join("")||"<p>No matches.</p>"}</div></section>`},
  text(id){const t=X(id);if(!t)return views.texts();const ps=MS.parallels.filter(p=>p.texts.includes(id));
   return `<section><a class="back" href="#t-${t.t}">← ${esc(T(t.t).name)}</a><span class="k" style="display:block;margin-top:1rem">${esc(T(t.t).name)}</span><h1>${esc(t.name)}</h1>${flagP(t)}
-  <dl class="f"><dt>Date</dt><dd>${esc(t.date)}</dd><dt>Oldest copy & where found</dt><dd>${esc(t.copy)}</dd><dt>Language</dt><dd>${esc(t.lang)}</dd>
+  <dl class="f">${(MS.features||[]).filter(f=>f.id===id||f.sections.some(x=>(x.items||[]).some(i=>i[3]===id))).map(f=>`<dt>Deep dive</dt><dd><a href="#feature-${f.id}">${esc(f.title)} ›</a></dd>`).join("")}<dt>Date</dt><dd>${esc(t.date)}</dd><dt>Oldest copy & where found</dt><dd>${esc(t.copy)}</dd><dt>Language</dt><dd>${esc(t.lang)}</dd>
   <dt>What it says</dt><dd>${esc(t.what)}</dd><dt>Historical setting</dt><dd>${esc(t.context)}</dd><dt>What scholars say</dt><dd>${esc(t.scholars)}</dd>
   <dt>Ask</dt><dd><a href="#" data-ask="${esc("Tell me more about "+t.name+": how reliable is the evidence and what do scholars debate?")}">Ask the Oracle about this ›</a></dd>
   <dt>Scholars to read</dt><dd>${esc(t.who)} — <a href="#scholars">full reading list</a></dd>
   ${t.flag?"":`<dt>Read it</dt><dd>${T(t.t).read.map(r=>`<a href="${r[1]}" target="_blank" rel="noopener">${esc(r[0])}</a>`).join("<br>")}</dd>`}</dl>
   ${ps.length?`<h2 style="margin-top:2rem">Parallels</h2><div class="grid">${ps.map(parCard).join("")}</div>`:""}</section>`},
+ features(){const F=MS.features||[];return `<section><h1>Deep dives</h1><p class="sub">One story at a time, told in full: every version, where each copy was found, and how it echoes in later texts.</p>
+  <div class="grid">${F.map(f=>`<a class="card" href="#feature-${f.id}"><span class="k">${esc(f.kicker)}</span><h3>${esc(f.title)}</h3><p>${esc(f.lede.slice(0,180))}…</p></a>`).join("")}</div></section>`},
+ feature(id){const f=(MS.features||[]).find(x=>x.id===id);if(!f)return views.features();
+  const sec=x=>{
+   if(x.type==="timeline")return `<div class="tl2">${x.items.map(i=>`<div class="row"><div class="when">${esc(i[0])}</div><div><b>${esc(i[1])}</b><p style="margin:.3rem 0;color:var(--muted)">${esc(i[2])}</p>${i[3]&&X(i[3])?`<a class="back" href="#text-${i[3]}">Document entry ›</a>`:""}</div></div>`).join("")}</div>`;
+   if(x.type==="tablets")return `<div class="tabs12">${x.items.map(i=>`<div class="card"><h3><span>${esc(i[0])}</span>${esc(i[1])}</h3><p>${esc(i[2])}</p></div>`).join("")}</div>`;
+   if(x.type==="table")return `<div class="cmp"><table><thead><tr>${x.cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${x.note?`<div class="note">${esc(x.note)}</div>`:""}`;
+   if(x.type==="echoes")return `<div class="list">${x.items.map(i=>`<div class="card">${pill(i[0])}<h3 style="margin-top:.5rem">${esc(i[1])}</h3><p>${esc(i[2])}</p>${i[3]&&MS.parallels.find(p=>p.id===i[3])?`<a class="back" href="#parallel-${i[3]}">See the parallel ›</a>`:i[3]&&X(i[3])?`<a class="back" href="#text-${i[3]}">See the document ›</a>`:""}</div>`).join("")}</div>`;
+   return x.paras.map(p=>`<p style="max-width:46em">${esc(p)}</p>`).join("")};
+  return `<section><a class="back" href="#features">← Deep dives</a><span class="k" style="display:block;margin-top:1rem">${esc(f.kicker)}</span><h1>${esc(f.title)}</h1><p class="lede">${esc(f.lede)}</p>
+  <div class="fact-row">${f.facts.map(x=>`<div><b>${esc(x[0])}</b>${esc(x[1])}</div>`).join("")}</div>
+  <div class="actions"><a class="cta ghost" href="#" data-ask="${esc("Tell me more about "+f.title.split(":")[0]+": what do scholars still debate?")}">Ask the Oracle about this</a><a class="cta ghost" href="#t-${f.t}">${esc(T(f.t).name)} mythology</a></div></section>
+  ${f.sections.map(x=>`<section><h2>${esc(x.h)}</h2>${sec(x)}</section>`).join("")}
+  <section><h2>Read more</h2><div class="cols"><div class="card"><span class="k">Scholars and books</span>${f.reading.map(r=>`<p><b style="color:var(--fg)">${esc(r[0])}</b> — ${esc(r[1])}</p>`).join("")}</div><div class="card"><span class="k">Read the texts</span>${f.read.map(r=>`<p><a href="${r[1]}" target="_blank" rel="noopener">${esc(r[0])}</a></p>`).join("")}</div></div></section>`},
  parallels(){const order=["strong","history","shared","debated","independent","unsupported","forgery"];
   return `<section><h1>Parallels with the Bible and the Qur'an</h1><p class="sub">Where a myth and a scripture share a story or wording, and how strongly scholars think one depended on the other. The verdict is about literary connection only — not about whether either is true.</p>
   <div class="legend">${order.map(pill).join("")}</div>
@@ -172,7 +197,7 @@ const views={
 };
 const state={trad:""};
 function render(){const h=location.hash.replace(/^#\/?/,"");const i=h.search(/[-\/]/);const r=i>0?h.slice(0,i):h,a=i>0?h.slice(i+1):"";const v=views[r]?r:"home";
-  $("#app").innerHTML=views[v](a);document.querySelectorAll("#nav a").forEach(x=>{const n=x.getAttribute("href").slice(1);x.classList.toggle("on",n===v||(n==="traditions"&&v==="t")||(n==="texts"&&v==="text")||(n==="parallels"&&v==="parallel"))});
+  $("#app").innerHTML=views[v](a);document.querySelectorAll("#nav a").forEach(x=>{const n=x.getAttribute("href").slice(1);x.classList.toggle("on",n===v||(n==="traditions"&&v==="t")||(n==="texts"&&v==="text")||(n==="parallels"&&v==="parallel")||(n==="features"&&v==="feature"))});
   if(v==="texts"){const q=$("#q");q.oninput=()=>{const p=q.selectionStart;$("#app").innerHTML=views.texts(q.value);bind();const n=$("#q");n.focus();n.setSelectionRange(p,p)};bind()}
   window.scrollTo(0,0)}
 function bind(){const q=$("#q");if(q&&!q.oninput)q.oninput=()=>{const p=q.selectionStart;$("#app").innerHTML=views.texts(q.value);bind();const n=$("#q");n.focus();n.setSelectionRange(p,p)};
@@ -185,6 +210,7 @@ const OSTOP=new Set("the and for with what who why how does did was were are thi
 function oIndex(){if(OIDX)return OIDX;OIDX=[];
  for(const t of MS.traditions)OIDX.push({kind:"Mythology",title:t.name,href:"#t-"+t.id,text:[t.region,t.span,t.intro,t.evidence,t.caveat].join(" ")});
  for(const t of MS.texts)OIDX.push({kind:"Document",title:t.name,href:"#text-"+t.id,text:[T(t.t).name,t.date,t.copy,t.lang,t.what,t.context,t.scholars,"Scholars: "+t.who,t.flag?"Rated: "+MS.verdicts[t.flag].label:""].join(" ")});
+ for(const f of MS.features||[])OIDX.push({kind:"Deep dive",title:f.title,href:"#feature-"+f.id,text:[f.lede,...f.sections.map(x=>[x.h,...(x.items||[]).map(i=>i.slice(0,3).join(" ")),...(x.rows||[]).map(r=>r.join(" ")),...(x.paras||[])].join(" "))].join(" ")});
  for(const p of MS.parallels)OIDX.push({kind:"Parallel",title:p.title,href:"#parallel-"+p.id,text:["Verdict: "+MS.verdicts[p.v].label,"Bible: "+p.bible,"Quran: "+p.quran,"Same: "+p.same,"Different: "+p.diff,"Scholars: "+p.view].join(" ")});
  for(const d of OIDX){d.tf=new Map();for(const w of otok(d.title+" "+d.title+" "+d.text))d.tf.set(w,(d.tf.get(w)||0)+1)}
  return OIDX}

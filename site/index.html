@@ -56,6 +56,16 @@ input.search{width:100%;max-width:28rem;padding:.65rem .9rem;border:1px solid va
 .tl .y{position:absolute;left:-6.3rem;width:5.3rem;text-align:right;top:.4rem;font:600 .8rem var(--sans);color:var(--muted)}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .legend{display:flex;gap:.5rem;flex-wrap:wrap;margin:.5rem 0 1.2rem}
+.fact-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:1.5rem 0}
+.fact-row div{border-top:3px solid var(--accent2);padding-top:.5rem}.fact-row b{font:700 1.5rem var(--serif);display:block}
+.tl2 .row{display:grid;grid-template-columns:12rem minmax(0,1fr);gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.tl2 .when{font:600 .82rem var(--sans);color:var(--accent2)}
+.tabs12{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.tabs12 .card h3 span{display:inline-block;min-width:2.4rem;color:var(--accent2)}
+.cmp{overflow-x:auto}.cmp table{border-collapse:collapse;width:100%;font-size:.92rem;min-width:760px}
+.cmp th,.cmp td{border-bottom:1px solid var(--line);padding:.55rem .6rem;text-align:left;vertical-align:top}
+.cmp th{font:600 .8rem var(--sans);color:var(--muted)}.cmp td:first-child{font-weight:600;color:var(--muted);font-size:.85rem}
+@media(max-width:820px){.fact-row{grid-template-columns:repeat(2,minmax(0,1fr))}.tl2 .row{grid-template-columns:1fr}.tabs12{grid-template-columns:1fr}}
 .oracle-btn{position:fixed;right:18px;bottom:18px;z-index:50;display:flex;align-items:center;gap:.5rem;background:var(--accent);color:var(--bg);border:0;border-radius:999px;padding:.75rem 1.1rem;font:600 .95rem var(--sans);box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer}
 .oracle-btn svg{width:22px;height:22px}
 .oracle{position:fixed;right:18px;bottom:18px;z-index:60;width:min(420px,calc(100vw - 24px));height:min(620px,calc(100vh - 36px));background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.3);display:none;flex-direction:column;overflow:hidden}
@@ -84,7 +94,7 @@ footer{padding:2rem 0 6rem;border-top:1px solid var(--line);color:var(--muted);f
 <header class="site">
   <a class="logo" href="#home"><svg viewBox="0 0 512 512"><rect width="512" height="512" rx="96" fill="#2f3b52"/><circle cx="256" cy="256" r="176" fill="none" stroke="#e0b07c" stroke-width="18"/><path d="M146 206 256 140 366 206Z" fill="#fbfaf7"/><rect x="150" y="214" width="212" height="18" fill="#fbfaf7"/><rect x="166" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="215" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="271" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="320" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="140" y="356" width="232" height="20" fill="#e0b07c"/></svg> Mythology Sources</a>
   <nav class="tabs" id="nav">
-    <a href="#traditions">Mythologies</a><a href="#texts">Documents</a><a href="#parallels">Parallels</a><a href="#timeline">Timeline</a><a href="#scholars">Scholars</a><a href="#method">How we work</a>
+    <a href="#traditions">Mythologies</a><a href="#texts">Documents</a><a href="#features">Deep dives</a><a href="#parallels">Parallels</a><a href="#timeline">Timeline</a><a href="#scholars">Scholars</a><a href="#method">How we work</a>
   </nav>
 </header>
 <main id="app"></main>
@@ -1515,6 +1525,67 @@ MS.scholars.push(
    ["kuʻualoha hoʻomanawanui","Voices of Fire: Reweaving the Literary Lei of Pele and Hiʻiaka (2014)"]]]
 );
 
+// Deep dive: the Epic of Gilgamesh. Rendered by the "feature" view (#feature-gilgamesh).
+MS.features = MS.features || [];
+MS.features.push({
+ id:"gilgamesh", t:"mesopotamia", title:"Gilgamesh: the story, its versions, and its echoes",
+ kicker:"Deep dive · Mesopotamian",
+ lede:"The oldest great story in the world: a king who learns he must die, a friendship that changes him, a flood survivor who has already won eternal life, and a plant of youth stolen by a snake. It was copied for 2,000 years across the Near East, forgotten for nearly 2,000 more, and rediscovered in 1872. Its flood story, its themes and even its hero's name turn up in later texts — some certainly borrowed, others only alike.",
+ facts:[["c. 2700 BCE","when a king named Gilgamesh may have ruled Uruk"],["c. 1800 BCE","oldest surviving tablets of the stories"],["12 tablets","in the 'standard' version, about 3,000 lines"],["1872","George Smith reads the flood tablet in London"]],
+ sections:[
+  {h:"The versions, oldest to latest", type:"timeline", items:[
+   ["c. 2100 BCE (composed); copies c. 1800 BCE","Five Sumerian poems","Separate stories about Bilgames: the forest monster Huwawa, the Bull of Heaven, the war with Aga of Kish, Enkidu in the netherworld, and the hero's death. Written down in Old Babylonian schools, mainly at Nippur and Ur.","bilgames"],
+   ["c. 1800–1700 BCE","Old Babylonian epic: 'Surpassing all other kings'","The first single epic, in Akkadian. Known from scattered tablets, including the Pennsylvania tablet (Enkidu's arrival), the Yale tablet (the cedar forest), and a fragment bought in Baghdad by Bruno Meissner in 1902 for the Berlin Museum, said to come from Sippar — the only copy with the tavern-keeper Siduri's advice to enjoy life.",null],
+   ["c. 1500–1200 BCE","Copies and translations abroad","Versions found at Ugarit and Emar in Syria, Hattusa in Turkey (including Hittite and Hurrian translations), and Megiddo in Israel — a tablet fragment picked up by a shepherd from the excavation dump, which clay analysis suggests was made in the region rather than imported from Mesopotamia.",null],
+   ["c. 1200–1000 BCE","The 'standard' version: 'He who saw the Deep'","An editor remembered as Sîn-lēqi-unninni reshapes the epic into 11 tablets with a new prologue and the full flood story (Tablet XI, adapted from Atrahasis); Tablet XII, a translation of part of a Sumerian poem, was attached later.","gilgamesh"],
+   ["7th century BCE","Ashurbanipal's library, Nineveh","Most of the surviving standard text comes from copies made for the Assyrian king's libraries; they were buried when Nineveh fell in 612 BCE.",null],
+   ["to c. 100 BCE","Last cuneiform copies","Scribes in Babylon and Uruk were still copying the epic in the last centuries BCE, as cuneiform writing died out.",null],
+   ["2nd century BCE – 3rd century CE","Echoes after cuneiform","Gilgamesh and Humbaba appear as wicked giants in the Book of Giants (Dead Sea Scrolls); the Roman writer Aelian (c. 200 CE) tells a garbled story of a Babylonian baby named Gilgamos saved by an eagle.","giants"],
+   ["1849–1853 and 1872","Rediscovery","Austen Henry Layard and Hormuzd Rassam excavate Nineveh and ship thousands of tablets to the British Museum; in 1872 George Smith recognises the flood story among them.",null]]},
+  {h:"The story, tablet by tablet (standard version)", type:"tablets", items:[
+   ["I","The king and the wild man","The poem opens by inviting the reader to see Uruk's walls and read the hero's story from a tablet in a box. Gilgamesh, two-thirds god and one-third man, oppresses his city. The gods create Enkidu from clay to be his match; he lives with the animals until the temple woman Shamhat seduces him, and the animals flee from him. Gilgamesh dreams of his coming friend."],
+   ["II","The fight and the friendship","Shamhat teaches Enkidu to eat bread, drink beer and wear clothes. He goes to Uruk, blocks Gilgamesh from a wedding-night custom, and they wrestle. They become friends, and Gilgamesh proposes killing Humbaba, guardian of the Cedar Forest, to win lasting fame."],
+   ["III","Setting out","The elders and Gilgamesh's mother, the goddess Ninsun, give advice; Ninsun prays to the sun god Shamash and adopts Enkidu."],
+   ["IV","Dreams on the road","On the journey Gilgamesh has a series of frightening dreams; Enkidu interprets each one as favourable."],
+   ["V","Humbaba","In the Cedar Forest they fight Humbaba with Shamash's winds. Humbaba begs for his life; Enkidu urges Gilgamesh to kill him, and Humbaba curses Enkidu. They cut cedars and float a great door back down the Euphrates. A fragment published in 2014 added a lush forest full of birds and monkeys."],
+   ["VI","Ishtar and the Bull of Heaven","The goddess Ishtar proposes marriage; Gilgamesh insults her, listing the fates of her past lovers. She complains to her father Anu and takes the Bull of Heaven to Uruk; the friends kill it, and Enkidu throws its thigh at her."],
+   ["VII","The death of Enkidu","The gods decide one of the friends must die: Enkidu. He curses Shamhat and the hunter who found him, then blesses Shamhat when Shamash reminds him of the good life she gave him. He dreams of the underworld, a house of dust, and dies after twelve days of illness."],
+   ["VIII","Mourning","Gilgamesh laments his friend at length, lets his hair grow and wears skins, and makes a funeral statue and grave goods for him."],
+   ["IX","The road to the edge of the world","Terrified of death, Gilgamesh sets out to find Utnapishtim, the man the gods made immortal. He passes the scorpion-people and runs through twelve leagues of darkness under the mountain Mashu, coming out in a garden of jewelled trees."],
+   ["X","Siduri, Urshanabi and the Waters of Death","The tavern-keeper Siduri sends him to the ferryman Urshanabi, who takes him across the Waters of Death to Utnapishtim. Utnapishtim tells him that death is the lot of all people. (In the Old Babylonian version Siduri tells him to enjoy food, clean clothes, his wife and child.)"],
+   ["XI","The flood and the plant","Utnapishtim tells how the god Ea warned him through a reed wall to build a boat before the gods' flood; how the storm raged; how he sent out a dove, a swallow and a raven; and how Enlil made him and his wife immortal. Gilgamesh fails a test to stay awake for seven days. Utnapishtim tells him of a plant called 'An old man grows young'; Gilgamesh brings it up from the deep, but a snake steals it while he bathes and sheds its skin. He returns to Uruk and shows Urshanabi its walls — the poem ends where it began."],
+   ["XII","Enkidu in the netherworld (appendix)","A translation of the second half of a Sumerian poem: Enkidu goes down to the underworld to fetch lost objects, is trapped, and his ghost tells Gilgamesh what the dead endure. It does not fit the story (Enkidu is alive again) and most scholars see it as an appendix."]]},
+  {h:"The flood, side by side", type:"table", cols:["","Atrahasis (c. 1700 BCE copy)","Gilgamesh XI (standard version)","Genesis 6–9","Qur'an (11:25–49 and others)"], rows:[
+   ["Survivor","Atrahasis","Utnapishtim","Noah","Nuh (Noah)"],
+   ["Why the flood","Humans are too noisy and numerous for the gods","The gods decide on it (no reason given); Ea later rebukes Enlil","Human wickedness and violence","The people reject Noah's warnings"],
+   ["Warning","Enki speaks to the reed wall of his house","Ea speaks to the reed wall of his house","God speaks to Noah","God reveals it to Noah, who preaches for 950 years"],
+   ["The boat","Roofed boat, sealed with bitumen","A cube about 120 cubits on each side, seven levels, sealed with bitumen","300 × 50 × 30 cubits, three decks, pitch","An ark built 'under Our eyes'"],
+   ["Who goes in","Family, animals, birds","Family, craftsmen, animals, silver and gold","Family and pairs (or sevens) of animals","Family (except an unbelieving son) and pairs"],
+   ["Length","Seven days and nights of storm","Six days and seven nights of storm","Rain 40 days; waters for 150 days","Not stated"],
+   ["Landing","(text broken)","Mount Nimush","The mountains of Ararat","Mount al-Judi"],
+   ["Birds","(text broken)","Dove, swallow, raven","Raven, then dove three times","None"],
+   ["Afterwards","Sacrifice; the gods crowd round like flies","Sacrifice; the gods crowd round like flies; Utnapishtim made immortal","Sacrifice; God smells the pleasing odour and makes a covenant","Noah is greeted with peace"]],
+   note:"The parallels between Gilgamesh XI and Genesis go down to small details — the birds and the gods (or God) smelling the sacrifice. Most scholars conclude Genesis reworked the Mesopotamian tradition; the Qur'an's account follows the biblical line and focuses on Noah's preaching."},
+  {h:"How it echoes in later stories", type:"echoes", items:[
+   ["strong","Genesis 6–9: Noah's flood","The closest parallel of all (see the table above). The Mesopotamian versions are at least a thousand years older than any copy of Genesis.","flood"],
+   ["strong","The Book of Giants (Dead Sea Scrolls)","Jewish writers of the 2nd century BCE named two wicked giants Gilgamesh and Hobabish (Humbaba) — proof the epic's characters were known in Judea.","gilgameshgiant"],
+   ["debated","Ecclesiastes 9:7–9","'Eat your bread with joy… let your garments always be white… enjoy life with the wife you love' is strikingly close to Siduri's advice in the Old Babylonian version. Scholars debate whether Ecclesiastes knew the epic or a shared wisdom saying.",null],
+   ["debated","Genesis 2–3: Eden, the snake and lost life","A snake robs Gilgamesh of the plant of youth; in Genesis a serpent's words lead to losing access to the tree of life. Enkidu's change from wild man to human through a woman, food and clothing is also compared with Adam and Eve. Similar themes; direct borrowing is not proven.","immortality"],
+   ["debated","Homer's Iliad and Odyssey","M. L. West listed many echoes: Achilles' grief for Patroclus like Gilgamesh's for Enkidu; Aphrodite, wounded, complaining to her mother as Ishtar complains to Anu; the Odyssey's wandering hero 'who saw the cities of many men'. Many classicists accept Near Eastern influence; how direct it was is debated.","succession"],
+   ["debated","The Alexander Romance and Qur'an 18:60–82","Alexander's search for the water of life, and Moses' journey to 'the meeting of the two seas' where a dead fish comes alive, are linked by many scholars (from A. J. Wensinck to Brannon Wheeler) to a chain of legends going back to Gilgamesh's quest to the 'mouth of the rivers'.","quranlegends"],
+   ["history","Aelian's 'Gilgamos' (c. 200 CE)","A Greek writer tells how a Babylonian king's grandson, Gilgamos, was thrown from a tower and caught by an eagle — a garbled memory of the name, after the epic itself had stopped being copied.",null],
+   ["independent","Every 'quest for immortality' story","From the Chinese elixir of Chang'e to modern fiction, many stories share the theme because death is universal — not because they descend from Gilgamesh.","huainanzi"]]},
+  {h:"Was Gilgamesh a real king?", type:"text", paras:[
+   "The Sumerian King List names Gilgamesh as the fifth king of Uruk after the flood, reigning 126 years. Later inscriptions credit him with building work at Nippur, and the stories make him the builder of Uruk's great walls.",
+   "No inscription of Gilgamesh himself has been found. But one of his opponents in a Sumerian poem, Enmebaragesi of Kish (father of Aga), is known from his own inscriptions, which suggests that if Gilgamesh was historical he lived around 2700 BCE. Most historians think a real early king probably lies behind the legend, but nothing in the epic can be used as history."]},
+  {h:"How it was found", type:"text", paras:[
+   "Tablets from Ashurbanipal's library were excavated at Nineveh between 1849 and 1853 and shipped to the British Museum. In 1872 George Smith, a self-taught assistant, recognised a flood story on one fragment; his lecture that December caused a sensation, and the Daily Telegraph paid for him to return to Nineveh, where he found more of it.",
+   "The 20th century added the Old Babylonian tablets (published 1902–1920), the Megiddo fragment, and the Hittite and Syrian copies. New pieces still appear: a tablet in the Sulaymaniyah Museum, published in 2014, filled gaps in Tablet V. The looted 'Gilgamesh Dream Tablet', bought for the Museum of the Bible, was seized by US authorities in 2019 and returned to Iraq in 2021. Andrew George's critical edition (2003) assembles all the evidence."]}
+ ],
+ reading:[["Andrew R. George","The Babylonian Gilgamesh Epic (2003) — the critical edition; The Epic of Gilgamesh (Penguin, 1999) — the best translation for readers"],["Jeffrey Tigay","The Evolution of the Gilgamesh Epic (1982)"],["Benjamin R. Foster","The Epic of Gilgamesh (Norton Critical Edition, 2001)"],["Stephanie Dalley","Myths from Mesopotamia (rev. 2000)"],["Sophus Helle","Gilgamesh: A New Translation of the Ancient Epic (2021)"],["M. L. West","The East Face of Helicon (1997) — Gilgamesh and Homer"],["Brannon Wheeler","\"Moses or Alexander? Early Islamic Exegesis of Qur'an 18:60–65\" (1998)"]],
+ read:[["Electronic Babylonian Library — Gilgamesh tablets with photographs","https://www.ebl.lmu.de/"],["ETCSL — the Sumerian Gilgamesh poems (Oxford)","https://etcsl.orinst.ox.ac.uk/"]]
+});
+
 </script>
 <script>
 const $=s=>document.querySelector(s);
@@ -1534,6 +1605,7 @@ const views={
   <p class="lede">For each mythology: which documents actually survive, how old they are, where they were found, what was happening when they were written, and what academic scholars say — including where they agree, where they argue, and where they parallel the Bible and the Qur'an.</p>
   <div class="actions"><a class="cta" href="#traditions">Browse the mythologies</a><a class="cta ghost" href="#parallels">See the Bible & Qur'an parallels</a><a class="cta ghost" href="#timeline">Timeline</a><a class="cta ghost" href="#" data-ask="">Ask the Oracle</a></div>
   <div class="stats"><div><b>${MS.traditions.length}</b>mythologies</div><div><b>${MS.texts.length}</b>key documents</div><div><b>${MS.parallels.length}</b>parallels assessed</div></div></section>
+  ${(MS.features||[]).length?`<section><h2>Deep dives</h2><div class="grid">${MS.features.map(f=>`<a class="card" href="#feature-${f.id}"><span class="k">${esc(f.kicker)}</span><h3>${esc(f.title)}</h3><p>${esc(f.lede.slice(0,140))}…</p></a>`).join("")}</div></section>`:""}
   <section><h2>Start with a mythology</h2><p class="sub">Each one explains where our knowledge comes from and the main problem with the evidence.</p>
   <div class="grid">${MS.traditions.map(t=>`<a class="card" href="#t-${t.id}"><span class="k">${esc(t.span)}</span><h3>${esc(t.name)}</h3><p>${esc(t.region)}</p></a>`).join("")}</div></section>
   <section><h2>Strongest links to the Bible and Qur'an</h2><p class="sub">Rated by how strongly scholars think one text drew on another.</p>
@@ -1544,7 +1616,7 @@ const views={
   return `<section><a class="back" href="#traditions">← All mythologies</a><span class="k" style="display:block;margin-top:1rem">${esc(t.region)} · ${esc(t.span)}</span><h1>${esc(t.name)}</h1><p class="lede">${esc(t.intro)}</p>
   <dl class="f"><dt>Where the evidence comes from</dt><dd>${esc(t.evidence)}</dd><dt>Problem with the evidence</dt><dd>${esc(t.caveat)}</dd>
   <dt>Read the texts</dt><dd>${t.read.map(r=>`<a href="${r[1]}" target="_blank" rel="noopener">${esc(r[0])}</a>`).join("<br>")}</dd></dl></section>
-  <section><h2>Key documents</h2><div class="list">${ts.map(textCard).join("")}</div></section>
+  ${(MS.features||[]).filter(f=>f.t===id).map(f=>`<div class="note"><b>Deep dive:</b> <a href="#feature-${f.id}">${esc(f.title)}</a></div>`).join("")}<section><h2>Key documents</h2><div class="list">${ts.map(textCard).join("")}</div></section>
   ${ps.length?`<section><h2>Parallels</h2><div class="grid">${ps.map(parCard).join("")}</div></section>`:""}`},
  texts(q){const f=(q||"").toLowerCase();const trad=state.trad;
   const list=MS.texts.filter(t=>(!trad||t.t===trad)&&(!f||[t.name,t.what,t.context,t.scholars,t.who,T(t.t).name].join(" ").toLowerCase().includes(f))).sort((a,b)=>a.yr-b.yr);
@@ -1554,12 +1626,26 @@ const views={
   <div class="list" id="res">${list.map(textCard).join("")||"<p>No matches.</p>"}</div></section>`},
  text(id){const t=X(id);if(!t)return views.texts();const ps=MS.parallels.filter(p=>p.texts.includes(id));
   return `<section><a class="back" href="#t-${t.t}">← ${esc(T(t.t).name)}</a><span class="k" style="display:block;margin-top:1rem">${esc(T(t.t).name)}</span><h1>${esc(t.name)}</h1>${flagP(t)}
-  <dl class="f"><dt>Date</dt><dd>${esc(t.date)}</dd><dt>Oldest copy & where found</dt><dd>${esc(t.copy)}</dd><dt>Language</dt><dd>${esc(t.lang)}</dd>
+  <dl class="f">${(MS.features||[]).filter(f=>f.id===id||f.sections.some(x=>(x.items||[]).some(i=>i[3]===id))).map(f=>`<dt>Deep dive</dt><dd><a href="#feature-${f.id}">${esc(f.title)} ›</a></dd>`).join("")}<dt>Date</dt><dd>${esc(t.date)}</dd><dt>Oldest copy & where found</dt><dd>${esc(t.copy)}</dd><dt>Language</dt><dd>${esc(t.lang)}</dd>
   <dt>What it says</dt><dd>${esc(t.what)}</dd><dt>Historical setting</dt><dd>${esc(t.context)}</dd><dt>What scholars say</dt><dd>${esc(t.scholars)}</dd>
   <dt>Ask</dt><dd><a href="#" data-ask="${esc("Tell me more about "+t.name+": how reliable is the evidence and what do scholars debate?")}">Ask the Oracle about this ›</a></dd>
   <dt>Scholars to read</dt><dd>${esc(t.who)} — <a href="#scholars">full reading list</a></dd>
   ${t.flag?"":`<dt>Read it</dt><dd>${T(t.t).read.map(r=>`<a href="${r[1]}" target="_blank" rel="noopener">${esc(r[0])}</a>`).join("<br>")}</dd>`}</dl>
   ${ps.length?`<h2 style="margin-top:2rem">Parallels</h2><div class="grid">${ps.map(parCard).join("")}</div>`:""}</section>`},
+ features(){const F=MS.features||[];return `<section><h1>Deep dives</h1><p class="sub">One story at a time, told in full: every version, where each copy was found, and how it echoes in later texts.</p>
+  <div class="grid">${F.map(f=>`<a class="card" href="#feature-${f.id}"><span class="k">${esc(f.kicker)}</span><h3>${esc(f.title)}</h3><p>${esc(f.lede.slice(0,180))}…</p></a>`).join("")}</div></section>`},
+ feature(id){const f=(MS.features||[]).find(x=>x.id===id);if(!f)return views.features();
+  const sec=x=>{
+   if(x.type==="timeline")return `<div class="tl2">${x.items.map(i=>`<div class="row"><div class="when">${esc(i[0])}</div><div><b>${esc(i[1])}</b><p style="margin:.3rem 0;color:var(--muted)">${esc(i[2])}</p>${i[3]&&X(i[3])?`<a class="back" href="#text-${i[3]}">Document entry ›</a>`:""}</div></div>`).join("")}</div>`;
+   if(x.type==="tablets")return `<div class="tabs12">${x.items.map(i=>`<div class="card"><h3><span>${esc(i[0])}</span>${esc(i[1])}</h3><p>${esc(i[2])}</p></div>`).join("")}</div>`;
+   if(x.type==="table")return `<div class="cmp"><table><thead><tr>${x.cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${x.note?`<div class="note">${esc(x.note)}</div>`:""}`;
+   if(x.type==="echoes")return `<div class="list">${x.items.map(i=>`<div class="card">${pill(i[0])}<h3 style="margin-top:.5rem">${esc(i[1])}</h3><p>${esc(i[2])}</p>${i[3]&&MS.parallels.find(p=>p.id===i[3])?`<a class="back" href="#parallel-${i[3]}">See the parallel ›</a>`:i[3]&&X(i[3])?`<a class="back" href="#text-${i[3]}">See the document ›</a>`:""}</div>`).join("")}</div>`;
+   return x.paras.map(p=>`<p style="max-width:46em">${esc(p)}</p>`).join("")};
+  return `<section><a class="back" href="#features">← Deep dives</a><span class="k" style="display:block;margin-top:1rem">${esc(f.kicker)}</span><h1>${esc(f.title)}</h1><p class="lede">${esc(f.lede)}</p>
+  <div class="fact-row">${f.facts.map(x=>`<div><b>${esc(x[0])}</b>${esc(x[1])}</div>`).join("")}</div>
+  <div class="actions"><a class="cta ghost" href="#" data-ask="${esc("Tell me more about "+f.title.split(":")[0]+": what do scholars still debate?")}">Ask the Oracle about this</a><a class="cta ghost" href="#t-${f.t}">${esc(T(f.t).name)} mythology</a></div></section>
+  ${f.sections.map(x=>`<section><h2>${esc(x.h)}</h2>${sec(x)}</section>`).join("")}
+  <section><h2>Read more</h2><div class="cols"><div class="card"><span class="k">Scholars and books</span>${f.reading.map(r=>`<p><b style="color:var(--fg)">${esc(r[0])}</b> — ${esc(r[1])}</p>`).join("")}</div><div class="card"><span class="k">Read the texts</span>${f.read.map(r=>`<p><a href="${r[1]}" target="_blank" rel="noopener">${esc(r[0])}</a></p>`).join("")}</div></div></section>`},
  parallels(){const order=["strong","history","shared","debated","independent","unsupported","forgery"];
   return `<section><h1>Parallels with the Bible and the Qur'an</h1><p class="sub">Where a myth and a scripture share a story or wording, and how strongly scholars think one depended on the other. The verdict is about literary connection only — not about whether either is true.</p>
   <div class="legend">${order.map(pill).join("")}</div>
@@ -1586,7 +1672,7 @@ const views={
 };
 const state={trad:""};
 function render(){const h=location.hash.replace(/^#\/?/,"");const i=h.search(/[-\/]/);const r=i>0?h.slice(0,i):h,a=i>0?h.slice(i+1):"";const v=views[r]?r:"home";
-  $("#app").innerHTML=views[v](a);document.querySelectorAll("#nav a").forEach(x=>{const n=x.getAttribute("href").slice(1);x.classList.toggle("on",n===v||(n==="traditions"&&v==="t")||(n==="texts"&&v==="text")||(n==="parallels"&&v==="parallel"))});
+  $("#app").innerHTML=views[v](a);document.querySelectorAll("#nav a").forEach(x=>{const n=x.getAttribute("href").slice(1);x.classList.toggle("on",n===v||(n==="traditions"&&v==="t")||(n==="texts"&&v==="text")||(n==="parallels"&&v==="parallel")||(n==="features"&&v==="feature"))});
   if(v==="texts"){const q=$("#q");q.oninput=()=>{const p=q.selectionStart;$("#app").innerHTML=views.texts(q.value);bind();const n=$("#q");n.focus();n.setSelectionRange(p,p)};bind()}
   window.scrollTo(0,0)}
 function bind(){const q=$("#q");if(q&&!q.oninput)q.oninput=()=>{const p=q.selectionStart;$("#app").innerHTML=views.texts(q.value);bind();const n=$("#q");n.focus();n.setSelectionRange(p,p)};
@@ -1599,6 +1685,7 @@ const OSTOP=new Set("the and for with what who why how does did was were are thi
 function oIndex(){if(OIDX)return OIDX;OIDX=[];
  for(const t of MS.traditions)OIDX.push({kind:"Mythology",title:t.name,href:"#t-"+t.id,text:[t.region,t.span,t.intro,t.evidence,t.caveat].join(" ")});
  for(const t of MS.texts)OIDX.push({kind:"Document",title:t.name,href:"#text-"+t.id,text:[T(t.t).name,t.date,t.copy,t.lang,t.what,t.context,t.scholars,"Scholars: "+t.who,t.flag?"Rated: "+MS.verdicts[t.flag].label:""].join(" ")});
+ for(const f of MS.features||[])OIDX.push({kind:"Deep dive",title:f.title,href:"#feature-"+f.id,text:[f.lede,...f.sections.map(x=>[x.h,...(x.items||[]).map(i=>i.slice(0,3).join(" ")),...(x.rows||[]).map(r=>r.join(" ")),...(x.paras||[])].join(" "))].join(" ")});
  for(const p of MS.parallels)OIDX.push({kind:"Parallel",title:p.title,href:"#parallel-"+p.id,text:["Verdict: "+MS.verdicts[p.v].label,"Bible: "+p.bible,"Quran: "+p.quran,"Same: "+p.same,"Different: "+p.diff,"Scholars: "+p.view].join(" ")});
  for(const d of OIDX){d.tf=new Map();for(const w of otok(d.title+" "+d.title+" "+d.text))d.tf.set(w,(d.tf.get(w)||0)+1)}
  return OIDX}
