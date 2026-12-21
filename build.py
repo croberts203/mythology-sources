@@ -1,5 +1,9 @@
-# Builds site/index.html from template.html + data.js + data2.js. Run: python build.py
+# Builds site/index.html from template.html + all content files. Run: python build.py
+# Content files, in order: data.js, data2.js, data3.js, then nightly batches data/batch-YYYY-MM-DD.js (sorted by date).
+import glob
 s=open('template.html',encoding='utf-8').read()
-data=''.join(open(f,encoding='utf-8').read()+'\n' for f in ('data.js','data2.js','data3.js'))
+files=['data.js','data2.js','data3.js']+sorted(glob.glob('data/batch-*.js'))
+data=''.join(open(f,encoding='utf-8').read()+'\n' for f in files)
 s=s.replace('<script>/*DATA*/</script>','<script>'+data+'</script>')
 open('site/index.html','w',encoding='utf-8').write(s)
+print('built from',len(files),'content files')
