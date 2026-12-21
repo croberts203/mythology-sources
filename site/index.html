@@ -597,6 +597,249 @@ MS.scholars = [
    ["Kevin van Bladel","\"The Alexander Legend in the Qur'an 18:83–102\" (2008)"],
    ["Sidney H. Griffith","The Bible in Arabic (2013)"]]]
 ];
+
+// Mythology Sources — second batch of content (added to the arrays in data.js)
+MS.verdicts.history = {label:"Same history, seen from both sides", color:"#4a5a8a"};
+
+MS.traditions.push(
+ { id:"japanese", name:"Japanese (Shinto)", region:"Japan", span:"c. 700 – 900 CE",
+   intro:"Izanagi and Izanami create the islands; the sun goddess Amaterasu hides in a cave; her descendants become Japan's emperors. The written myths are short court histories compiled in the 8th century.",
+   evidence:"Two imperial chronicles, the Kojiki (712) and the Nihon Shoki (720), plus provincial gazetteers (fudoki) and court liturgies (norito).",
+   caveat:"Both chronicles were commissioned to legitimise the ruling dynasty, and were written under strong Chinese influence.",
+   read:[["Japanese Historical Text Initiative (UC Berkeley)","https://jhti.berkeley.edu/"]] }
+);
+
+MS.texts.push(
+ // MESOPOTAMIA
+ { id:"enkininhursag", t:"mesopotamia", name:"Enki and Ninhursag", yr:-1800, date:"Copies c. 1800 BCE",
+   copy:"Old Babylonian tablets from Nippur and Ur.", lang:"Sumerian",
+   what:"In the pure land of Dilmun, Enki eats plants the goddess Ninhursag created and falls ill in eight body parts. She makes a healing goddess for each; the one for his rib is Nin-ti, 'lady of the rib' or 'lady who gives life'.",
+   context:"Dilmun is usually identified with Bahrain, a trading centre in the Gulf.",
+   scholars:"Samuel Noah Kramer suggested the rib/life pun lies behind Eve made from a rib and named 'mother of all living' (Genesis 2–3). Many find this attractive; others think it is coincidence, since Hebrew has no such pun.",
+   who:"Samuel Noah Kramer; Bendt Alster" },
+ { id:"kinglist", t:"mesopotamia", name:"Sumerian King List", yr:-1800, date:"Copies c. 1900–1700 BCE",
+   copy:"The best copy is the Weld-Blundell Prism (Ashmolean Museum, Oxford), c. 1800 BCE.", lang:"Sumerian",
+   what:"Lists kingship 'descending from heaven', eight or so kings before the flood ruling for tens of thousands of years each, then dynasties after the flood with shrinking reigns.",
+   context:"A political document claiming that kingship passed from one city to the next, one at a time.",
+   scholars:"Often compared with the long-lived ancestors before the flood in Genesis 5. Some early kings after the flood are historical; the earliest are not.",
+   who:"Thorkild Jacobsen (1939); Piotr Steinkeller" },
+ { id:"ludlul", t:"mesopotamia", name:"Ludlul bēl nēmeqi and the Babylonian Theodicy", yr:-1200, date:"c. 1300–1000 BCE",
+   copy:"Copies from Ashurbanipal's library and other 1st-millennium sites.", lang:"Akkadian",
+   what:"Ludlul: a nobleman loses status and health though he served the gods, then Marduk restores him. The Theodicy: a sufferer and a friend debate in acrostic verse why the wicked prosper.",
+   context:"Part of a long Near Eastern tradition of 'righteous sufferer' literature.",
+   scholars:"The closest relatives of the Book of Job. Scholars see a shared genre rather than direct copying.",
+   who:"Takayoshi Oshima; W. G. Lambert" },
+ { id:"etana", t:"mesopotamia", name:"Etana and the eagle", yr:-1800, date:"Old Babylonian to Neo-Assyrian versions, c. 1800–650 BCE",
+   copy:"Tablets from Susa, Assur and Nineveh.", lang:"Akkadian",
+   what:"The childless king Etana rescues an eagle, which carries him up to heaven to find the 'plant of birth'.",
+   context:"Etana appears in the Sumerian King List as an early king of Kish.",
+   scholars:"Shows the theme of a human ascending to the gods; Etana is also shown on cylinder seals from c. 2300 BCE.",
+   who:"Stephanie Dalley" },
+ { id:"berossus", t:"mesopotamia", name:"Berossus, Babyloniaca", yr:-280, date:"c. 280 BCE",
+   copy:"Lost; survives only in quotations by Josephus, Eusebius and George Syncellus.", lang:"Greek",
+   what:"A Babylonian priest's history of Babylon for Greek readers: the fish-man Oannes teaches civilisation; ten kings before the flood; Xisouthros survives the flood in a boat.",
+   context:"Written for the Seleucid king Antiochus I.",
+   scholars:"Shows the Mesopotamian flood story was still told in Greek times, and that Jewish and Christian writers knew it.",
+   who:"Geert De Breucker; Johannes Haubold" },
+ // CANAAN
+ { id:"mesha", t:"canaan", name:"Mesha Stele (Moabite Stone)", yr:-840, date:"c. 840 BCE",
+   copy:"Basalt stele found at Dhiban, Jordan, in 1868; broken by local people and reassembled (Louvre).", lang:"Moabite",
+   what:"King Mesha of Moab says the god Chemosh was angry with his land and let Omri of Israel oppress it, then helped Mesha throw Israel off. He 'devoted' a captured town's people to Chemosh and took 'the vessels of YHWH'.",
+   context:"The same war as 2 Kings 3, told by the other side.",
+   scholars:"One of the earliest mentions of YHWH outside the Bible and of the house of Omri. The 'devotion to destruction' (ḥerem) matches the biblical practice in Joshua.",
+   who:"André Lemaire; Thomas Schneider" },
+ { id:"sanchuniathon", t:"canaan", name:"Philo of Byblos, 'Phoenician History'", yr:100, date:"c. 100 CE; claims to translate the ancient Sanchuniathon",
+   copy:"Fragments quoted by Eusebius, Praeparatio Evangelica (c. 315 CE).", lang:"Greek",
+   what:"A Phoenician creation and succession of gods: Elioun, Ouranos, El (Kronos), and others.",
+   context:"Philo presented old myths as the deeds of deified humans.",
+   scholars:"Once dismissed as invented; the Ugarit discoveries showed some of it reflects genuine Canaanite names and myths, but it is late and filtered.",
+   who:"Albert Baumgarten (1981)" },
+ // EGYPT
+ { id:"coffin", t:"egypt", name:"Coffin Texts", yr:-2000, date:"c. 2100–1700 BCE",
+   copy:"Painted inside wooden coffins, mostly from Middle Egypt (Cairo Museum and others).", lang:"Middle Egyptian",
+   what:"Over 1,100 spells for the afterlife, including the 'Book of Two Ways', a map of the underworld, and a passage where the creator says he made all people equal.",
+   context:"Afterlife spells once reserved for kings now used by officials and their families.",
+   scholars:"A bridge between the Pyramid Texts and the Book of the Dead.",
+   who:"Raymond Faulkner; Harco Willems" },
+ { id:"twobrothers", t:"egypt", name:"Tale of the Two Brothers", yr:-1200, date:"c. 1215 BCE",
+   copy:"Papyrus D'Orbiney (British Museum EA 10183), written by the scribe Ennana.", lang:"Late Egyptian",
+   what:"An older brother's wife tries to seduce the younger brother Bata, then accuses him of assault; Bata flees, and a mythic story of transformations follows.",
+   context:"Entertainment literature of the Ramesside court.",
+   scholars:"The opening is often compared with Joseph and Potiphar's wife (Genesis 39; Qur'an 12). A shared folk motif; direct borrowing is unproven.",
+   who:"Susan Tower Hollis" },
+ { id:"heavenlycow", t:"egypt", name:"Book of the Heavenly Cow", yr:-1325, date:"c. 1325 BCE (oldest copy)",
+   copy:"Inscribed on a gilded shrine of Tutankhamun (Egyptian Museum, Cairo) and in later royal tombs.", lang:"Middle Egyptian",
+   what:"The aging sun god Ra sends his Eye, as the lioness Sekhmet, to destroy rebellious humans, then relents and stops her with beer dyed red to look like blood.",
+   context:"Royal funerary text explaining why the sun god withdrew to the sky.",
+   scholars:"A divine near-destruction of humanity, often listed with flood stories, though no flood is involved.",
+   who:"Erik Hornung" },
+ // HITTITE
+ { id:"telipinu", t:"hittite", name:"Telipinu myth (the vanishing god)", yr:-1500, date:"Tablets c. 1600–1300 BCE",
+   copy:"Hattusa tablets.", lang:"Hittite",
+   what:"The god Telipinu storms off in anger; crops fail, animals stop breeding, gods and humans starve until a bee finds him and rituals calm him.",
+   context:"Ritual text spoken to bring back an absent god's favour.",
+   scholars:"A key example of the 'disappearing god' type, compared with Demeter's withdrawal and the absence of fertility in Dumuzi myths.",
+   who:"Harry Hoffner; Gary Beckman" },
+ // GREEK
+ { id:"bacchae", t:"greek", name:"Euripides, Bacchae, and the Dionysus myths", yr:-405, date:"405 BCE",
+   copy:"Medieval manuscripts, the main one 14th century (Laurentianus 32.2 and Palatinus 287).", lang:"Greek",
+   what:"Dionysus, son of Zeus and the mortal Semele, returns to Thebes; King Pentheus rejects him and is torn apart by his own mother.",
+   context:"Tragedy performed in Athens shortly after Euripides' death.",
+   scholars:"Dionysus is linked with wine miracles (springs of wine at his festivals). Some scholars think John's water-into-wine story (John 2) answers this; most see no direct borrowing.",
+   who:"E. R. Dodds (1944); Richard Seaford" },
+ { id:"apollodorus", t:"greek", name:"Apollodorus, The Library", yr:150, date:"1st–2nd century CE",
+   copy:"Medieval manuscripts; the end survives only in an epitome found in 1885 and 1887.", lang:"Greek",
+   what:"A summary handbook of Greek myth from the gods' origins to the Trojan War's aftermath.",
+   context:"Written centuries after the classical poets, collecting from older sources.",
+   scholars:"Valuable because it summarises lost poems, but it shows how a 'standard version' was assembled late.",
+   who:"Robin Hard (trans. 1997)" },
+ // ROMAN
+ { id:"apuleius", t:"roman", name:"Apuleius, Metamorphoses (The Golden Ass), Book 11", yr:170, date:"c. 170 CE",
+   copy:"Laurentianus 68.2 (11th century).", lang:"Latin",
+   what:"After being turned into a donkey, Lucius is restored by the goddess Isis and initiated into her mysteries, describing a symbolic death and rebirth.",
+   context:"The only first-person account of a mystery initiation from antiquity, though written as fiction.",
+   scholars:"Used in debates about mystery cults and early Christianity; most historians see shared vocabulary of rebirth rather than borrowing.",
+   who:"J. Gwyn Griffiths (1975)" },
+ // NORSE
+ { id:"merseburg", t:"norse", name:"Merseburg Charms", yr:950, date:"Manuscript 10th century; charms older",
+   copy:"A theological manuscript in Merseburg Cathedral library, Germany; found in 1841.", lang:"Old High German",
+   what:"Two spells: one to release prisoners by the power of the Idisi; one in which Wodan heals the sprained leg of Balder's (Phol's) horse.",
+   context:"Written by a Christian scribe on a blank page.",
+   scholars:"Among the very few texts naming the pagan Germanic gods written down in pre-Christian form.",
+   who:"Wolfgang Beck (2003)" },
+ { id:"beowulf", t:"norse", name:"Beowulf", yr:1000, date:"Manuscript c. 1000; composed c. 700–1000",
+   copy:"Cotton Vitellius A.xv (British Library), damaged in the Cotton library fire of 1731.", lang:"Old English",
+   what:"A Geatish hero kills the monster Grendel and Grendel's mother, and dies fighting a dragon.",
+   context:"A Christian poet looking back at pagan Scandinavian heroes; Grendel is made a descendant of Cain.",
+   scholars:"Some persons (Hygelac) are historical (c. 520s, in Gregory of Tours). Its date of composition is one of Old English studies' longest debates.",
+   who:"R. D. Fulk; J. R. R. Tolkien (1936 lecture)" },
+ // CELTIC
+ { id:"moytura", t:"celtic", name:"Cath Maige Tuired (Second Battle of Moytura)", yr:1550, date:"Language c. 9th–12th century; manuscript 16th century",
+   copy:"British Library, Harley 5280.", lang:"Middle Irish",
+   what:"The Tuatha Dé Danann, led by Lugh, defeat the Fomorians and their one-eyed champion Balor.",
+   context:"Part of the Mythological Cycle.",
+   scholars:"Georges Dumézil read it as Indo-European myth of social functions; Elizabeth Gray and others stress its medieval Irish political meaning.",
+   who:"Elizabeth A. Gray (1982)" },
+ // PERSIAN
+ { id:"yashts", t:"persian", name:"Younger Avesta: Yashts and Videvdad", yr:-600, date:"Composed c. 900–400 BCE (Younger Avestan)",
+   copy:"Manuscripts from c. 1300 CE onward.", lang:"Younger Avestan",
+   what:"Hymns to divine beings such as Mithra (Yasht 10) and Anahita; the Videvdad gives purity laws and the story of Yima, who builds an enclosure (vara) to protect people and animals from a deadly winter.",
+   context:"Ritual texts of the later priestly tradition.",
+   scholars:"Yima's enclosure is often compared with Noah's ark. Mithra here is a god of contracts, quite different from the later Roman Mithras.",
+   who:"Ilya Gershevitch (1959); Almut Hintze" },
+ { id:"shahnameh", t:"persian", name:"Ferdowsi, Shahnameh (Book of Kings)", yr:1010, date:"Completed 1010 CE",
+   copy:"Oldest complete manuscript dated 1217 (Florence, Biblioteca Nazionale).", lang:"New Persian",
+   what:"Iran's legendary history from the first king Kayumars through heroes like Rostam to the Arab conquest.",
+   context:"A Muslim poet preserving pre-Islamic Iranian tradition.",
+   scholars:"Draws on lost Middle Persian royal histories; the early kings echo Avestan figures (Yima becomes Jamshid).",
+   who:"Dick Davis (trans. 2006); Olga Davidson" },
+ // INDIAN
+ { id:"bhagavata", t:"indian", name:"Bhagavata Purana (life of Krishna)", yr:900, date:"c. 800–1000 CE",
+   copy:"Many manuscripts; Krishna stories appear earlier in the Harivamsa (c. 1st–3rd century CE).", lang:"Sanskrit",
+   what:"Krishna, an incarnation of Vishnu, is born in prison, smuggled away from the murderous king Kamsa, raised among cowherds, and later kills Kamsa.",
+   context:"The central text of Krishna devotion.",
+   scholars:"Kamsa's killing of infants is sometimes compared with Herod in Matthew 2. The Krishna sources here are later than the Gospels; claims that the Gospels copied Krishna are not accepted by historians.",
+   who:"Edwin Bryant (2003); Freda Matchett" },
+ // CHINESE
+ { id:"tianwen", t:"chinese", name:"Tianwen (Heavenly Questions), in the Chu Ci", yr:-300, date:"c. 4th–3rd century BCE",
+   copy:"Transmitted in the Chu Ci anthology, edited by Wang Yi (2nd century CE).", lang:"Classical Chinese",
+   what:"About 170 riddling questions on creation, the sky, Nüwa, the flood and Yu, and the founding of dynasties.",
+   context:"Attributed to the poet Qu Yuan of the southern state of Chu.",
+   scholars:"Shows that many myths were already known (and questioned) by the 4th century BCE, even though fuller stories are later.",
+   who:"Gopal Sukhu; David Hawkes" },
+ { id:"houji", t:"chinese", name:"Book of Songs: the birth of Hou Ji", yr:-800, date:"c. 1000–600 BCE",
+   copy:"The Shijing (Classic of Poetry), transmitted text; bamboo fragments from tombs.", lang:"Old Chinese",
+   what:"Jiang Yuan conceives after stepping in a god's footprint; her son Hou Ji is abandoned three times and protected by animals, then becomes ancestor of the Zhou kings and lord of millet.",
+   context:"A hymn for the Zhou royal ancestors.",
+   scholars:"A miraculous birth and exposed-infant story unconnected to the Near East — evidence that such motifs arise independently.",
+   who:"Anne Birrell; Martin Kern" },
+ // MESOAMERICA
+ { id:"sanbartolo", t:"mesoamerica", name:"San Bartolo murals", yr:-100, date:"c. 100 BCE",
+   copy:"Painted walls of a buried room at San Bartolo, Guatemala, found by William Saturno in 2001.", lang:"(images, early Maya writing)",
+   what:"The Maize God's birth, death and rebirth, world trees, and the crowning of a king.",
+   context:"Among the oldest Maya paintings and writing.",
+   scholars:"Proves that core myths of the Popol Vuh existed about 1,600 years before it was written down.",
+   who:"William Saturno; Karl Taube; David Stuart" },
+ { id:"chilambalam", t:"mesoamerica", name:"Books of Chilam Balam", yr:1780, date:"Copies 18th–19th century; content from the 16th century on",
+   copy:"Community books of Yucatec towns such as Chumayel (Princeton) and Tizimin.", lang:"Yucatec Maya (Latin letters)",
+   what:"Prophecies tied to the Maya calendar, history, a creation and flood account, and Christian material mixed together.",
+   context:"Kept by Maya communities under Spanish rule.",
+   scholars:"Valuable but heavily blended with Christian ideas; scholars use them carefully alongside pre-conquest evidence.",
+   who:"Ralph Roys (1933); Munro Edmonson" },
+ // JAPANESE
+ { id:"kojiki", t:"japanese", name:"Kojiki (Record of Ancient Matters)", yr:712, date:"712 CE",
+   copy:"Oldest manuscript: the Shinpukuji copy, 1371–72 (Ōsu Kannon, Nagoya).", lang:"Old Japanese written in Chinese characters",
+   what:"Izanagi and Izanami create the islands; Izanami dies and Izanagi follows her to the underworld, looks at her decaying body and flees; Amaterasu, Susanoo and the descent of the emperors' ancestor.",
+   context:"Compiled by Ō no Yasumaro for Empress Genmei.",
+   scholars:"Izanagi's failed rescue is often compared with Orpheus and Eurydice — a classic case of a similar story arising independently.",
+   who:"Donald Philippi (trans. 1968); Gustav Heldt (trans. 2014)" },
+ { id:"nihonshoki", t:"japanese", name:"Nihon Shoki (Chronicles of Japan)", yr:720, date:"720 CE",
+   copy:"Fragments from the 9th century; fuller manuscripts later.", lang:"Classical Chinese",
+   what:"The same myths as the Kojiki but with many alternative versions quoted ('one book says…'), then history to 697 CE.",
+   context:"An official history modelled on Chinese dynastic histories.",
+   scholars:"The alternative versions show there was no single fixed myth; early 'history' sections contain much legend.",
+   who:"W. G. Aston (trans. 1896); Joan Piggott" }
+);
+
+MS.parallels.push(
+ { id:"job", title:"The righteous sufferer (Job)", v:"shared",
+   bible:"Job", quran:"Qur'an 21:83–84; 38:41–44 (Ayyub)", texts:["ludlul"],
+   same:"A pious man loses health and status, complains that the gods are unjust, debates with friends, and is finally restored.",
+   diff:"Job ends with God speaking from the whirlwind; Ludlul with Marduk's healing.",
+   view:"A shared ancient Near Eastern genre; most scholars do not see direct copying." },
+ { id:"longlives", title:"Long-lived kings before the flood", v:"shared",
+   bible:"Genesis 5; Genesis 11", quran:"Qur'an 29:14 (Noah 950 years)", texts:["kinglist","berossus"],
+   same:"A list of ancestors before the flood with enormous lifespans, followed by shorter lives after it; Berossus has ten kings before the flood, as Genesis has ten generations from Adam to Noah.",
+   diff:"The Sumerian reigns last tens of thousands of years; Genesis lifespans are under 1,000.",
+   view:"Widely accepted as part of the same Mesopotamian template for early history." },
+ { id:"rib", title:"The rib and the 'mother of all living'", v:"debated",
+   bible:"Genesis 2:21–23; 3:20", quran:"(hadith on woman created from a rib)", texts:["enkininhursag"],
+   same:"In Sumerian, Nin-ti can mean both 'lady of the rib' and 'lady who gives life'. Eve is made from a rib and named 'mother of all living'.",
+   diff:"The Sumerian goddess heals Enki's rib; Genesis has no healing story and Hebrew has no such pun.",
+   view:"Kramer's suggestion is often repeated; many scholars think it is unproven." },
+ { id:"potiphar", title:"Joseph and Potiphar's wife", v:"debated",
+   bible:"Genesis 39", quran:"Qur'an 12:23–35", texts:["twobrothers"],
+   same:"A married woman tries to seduce a young man in her household; when refused, she accuses him.",
+   diff:"The Egyptian story continues into myth and magic; Joseph's story leads to prison and rise to power.",
+   view:"A widespread folk motif (also Phaedra and Hippolytus in Greek myth); direct dependence not demonstrated." },
+ { id:"mesha", title:"Mesha's revolt and 2 Kings 3", v:"history",
+   bible:"2 Kings 3:4–27", quran:"—", texts:["mesha"],
+   same:"Moab rebels against Israel after Omri's dynasty ruled it; in 2 Kings, Mesha sacrifices his son and 'great wrath' comes upon Israel, which withdraws.",
+   diff:"The Bible says Israel won until the sacrifice; Mesha says Chemosh gave him victory.",
+   view:"Historians treat both as propaganda about real events; the stele confirms Omri and the Israel–Moab conflict." },
+ { id:"wine", title:"Water into wine and Dionysus", v:"debated",
+   bible:"John 2:1–11", quran:"—", texts:["bacchae"],
+   same:"Wine miracles were attributed to Dionysus at his festivals (Pliny, Pausanias report springs or jars filling with wine).",
+   diff:"John's sign happens at a Jewish wedding and points to Jesus' 'hour'.",
+   view:"Rudolf Bultmann and others proposed Dionysian background; many scholars now prefer Jewish symbolism (wine of the messianic age). Unresolved." },
+ { id:"vara", title:"Yima's enclosure and Noah's ark", v:"debated",
+   bible:"Genesis 6–9", quran:"Qur'an 11:36–44", texts:["yashts"],
+   same:"A righteous ruler is told by God to build a refuge and gather the best seeds of people and animals before a world catastrophe.",
+   diff:"Yima's disaster is a killing winter, not a flood, and the refuge is an enclosure.",
+   view:"Possibly an independent Iranian story; the late date of the written text makes influence in either direction hard to judge." },
+ { id:"krishna", title:"Krishna and Jesus", v:"unsupported",
+   bible:"Matthew 2:13–18", quran:"—", texts:["bhagavata"],
+   same:"A tyrant tries to kill a divine child, who is secretly taken to safety; infants are killed.",
+   diff:"The Krishna texts are not 'virgin birth' stories (Krishna is the eighth child of married parents) and have no crucifixion or resurrection.",
+   view:"Popular claims that Jesus was copied from Krishna are rejected by historians of both traditions; the full Krishna narratives postdate the Gospels." },
+ { id:"births", title:"Miraculous births", v:"independent",
+   bible:"Genesis 18; 1 Samuel 1; Matthew 1; Luke 1", quran:"Qur'an 3:42–47; 19:16–34", texts:["houji","sargon","horusseth"],
+   same:"A child born after divine intervention, by a barren woman, by a woman touched by a god, or without a human father.",
+   diff:"The details differ greatly: Hou Ji's mother steps in a god's footprint; Isis conceives from her dead husband; Mary is a virgin.",
+   view:"A worldwide story type for important founders. Shared type does not show one story copied another." },
+ { id:"underworld", title:"Going down to bring back the dead", v:"independent",
+   bible:"—", quran:"—", texts:["inanna","kojiki","demeter"],
+   same:"Inanna, Orpheus, Izanagi and Demeter's daughter all involve a journey to the land of the dead and a rule that is broken or a price paid.",
+   diff:"Izanagi breaks a taboo by looking; Orpheus too; Inanna must send a substitute.",
+   view:"Classic example used by folklorists for similar stories appearing in unconnected cultures." }
+);
+
+MS.scholars.push(
+ ["Japan",[
+   ["Donald L. Philippi","Kojiki (trans., 1968)"],
+   ["Gustav Heldt","The Kojiki: An Account of Ancient Matters (trans., 2014)"]]]
+);
+
 </script>
 <script>
 const $=s=>document.querySelector(s);
@@ -619,7 +862,7 @@ const views={
   <div class="grid">${MS.traditions.map(t=>`<a class="card" href="#/t/${t.id}"><span class="k">${esc(t.span)}</span><h3>${esc(t.name)}</h3><p>${esc(t.region)}</p></a>`).join("")}</div></section>
   <section><h2>Strongest links to the Bible and Qur'an</h2><p class="sub">Rated by how strongly scholars think one text drew on another.</p>
   <div class="grid">${MS.parallels.filter(p=>p.v==="strong").slice(0,6).map(parCard).join("")}</div></section>`},
- traditions(){return `<section><h1>Mythologies</h1><p class="sub">Twelve traditions, roughly from oldest written evidence to latest.</p>
+ traditions(){return `<section><h1>Mythologies</h1><p class="sub">${MS.traditions.length} traditions, roughly from oldest written evidence to latest.</p>
   <div class="grid">${MS.traditions.map(t=>`<a class="card" href="#/t/${t.id}"><span class="k">${esc(t.span)}</span><h3>${esc(t.name)}</h3><p>${esc(t.intro)}</p></a>`).join("")}</div></section>`},
  t(id){const t=T(id);if(!t)return views.traditions();const ts=MS.texts.filter(x=>x.t===id);const ps=MS.parallels.filter(p=>p.texts.some(x=>ts.find(y=>y.id===x)));
   return `<section><a class="back" href="#/traditions">← All mythologies</a><span class="k" style="display:block;margin-top:1rem">${esc(t.region)} · ${esc(t.span)}</span><h1>${esc(t.name)}</h1><p class="lede">${esc(t.intro)}</p>
@@ -640,7 +883,7 @@ const views={
   <dt>Scholars to read</dt><dd>${esc(t.who)} — <a href="#/scholars">full reading list</a></dd>
   <dt>Read it</dt><dd>${T(t.t).read.map(r=>`<a href="${r[1]}" target="_blank" rel="noopener">${esc(r[0])}</a>`).join("<br>")}</dd></dl>
   ${ps.length?`<h2 style="margin-top:2rem">Parallels</h2><div class="grid">${ps.map(parCard).join("")}</div>`:""}</section>`},
- parallels(){const order=["strong","shared","debated","independent","unsupported"];
+ parallels(){const order=["strong","history","shared","debated","independent","unsupported"];
   return `<section><h1>Parallels with the Bible and the Qur'an</h1><p class="sub">Where a myth and a scripture share a story or wording, and how strongly scholars think one depended on the other. The verdict is about literary connection only — not about whether either is true.</p>
   <div class="legend">${order.map(pill).join("")}</div>
   ${order.map(v=>{const l=MS.parallels.filter(p=>p.v===v);return l.length?`<h2 style="margin-top:1.5rem;font-size:1.3rem">${MS.verdicts[v].label}</h2><div class="grid">${l.map(parCard).join("")}</div>`:""}).join("")}

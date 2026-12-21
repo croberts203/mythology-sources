@@ -96,7 +96,7 @@ const views={
   <div class="grid">${MS.traditions.map(t=>`<a class="card" href="#/t/${t.id}"><span class="k">${esc(t.span)}</span><h3>${esc(t.name)}</h3><p>${esc(t.region)}</p></a>`).join("")}</div></section>
   <section><h2>Strongest links to the Bible and Qur'an</h2><p class="sub">Rated by how strongly scholars think one text drew on another.</p>
   <div class="grid">${MS.parallels.filter(p=>p.v==="strong").slice(0,6).map(parCard).join("")}</div></section>`},
- traditions(){return `<section><h1>Mythologies</h1><p class="sub">Twelve traditions, roughly from oldest written evidence to latest.</p>
+ traditions(){return `<section><h1>Mythologies</h1><p class="sub">${MS.traditions.length} traditions, roughly from oldest written evidence to latest.</p>
   <div class="grid">${MS.traditions.map(t=>`<a class="card" href="#/t/${t.id}"><span class="k">${esc(t.span)}</span><h3>${esc(t.name)}</h3><p>${esc(t.intro)}</p></a>`).join("")}</div></section>`},
  t(id){const t=T(id);if(!t)return views.traditions();const ts=MS.texts.filter(x=>x.t===id);const ps=MS.parallels.filter(p=>p.texts.some(x=>ts.find(y=>y.id===x)));
   return `<section><a class="back" href="#/traditions">← All mythologies</a><span class="k" style="display:block;margin-top:1rem">${esc(t.region)} · ${esc(t.span)}</span><h1>${esc(t.name)}</h1><p class="lede">${esc(t.intro)}</p>
@@ -117,7 +117,7 @@ const views={
   <dt>Scholars to read</dt><dd>${esc(t.who)} — <a href="#/scholars">full reading list</a></dd>
   <dt>Read it</dt><dd>${T(t.t).read.map(r=>`<a href="${r[1]}" target="_blank" rel="noopener">${esc(r[0])}</a>`).join("<br>")}</dd></dl>
   ${ps.length?`<h2 style="margin-top:2rem">Parallels</h2><div class="grid">${ps.map(parCard).join("")}</div>`:""}</section>`},
- parallels(){const order=["strong","shared","debated","independent","unsupported"];
+ parallels(){const order=["strong","history","shared","debated","independent","unsupported"];
   return `<section><h1>Parallels with the Bible and the Qur'an</h1><p class="sub">Where a myth and a scripture share a story or wording, and how strongly scholars think one depended on the other. The verdict is about literary connection only — not about whether either is true.</p>
   <div class="legend">${order.map(pill).join("")}</div>
   ${order.map(v=>{const l=MS.parallels.filter(p=>p.v===v);return l.length?`<h2 style="margin-top:1.5rem;font-size:1.3rem">${MS.verdicts[v].label}</h2><div class="grid">${l.map(parCard).join("")}</div>`:""}).join("")}

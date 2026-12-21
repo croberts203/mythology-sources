@@ -1,4 +1,5 @@
-# Builds site/index.html from template.html + data.js. Run: python build.py
+# Builds site/index.html from template.html + data.js + data2.js. Run: python build.py
 s=open('template.html',encoding='utf-8').read()
-s=s.replace('<script>/*DATA*/</script>','<script>'+open('data.js',encoding='utf-8').read()+'</script>')
+data=''.join(open(f,encoding='utf-8').read()+'\n' for f in ('data.js','data2.js'))
+s=s.replace('<script>/*DATA*/</script>','<script>'+data+'</script>')
 open('site/index.html','w',encoding='utf-8').write(s)
