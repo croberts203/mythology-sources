@@ -2,7 +2,7 @@
 // Deployed to the shared Supabase project (same ANTHROPIC_API_KEY secret as the Bible and Quran sites):
 //   supabase functions deploy ask-myth --no-verify-jwt
 // The page sends {messages} (the last one includes the matching library entries); the system prompt, model and limits are fixed here.
-const ALLOWED_ORIGINS = ["https://mythologysources.com", "https://www.mythologysources.com", "https://croberts203.github.io"];
+const ALLOWED_ORIGINS = ["https://mythologysources.com", "https://www.mythologysources.com", "http://mythologysources.com", "http://www.mythologysources.com", "https://croberts203.github.io"];
 const MAX_TOKENS = 4000;
 const MODEL = "claude-haiku-5-5";   // fast, low-cost model keeps the bill small for a public site
 const hits = new Map<string, { n: number; t: number }>();   // per-IP limit: 30 questions per hour
@@ -48,11 +48,30 @@ Deno.serve(async (req) => {
     .slice(-10).map((m) => ({ role: m.role, content: m.content.slice(0, 12000) })) : [];
   while (messages.length && messages[0].role !== "user") messages.shift();
   if (!messages.length || messages[messages.length - 1].role !== "user") return new Response("Send a question.", { status: 400, headers: cors });
+  const maxT = Math.min(Number(body.max_tokens) || MAX_TOKENS, MAX_TOKENS);
+  // 1) Claude (Anthropic), streamed straight through.
   const key = Deno.env.get("ANTHROPIC_API_KEY");
-  if (!key) return new Response("The site's AI key has not been set up yet.", { status: 503, headers: cors });
-  const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
-    headers: { "content-type": "application/json", "anthropic-version": "2023-06-01", "x-api-key": key },
-    body: JSON.stringify({ model: MODEL, max_tokens: Math.min(Number(body.max_tokens) || MAX_TOKENS, MAX_TOKENS), stream: true,
-      system: SYSTEM, messages }) });
-  return new Response(r.body, { status: r.status, headers: { ...cors, "content-type": r.headers.get("content-type") ?? "text/event-stream" } });
+  if (key) {
+    const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
+      headers: { "content-type": "application/json", "anthropic-version": "2023-06-01", "x-api-key": key },
+      body: JSON.stringify({ model: MODEL, max_tokens: maxT, stream: true, system: SYSTEM, messages }) });
+    if (r.ok) return new Response(r.body, { headers: { ...cors, "content-type": r.headers.get("content-type") ?? "text/event-stream" } });
+    console.error("anthropic", r.status, (await r.text()).slice(0, 300));
+  }
+  // 2) Fallback: the same open-weight service Fish Tails uses (OpenAI-compatible), returned in the same event format.
+  const fk = Deno.env.get("FISHTAILS_API_KEY") ?? Deno.env.get("FISHTALES_API_KEY") ?? "";
+  if (!fk) return new Response("The Oracle can't answer right now.", { status: 503, headers: cors });
+  const base = (Deno.env.get("FISHTAILS_BASE_URL") ?? "https://api.groq.com/openai/v1").replace(/\/$/, "");
+  const model = Deno.env.get("FISHTAILS_MODEL") ?? "openai/gpt-oss-120b";
+  try {
+    const g = await fetch(`${base}/chat/completions`, { method: "POST",
+      headers: { Authorization: `Bearer ${fk}`, "content-type": "application/json" },
+      body: JSON.stringify({ model, temperature: 0.3, max_tokens: Math.min(maxT, 2000), messages: [{ role: "system", content: SYSTEM }, ...messages] }),
+      signal: AbortSignal.timeout(40000) });
+    if (!g.ok) { console.error("fallback", g.status, (await g.text()).slice(0, 300)); return new Response("The Oracle can't answer right now.", { status: 503, headers: cors }); }
+    const d = await g.json();
+    const text = String(d?.choices?.[0]?.message?.content ?? "").replace(/<think>[\s\S]*?<\/think>/g, "").trim();
+    const ev = `data: ${JSON.stringify({ type: "content_block_delta", delta: { type: "text_delta", text } })}\n\ndata: ${JSON.stringify({ type: "message_stop" })}\n\n`;
+    return new Response(ev, { headers: { ...cors, "content-type": "text/event-stream" } });
+  } catch (e) { console.error(e); return new Response("The Oracle can't answer right now.", { status: 503, headers: cors }); }
 });
