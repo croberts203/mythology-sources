@@ -286,5 +286,16 @@ MS.pron.push(
  ["Norna-Gestr","NOR-nah-gest-r","","Heroes and people"],
  ["Erpr","ERP-r","","Heroes and people"],
  ["Þrúðr","THROODH-r","","Gods"],
- ["Viðurr","VI-dhoor","","Gods"]
+ ["Viðurr","VI-dhoor","","Gods"],
+ ["Reginsmál","REG-ins-mahl","","Texts"],
+ ["Fáfnismál","FAHV-nis-mahl","","Texts"],
+ ["Grípisspá","GREE-pis-spah","","Texts"],
+ ["Atlamál","AHT-lah-mahl","","Texts"],
+ ["Guðrúnarhvöt","GOODH-roo-nahr-hvawt","","Texts"],
+ ["Grípir","GREE-peer","","Heroes and people"],
+ ["Andvari","AHND-vah-ree","","Giants and beings"],
+ ["Ótr","OHT-r","","Giants and beings"],
+ ["Hnikarr","HNI-kahr","","Gods"],
+ ["Kostbera","KOST-beh-rah","","Heroes and people"],
+ ["Randvér","RAHND-vayr","","Heroes and people"]
 );
