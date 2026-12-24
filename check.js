@@ -1,6 +1,6 @@
 // Validates all content: node check.js  (exit 1 on any problem)
 global.window={};const fs=require('fs');
-const files=['data.js','data2.js','data3.js',...fs.readdirSync('data').filter(f=>/^batch-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...fs.readdirSync('data').filter(f=>/^feature-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...fs.readdirSync('data').filter(f=>/^myths-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...fs.readdirSync('data').filter(f=>/^blog-.*\.js$/.test(f)).sort().map(f=>'data/'+f)];
+const files=['data.js','data2.js','data3.js',...fs.readdirSync('data').filter(f=>/^batch-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...fs.readdirSync('data').filter(f=>/^feature-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...fs.readdirSync('data').filter(f=>/^myths-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...fs.readdirSync('data').filter(f=>/^blog-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...(fs.existsSync('data/images.js')?['data/images.js']:[])];
 eval(files.map(f=>fs.readFileSync(f,'utf8')).join('\n'));
 let bad=0;const err=m=>{console.log('ERROR',m);bad++};
 const ids=new Set();MS.texts.forEach(t=>{if(ids.has(t.id))err('duplicate text id '+t.id);ids.add(t.id);
@@ -20,4 +20,5 @@ console.log((MS.features||[]).length+' deep dives');
  (MS.posts||[]).forEach(p=>{if(seenp.has(p.id))err('duplicate post '+p.id);seenp.add(p.id);if(!/^\d{4}-\d\d-\d\d$/.test(p.date))err('post '+p.id+' bad date');(p.tags||[]).forEach(t=>{if(!tr.has(t))err('post '+p.id+' bad tag '+t)});
   const txt=JSON.stringify(p.body)+JSON.stringify(p.sources||[]);for(const m of txt.matchAll(/\[\[(myth|text|parallel|feature|t|author|post|library):([a-z0-9-]+)\|/g)){const k=m[1],i=m[2];const ok=k==='myth'?myths.has(i):k==='text'?ids.has(i):k==='parallel'?pids2.has(i):k==='feature'?fe.has(i):k==='t'?tr.has(i):true;if(!ok)err('post '+p.id+' bad link '+k+':'+i)}
   p.body.forEach(b=>{if(b[0]==='myths')b[1].forEach(i=>{if(!myths.has(i))err('post '+p.id+' bad myth card '+i)});if(b[0]==='docs')b[1].forEach(i=>{if(!ids.has(i))err('post '+p.id+' bad doc card '+i)})})});console.log((MS.posts||[]).length+' blog posts')}
+Object.keys(MS.images||{}).forEach(k=>{if(!ids.has(k))err('image for unknown text '+k)});console.log(Object.keys(MS.images||{}).length+' pictures');
 process.exit(bad?1:0);

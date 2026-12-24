@@ -111,6 +111,8 @@ details.pg summary{cursor:pointer;font-weight:600;margin:.6rem 0}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .post{max-width:720px}.post p{font:1.08rem/1.75 var(--serif)}.post h2{font-family:var(--serif);margin-top:1.8rem}.post ul{font:1.05rem/1.7 var(--serif)}
 .post .meta{color:var(--muted);font-size:.9rem}.post blockquote{border-left:3px solid var(--accent2);margin:1rem 0;padding:.2rem 1rem;color:var(--muted)}
+.docimg{margin:1rem 0 1.4rem}.docimg img{max-width:100%;max-height:520px;border-radius:12px;display:block;background:var(--line)}.docimg figcaption{font-size:.8rem;color:var(--muted);margin-top:.4rem}
+.card.hasimg{overflow:hidden}.card .thumb{float:right;width:84px;height:84px;object-fit:cover;border-radius:10px;margin:0 0 .4rem .8rem;background:var(--line)}
 .storylist{counter-reset:s}.storylist .card{position:relative;padding-left:3.2rem}.storylist .card .n{position:absolute;left:1rem;top:1.05rem;font-weight:700;color:var(--accent);font-size:1.1rem}
 .done{color:#2e7d4f;font-weight:700;font-size:.85rem;margin-left:.4rem}
 .pager{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}.pager a{display:block;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;text-decoration:none;color:var(--fg);background:var(--card)}.pager a:hover{border-color:var(--accent)}.pager .lbl{display:block;color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}.pager .nx{text-align:right}
@@ -152,7 +154,10 @@ const X=id=>MS.texts.find(t=>t.id===id);
 const yrs=y=>y<0?`${-y} BCE`:`${y} CE`;
 const pill=v=>`<span class="pill" style="background:${MS.verdicts[v].color}">${MS.verdicts[v].label}</span>`;
 const flagP=t=>t.flag?pill(t.flag)+" ":"";
-const textCard=t=>`<a class="card" href="#text-${t.id}">${flagP(t)}<span class="k">${esc(T(t.t).name)} · ${esc(t.date)}</span><h3>${esc(t.name)}</h3><p>${esc(t.what)}</p></a>`;
+const IMG=MS.images||{};const imgSrc=(f,w)=>"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(f)+"?width="+w;
+const imgName=f=>f.replace(/\.[a-z]+$/i,"").replace(/_/g," ");
+const docFig=id=>{const m=IMG[id];if(!m)return"";const [f,a,l]=m;return `<figure class="docimg"><a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f)}" target="_blank" rel="noopener"><img src="${imgSrc(f,900)}" alt="${esc(imgName(f))}" loading="lazy"></a><figcaption>${esc(imgName(f))}. ${a?esc(a)+", ":""}${esc(l)}, via <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f)}" target="_blank" rel="noopener">Wikimedia Commons</a>. The picture may show a copy, a related object or an illustration; see the caption.</figcaption></figure>`};
+const textCard=t=>`<a class="card${IMG[t.id]?" hasimg":""}" href="#text-${t.id}">${IMG[t.id]?`<img class="thumb" src="${imgSrc(IMG[t.id][0],240)}" alt="" loading="lazy">`:""}${flagP(t)}<span class="k">${esc(T(t.t).name)} · ${esc(t.date)}</span><h3>${esc(t.name)}</h3><p>${esc(t.what)}</p></a>`;
 const parCard=p=>`<a class="card" href="#parallel-${p.id}">${pill(p.v)}<h3 style="margin-top:.5rem">${esc(p.title)}</h3><p>${esc(p.bible!=="—"?p.bible:"")}${p.bible!=="—"&&p.quran!=="—"?" · ":""}${esc(p.quran!=="—"?p.quran:"")}</p></a>`;
 
 const TAGN={theory:"Myth theory & comparative",bible:"Bible & ancient Israel",quran:"Qur'an & Islamic origins"};
@@ -241,7 +246,7 @@ const views={
   <div class="list" id="res">${list.map(textCard).join("")||"<p>No matches.</p>"}</div></section>`},
  text(id){const t=X(id);if(!t)return views.texts();const ps=MS.parallels.filter(p=>p.texts.includes(id));
   const D=docsFor(t.t),k=D.findIndex(x=>x.id===id),pv=D[k-1],nx=D[k+1];
-  return `<section><a class="back" href="#t-${t.t}">← ${esc(T(t.t).name)}</a><div class="crumb">Document ${k+1} of ${D.length} in <a href="#t-${t.t}">${esc(T(t.t).name)}</a>, oldest first</div><span class="k" style="display:block;margin-top:1rem">${esc(T(t.t).name)}</span><h1>${esc(t.name)}</h1>${flagP(t)}
+  return `<section><a class="back" href="#t-${t.t}">← ${esc(T(t.t).name)}</a><div class="crumb">Document ${k+1} of ${D.length} in <a href="#t-${t.t}">${esc(T(t.t).name)}</a>, oldest first</div><span class="k" style="display:block;margin-top:1rem">${esc(T(t.t).name)}</span><h1>${esc(t.name)}</h1>${flagP(t)}${docFig(id)}
   ${MY.inText(id).length?`<div class="note"><b>Myths told in this document:</b> ${MY.inText(id).map(m=>`<a href="#myth-${m.id}">${esc(m.title)}</a>`).join(" · ")}</div>`:""}
   <dl class="f">${(MS.features||[]).filter(f=>f.id===id||f.sections.some(x=>(x.items||[]).some(i=>i[3]===id))).map(f=>`<dt>Deep dive</dt><dd><a href="#feature-${f.id}">${esc(f.title)} ›</a></dd>`).join("")}<dt>Date</dt><dd>${esc(t.date)}</dd><dt>Oldest copy & where found</dt><dd>${esc(t.copy)}</dd><dt>Language</dt><dd>${esc(t.lang)}</dd>
   <dt>What it says</dt><dd>${esc(t.what)}</dd><dt>Historical setting</dt><dd>${esc(t.context)}</dd><dt>What scholars say</dt><dd>${esc(t.scholars)}</dd>
