@@ -2,7 +2,7 @@
 # Content files, in order: data.js, data2.js, data3.js, then nightly batches data/batch-YYYY-MM-DD.js (sorted by date).
 import glob
 s=open('template.html',encoding='utf-8').read()
-files=['data.js','data2.js','data3.js']+sorted(glob.glob('data/batch-*.js'))+sorted(glob.glob('data/feature-*.js'))+sorted(glob.glob('data/pron-*.js'))+sorted(glob.glob('data/lib-*.js'))
+files=['data.js','data2.js','data3.js']+sorted(glob.glob('data/batch-*.js'))+sorted(glob.glob('data/feature-*.js'))+sorted(glob.glob('data/pron-*.js'))+sorted(glob.glob('data/lib-*.js'))+sorted(glob.glob('data/myths-*.js'))
 data=''.join(open(f,encoding='utf-8').read()+'\n' for f in files)
 s=s.replace('<script>/*DATA*/</script>','<script>'+data+'</script>')
 open('site/index.html','w',encoding='utf-8').write(s)

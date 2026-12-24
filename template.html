@@ -117,7 +117,7 @@ details.pg summary{cursor:pointer;font-weight:600;margin:.6rem 0}
 <header class="site">
   <a class="logo" href="#home"><svg viewBox="0 0 512 512"><rect width="512" height="512" rx="96" fill="#2f3b52"/><circle cx="256" cy="256" r="176" fill="none" stroke="#e0b07c" stroke-width="18"/><path d="M146 206 256 140 366 206Z" fill="#fbfaf7"/><rect x="150" y="214" width="212" height="18" fill="#fbfaf7"/><rect x="166" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="215" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="271" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="320" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="140" y="356" width="232" height="20" fill="#e0b07c"/></svg> Mythology Sources</a>
   <nav class="tabs" id="nav">
-    <a href="#traditions">Mythologies</a><a href="#texts">Documents</a><a href="#features">Deep dives</a><a href="#parallels">Parallels</a><a href="#timeline">Timeline</a><a href="#library">Library</a><a href="#method">How we work</a>
+    <a href="#traditions">Mythologies</a><a href="#myths">Myths</a><a href="#texts">Documents</a><a href="#features">Deep dives</a><a href="#parallels">Parallels</a><a href="#timeline">Timeline</a><a href="#library">Library</a><a href="#method">How we work</a>
   </nav>
 </header>
 <main id="app"></main>
@@ -155,6 +155,10 @@ const LIB=(()=>{const A=[],W=[],M={};let cur=null;(MS.lib||"").split("\n").forEa
   a.tags=[...new Set((a.tags||"").split(",").map(x=>x.trim()).filter(Boolean))];a.works=[];if(M[a.id]){cur=M[a.id];return}A.push(a);M[a.id]=a;cur=a;return}
  const m=l.match(/^(\d{3,4})\|(.+)\|([BATRE])$/);if(m&&cur){const w={y:+m[1],title:m[2],k:m[3],a:cur,doi:(MS.libDoi||{})[cur.id+"|"+m[2]]||""};cur.works.push(w);W.push(w)}});
  A.forEach(a=>a.works.sort((x,y)=>x.y-y.y));return {A,W,byId:Object.fromEntries(A.map(a=>[a.id,a]))}})();
+const MY=(()=>{const L=[],B={};let t=null;(MS.myths||"").split("\n").forEach(l=>{l=l.trim();if(!l||l.startsWith("//"))return;if(l[0]==="#"){t=l.slice(1).trim();return}
+ const f=l.split("|");if(f.length<5||!t)return;const m={id:f[0],t,title:f[1],sum:f[2],src:f[3].split(",").map(x=>x.trim()).filter(Boolean),refs:f[4]};if(B[m.id])return;B[m.id]=m;L.push(m)});
+ L.sort((a,b)=>a.title.localeCompare(b.title));return {L,B,by:t=>L.filter(m=>m.t===t),inText:id=>L.filter(m=>m.src.includes(id))}})();
+const mythCard=m=>`<a class="card" href="#myth-${m.id}"><span class="k">${esc(T(m.t)?T(m.t).name:m.t)}</span><h3>${esc(m.title)}${doneTag("m",m.id)}</h3><p>${esc(m.sum.length>160?m.sum.slice(0,160)+"…":m.sum)}</p></a>`;
 const LIBTAGS=(()=>{const c={};LIB.A.forEach(a=>a.tags.forEach(t=>c[t]=(c[t]||0)+1));return ["theory",...MS.traditions.map(t=>t.id),"bible","quran"].filter(t=>c[t]).map(t=>[t,c[t]])})();
 const wlink=w=>(w.doi?`<a class="lk" href="https://doi.org/${esc(w.doi)}" target="_blank" rel="noopener">DOI</a>`:"")+`<a class="lk" href="https://search.worldcat.org/search?q=${encodeURIComponent(w.title.replace(/\s*\(.*?\)\s*/g," ")+" "+w.a.name.split(/ and |,/)[0])}" target="_blank" rel="noopener">Find in a library</a>`;
 const authCard=a=>`<a class="card authcard" href="#author-${a.id}"><span class="k">${esc(a.role)}${a.dates?" · "+esc(a.dates):""}</span><h3>${esc(a.name)}</h3><p>${esc(a.why)}</p><p class="w">${a.works.slice(0,2).map(w=>esc(w.title.split(" (")[0])+" ("+w.y+")").join(" · ")}${a.works.length>2?` · +${a.works.length-2} more`:""}</p></a>`;
@@ -189,7 +193,7 @@ const views={
   const st=storiesFor(id);const au=LIB.A.filter(a=>a.tags.includes(id));const nRead=st.filter(f=>isRead("f",f.id)).length;
   const firstUnread=st.find(f=>!isRead("f",f.id));let n=0;
   return `<section><a class="back" href="#traditions">← All mythologies</a><span class="k" style="display:block;margin-top:1rem">${esc(t.region)} · ${esc(t.span)}</span><h1>${esc(t.name)}</h1><p class="lede">${esc(t.intro)}</p>
-  <div class="pathbar"><a href="#" data-go="s-start">1 · Start here</a>${st.length?`<a href="#" data-go="s-stories">2 · The stories (${st.length})</a>`:""}<a href="#" data-go="s-docs">${st.length?3:2} · Documents (${ts.length})</a>${ps.length?`<a href="#" data-go="s-par">${st.length?4:3} · Bible & Qur'an (${ps.length})</a>`:""}${au.length?`<a href="#" data-go="s-read">Read further (${au.length} authors)</a>`:""}</div>
+  <div class="pathbar"><a href="#" data-go="s-start">1 · Start here</a>${st.length?`<a href="#" data-go="s-stories">2 · The stories (${st.length})</a>`:""}${MY.by(id).length?`<a href="#" data-go="s-myths">Myths (${MY.by(id).length})</a>`:""}<a href="#" data-go="s-docs">${st.length?3:2} · Documents (${ts.length})</a>${ps.length?`<a href="#" data-go="s-par">${st.length?4:3} · Bible & Qur'an (${ps.length})</a>`:""}${au.length?`<a href="#" data-go="s-read">Read further (${au.length} authors)</a>`:""}</div>
   ${st.length?`<div class="cont"><b>${nRead?`You've read ${nRead} of ${st.length} stories.`:"Suggested path:"}</b> ${firstUnread?`Continue with <a href="#feature-${firstUnread.id}">${esc(firstUnread.title)} →</a>`:`All stories read — try the <a href="#" data-go="s-docs">documents</a>.`}</div>`:""}
   </section>
   <section class="step" id="s-start"><span class="num">${++n}</span><h2>Start here: where our knowledge comes from</h2>
@@ -198,6 +202,7 @@ const views={
   ${id==="norse"&&PR.length?`<div class="note"><b>Pronunciation:</b> tap any underlined name with a speaker icon to hear it, or open the <a href="#t-norse" data-openguide>full guide</a> at the bottom of this page.</div>`:""}</section>
   ${st.length?`<section class="step" id="s-stories"><span class="num">${++n}</span><h2>The stories, in reading order</h2><p class="sub">Each one tells a myth in full with every version and where it was found. Read them in order, or jump in anywhere.</p>
   <div class="list storylist">${st.map((f,i)=>`<a class="card" href="#feature-${f.id}"><span class="n">${i+1}</span><span class="k">${esc(f.kicker)}</span><h3>${esc(f.title)}${doneTag("f",f.id)}</h3><p>${esc(f.lede.slice(0,170))}…</p></a>`).join("")}</div></section>`:""}
+  ${MY.by(id).length?`<section class="step" id="s-myths"><span class="num">${++n}</span><h2>All the myths, A–Z</h2><p class="sub">${MY.by(id).length} myths, each linked to the documents it comes from.</p><div class="grid">${MY.by(id).slice(0,12).map(mythCard).join("")}</div>${MY.by(id).length>12?`<p><a class="cta ghost" href="#myths-${id}">All ${MY.by(id).length} ${esc(t.name)} myths ›</a></p>`:""}</section>`:""}
   <section class="step" id="s-docs"><span class="num">${++n}</span><h2>The original documents, oldest first</h2><p class="sub">${ts.length} documents and finds. Each page has a ‘Next’ button so you can read straight through.</p>
   <div class="list">${ts.slice(0,12).map(textCard).join("")}</div>${ts.length>12?`<details><summary class="cta ghost" style="display:inline-block;margin-top:1rem;cursor:pointer">Show all ${ts.length} documents</summary><div class="list" style="margin-top:1rem">${ts.slice(12).map(textCard).join("")}</div></details>`:""}</section>
   ${ps.length?`<section class="step" id="s-par"><span class="num">${++n}</span><h2>Compare with the Bible and the Qur'an</h2><div class="grid">${ps.map(parCard).join("")}</div></section>`:""}
@@ -213,6 +218,7 @@ const views={
  text(id){const t=X(id);if(!t)return views.texts();const ps=MS.parallels.filter(p=>p.texts.includes(id));
   const D=docsFor(t.t),k=D.findIndex(x=>x.id===id),pv=D[k-1],nx=D[k+1];
   return `<section><a class="back" href="#t-${t.t}">← ${esc(T(t.t).name)}</a><div class="crumb">Document ${k+1} of ${D.length} in <a href="#t-${t.t}">${esc(T(t.t).name)}</a>, oldest first</div><span class="k" style="display:block;margin-top:1rem">${esc(T(t.t).name)}</span><h1>${esc(t.name)}</h1>${flagP(t)}
+  ${MY.inText(id).length?`<div class="note"><b>Myths told in this document:</b> ${MY.inText(id).map(m=>`<a href="#myth-${m.id}">${esc(m.title)}</a>`).join(" · ")}</div>`:""}
   <dl class="f">${(MS.features||[]).filter(f=>f.id===id||f.sections.some(x=>(x.items||[]).some(i=>i[3]===id))).map(f=>`<dt>Deep dive</dt><dd><a href="#feature-${f.id}">${esc(f.title)} ›</a></dd>`).join("")}<dt>Date</dt><dd>${esc(t.date)}</dd><dt>Oldest copy & where found</dt><dd>${esc(t.copy)}</dd><dt>Language</dt><dd>${esc(t.lang)}</dd>
   <dt>What it says</dt><dd>${esc(t.what)}</dd><dt>Historical setting</dt><dd>${esc(t.context)}</dd><dt>What scholars say</dt><dd>${esc(t.scholars)}</dd>
   <dt>Ask</dt><dd><a href="#" data-ask="${esc("Tell me more about "+t.name+": how reliable is the evidence and what do scholars debate?")}">Ask the Oracle about this ›</a></dd>
@@ -253,6 +259,20 @@ const views={
  scholars(){return views.library("")},
  scholarsOld(){return `<section><h1>Scholars and books</h1><p class="sub">University historians, archaeologists and philologists whose published work this site summarises. Where they disagree, the entries say so.</p>
   <div class="cols">${MS.scholars.map(g=>`<div class="card"><span class="k">${esc(g[0])}</span>${g[1].map(s=>`<p><b style="color:var(--fg)">${esc(s[0])}</b> — ${esc(s[1])}</p>`).join("")}</div>`).join("")}</div></section>`},
+ myths(tag){tag=tag||"";const q=(state.myq||"").toLowerCase();const L=MY.L.filter(m=>(!tag||m.t===tag)&&(!q||[m.title,m.sum,m.refs].join(" ").toLowerCase().includes(q)));
+  const c={};MY.L.forEach(m=>c[m.t]=(c[m.t]||0)+1);
+  const body=`<p class="sub">${L.length} myths${tag?" in "+esc(T(tag).name):""}, A–Z</p><div class="grid">${L.slice(0,300).map(mythCard).join("")||"<p>No matches.</p>"}</div>${L.length>300?`<p class="sub">Showing 300 of ${L.length} — search or pick a mythology to narrow.</p>`:""}`;
+  return `<section><h1>Myths</h1><p class="lede">${MY.L.length} individual myths and legends, each told briefly and tied to the ancient documents it comes from, with exact references so you can read the source yourself.</p>
+  <input id="myq" class="search" placeholder="Search myths, gods, heroes…" value="${esc(state.myq||"")}" style="width:100%;padding:.7rem 1rem;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:1rem;margin:.5rem 0 1rem">
+  <div class="chips"><a class="chip ${!tag?"on":""}" href="#myths">All</a>${MS.traditions.filter(t=>c[t.id]).map(t=>`<a class="chip ${tag===t.id?"on":""}" href="#myths-${t.id}">${esc(t.name)} <span style="opacity:.6">${c[t.id]}</span></a>`).join("")}</div>
+  <div id="myres">${body}</div></section>`},
+ myth(id){const m=MY.B[id];if(!m)return views.myths();const L=MY.by(m.t),k=L.indexOf(m),pv=L[k-1],nx=L[k+1];const docs=m.src.map(X).filter(Boolean);
+  const rel=MY.L.filter(x=>x!==m&&x.src.some(s=>m.src.includes(s))).slice(0,6);
+  return `<section><a class="back" href="#myths-${m.t}">← ${esc(T(m.t).name)} myths</a><div class="crumb">Myth ${k+1} of ${L.length} in <a href="#t-${m.t}">${esc(T(m.t).name)}</a>, A–Z</div><span class="k" style="display:block;margin-top:1rem">${esc(T(m.t).name)}</span><h1>${esc(m.title)}</h1>
+  <p class="lede">${esc(m.sum)}</p><dl class="f"><dt>Where to read it</dt><dd>${esc(m.refs)}</dd></dl>
+  ${docs.length?`<h2>The source documents</h2><div class="list">${docs.map(textCard).join("")}</div>`:""}
+  ${rel.length?`<h2>Other myths from the same sources</h2><div class="grid">${rel.map(mythCard).join("")}</div>`:""}
+  ${pager(pv?["#myth-"+pv.id,pv.title]:null,nx?["#myth-"+nx.id,nx.title]:null,["#myths-"+m.t,T(m.t).name+" myths"])}</section>`},
  library(tag){tag=tag||"";const q=(state.libq||"").toLowerCase();const mode=state.libmode||"authors";
   const inTag=a=>!tag||a.tags.includes(tag);
   let body;
@@ -283,8 +303,10 @@ const views={
 };
 const state={trad:""};
 function render(){const h=location.hash.replace(/^#\/?/,"");const i=h.search(/[-\/]/);const r=i>0?h.slice(0,i):h,a=i>0?h.slice(i+1):"";const v=views[r]?r:"home";
-  $("#app").innerHTML=views[v](a);document.querySelectorAll("#nav a").forEach(x=>{const n=x.getAttribute("href").slice(1);x.classList.toggle("on",n===v||(n==="traditions"&&v==="t")||(n==="texts"&&v==="text")||(n==="parallels"&&v==="parallel")||(n==="features"&&v==="feature")||(n==="library"&&(v==="author"||v==="scholars")))});
+  $("#app").innerHTML=views[v](a);document.querySelectorAll("#nav a").forEach(x=>{const n=x.getAttribute("href").slice(1);x.classList.toggle("on",n===v||(n==="traditions"&&v==="t")||(n==="texts"&&v==="text")||(n==="parallels"&&v==="parallel")||(n==="features"&&v==="feature")||(n==="library"&&(v==="author"||v==="scholars"))||(n==="myths"&&v==="myth"))});
   if(v==="feature"&&(MS.features||[]).find(x=>x.id===a))markRead("f",a);if(v==="text"&&X(a))markRead("d",a);
+  if(v==="myth")markRead("m",a);
+  if(v==="myths"){const q=$("#myq");q.oninput=()=>{state.myq=q.value;const d=document.createElement("div");d.innerHTML=views.myths(a);$("#myres").outerHTML=d.querySelector("#myres").outerHTML};}
   if(v==="library"){const q=$("#lq");q.oninput=()=>{state.libq=q.value;$("#libres").outerHTML=(()=>{const d=document.createElement("div");d.innerHTML=views.library(a);return d.querySelector("#libres").outerHTML})()};
    document.querySelectorAll("[data-lm]").forEach(x=>x.onclick=e=>{e.preventDefault();state.libmode=x.dataset.lm;render()})}
 
