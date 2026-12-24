@@ -48,5 +48,9 @@ MS.libDoi={
 "jesch|The Viking Diaspora": "10.4324/9781315708331",
 "dubois|Finnish Folk Poetry and the Kalevala": "10.4324/9781315861531",
 "smitchell|Heroic Sagas and Ballads": "10.7591/9781501735974",
-"smitchell|Witchcraft and Magic in the Nordic Middle Ages": "10.9783/9780812203714"
+"smitchell|Witchcraft and Magic in the Nordic Middle Ages": "10.9783/9780812203714",
+"mlwest|The East Face of Helicon": "10.1093/oso/9780198150428.001.0001",
+"finlay|Fagrskinna, a Catalogue of the Kings of Norway": "10.1163/9789047402404",
+"sethe|Die altaegyptischen Pyramidentexte (4 vols., 1908–22)": "10.1515/9783112797334",
+"borghouts|Ancient Egyptian Magical Texts": "10.1163/9789004669680"
 };
