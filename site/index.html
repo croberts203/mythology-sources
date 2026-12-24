@@ -113,6 +113,7 @@ details.pg summary{cursor:pointer;font-weight:600;margin:.6rem 0}
 .post .meta{color:var(--muted);font-size:.9rem}.post blockquote{border-left:3px solid var(--accent2);margin:1rem 0;padding:.2rem 1rem;color:var(--muted)}
 .docimg{margin:1rem 0 1.4rem}.docimg img{max-width:100%;max-height:520px;border-radius:12px;display:block;background:var(--line)}.docimg figcaption{font-size:.8rem;color:var(--muted);margin-top:.4rem}
 .card.hasimg{overflow:hidden}.card .thumb{float:right;width:84px;height:84px;object-fit:cover;border-radius:10px;margin:0 0 .4rem .8rem;background:var(--line)}
+.era{border-top:1px solid var(--line);padding:.6rem 0}.era summary{cursor:pointer;font-size:1.1rem;padding:.3rem 0}
 .storylist{counter-reset:s}.storylist .card{position:relative;padding-left:3.2rem}.storylist .card .n{position:absolute;left:1rem;top:1.05rem;font-weight:700;color:var(--accent);font-size:1.1rem}
 .done{color:#2e7d4f;font-weight:700;font-size:.85rem;margin-left:.4rem}
 .pager{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}.pager a{display:block;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;text-decoration:none;color:var(--fg);background:var(--card)}.pager a:hover{border-color:var(--accent)}.pager .lbl{display:block;color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}.pager .nx{text-align:right}
@@ -128,7 +129,7 @@ details.pg summary{cursor:pointer;font-weight:600;margin:.6rem 0}
 <header class="site">
   <a class="logo" href="#home"><svg viewBox="0 0 512 512"><rect width="512" height="512" rx="96" fill="#2f3b52"/><circle cx="256" cy="256" r="176" fill="none" stroke="#e0b07c" stroke-width="18"/><path d="M146 206 256 140 366 206Z" fill="#fbfaf7"/><rect x="150" y="214" width="212" height="18" fill="#fbfaf7"/><rect x="166" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="215" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="271" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="320" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="140" y="356" width="232" height="20" fill="#e0b07c"/></svg> Mythology Sources</a>
   <nav class="tabs" id="nav">
-    <a href="#traditions">Mythologies</a><a href="#myths">Myths</a><a href="#blog">Blog</a><a href="#texts">Documents</a><a href="#features">Deep dives</a><a href="#parallels">Parallels</a><a href="#timeline">Timeline</a><a href="#library">Library</a><a href="#method">How we work</a>
+    <a href="#traditions">Mythologies</a><a href="#myths">Myths</a><a href="#chronicle">Chronicle</a><a href="#blog">Blog</a><a href="#texts">Documents</a><a href="#features">Deep dives</a><a href="#parallels">Parallels</a><a href="#timeline">Timeline</a><a href="#library">Library</a><a href="#method">How we work</a>
   </nav>
 </header>
 <main id="app"></main>
@@ -14892,6 +14893,97 @@ fi-turul|The turul bird|Emese dreams a turul bird impregnates her; her son Álmo
 fi-whitestag|The white stag|Hunor and Magor chase a white stag and become ancestors of the Huns and Hungarians.|kezai|Simon of Kéza, Gesta 1.4–5
 `;
 
+// Myths catalogue, part 5 (filling the thinnest traditions)
+MS.myths = (MS.myths||"") + `
+#african
+af-kurukanfuga|The assembly at Kurukan Fuga|After his victory Sundiata gathers the clans and divides rights and duties, founding the empire of Mali.|sundiata|Niane, Sundiata 14
+af-mwindounder|Mwindo in the underworld|Mwindo follows his father into the underworld, passes the tests of its ruler and brings him back.|mwindo|Biebuyck, The Mwindo Epic
+af-kirimu|Mwindo and the dragon Kirimu|Mwindo kills the dragon Kirimu; Lightning takes him to the sky for a year to punish his pride and teach him respect for life.|mwindo|Biebuyck, The Mwindo Epic
+af-wisdompot|Anansi's pot of wisdom|Anansi tries to hide all the world's wisdom in a pot at the top of a tree; when he falls, wisdom scatters to everyone.|anansi|Akan tradition; Rattray, Akan-Ashanti Folk-Tales
+af-gumman|Anansi and the gum man|Anansi sticks fast to a figure covered in sticky gum, a story later told in the Americas as the 'tar baby'.|anansi|Rattray, Akan-Ashanti Folk-Tales
+af-solomontrick|Solomon tricks the Queen of Sheba|Solomon promises not to take Makeda by force if she takes nothing of his, then serves salty food so she drinks his water.|kebranagast|Kebra Nagast 29–30
+af-oduduwatake|Odùduwà takes the task|When Obàtálá falls asleep drunk, Odùduwà takes the chain and the earth and creates the land at Ile-Ife.|ife,ifa|Ile-Ife traditions (Olupona)
+af-esu|Èṣù's two-coloured hat|Èṣù walks between two friends' fields in a hat red on one side and black on the other, so they quarrel over its colour.|ifa|Yoruba tradition (Pelton, The Trickster in West Africa)
+af-sango|Ṣàngó becomes the thunder god|The fiery king of Oyo, driven from power, dies and returns as the orisha of thunder; his followers say 'the king did not hang'.|ifa|Yoruba tradition (Johnson, History of the Yorubas)
+af-rope|God withdraws from the Dinka|Heaven and earth were joined by a rope; when it was cut, God withdrew and suffering began.|dinka|Lienhardt, Divinity and Experience
+af-legba|Legba the messenger|The Fon trickster Legba carries messages between Mawu-Lisa and the other gods.|dahomey|Herskovits, Dahomey
+af-dan|Dan, the rainbow serpent|The serpent Dan coils round the earth and holds it together.|dahomey|Herskovits, Dahomey
+af-eri|Eri comes down from the sky|The Igbo culture hero Eri descends from the sky to found the sacred kingship of Nri.|igboukwu|Nri traditions (Onwuejeogwu)
+af-ogiso|The Ogiso, kings of the sky|Before the present dynasty, Benin was ruled by the Ogiso, 'kings of the sky'.|beninbronzes|Benin court tradition (Egharevba)
+af-yaaasantewaa|Yaa Asantewaa and the Golden Stool|When the British governor demanded to sit on the Golden Stool in 1900, the queen mother Yaa Asantewaa led the war to protect it.|goldenstool|McCaskie; Asante tradition
+#nativeamerican
+na-saplingflint|Sapling and Flint|Sky Woman's grandsons, the good Sapling and the troublesome Flint, shape the world in rivalry.|skywoman|Hewitt, Iroquoian Cosmology
+na-monsterslayer|Monster Slayer and Born for Water|Changing Woman's twin sons visit their father the Sun and kill the monsters that ravage the land.|dine|Matthews, Navaho Legends (1897); Zolbrod
+na-firstman|First Man and First Woman|The first pair are made from two ears of corn in the lower worlds.|dine|Matthews, Navaho Legends
+na-tadodaho|Tadodaho's hair of snakes|The Onondaga chief Tadodaho, with snakes in his hair, is healed when the Peacemaker combs them out.|greatlaw|Great Law of Peace
+na-katsinam|The katsinam|The Hopi katsina spirits live in the San Francisco Peaks and come to the villages half the year.|hopi|Hopi tradition (Courlander)
+na-maasaw|Maasaw|The guardian of the fourth world, Maasaw, gives the Hopi their land on condition of humble living.|hopi|Hopi tradition (Malotki & Lomatuway'ma)
+na-brokenhoop|The broken hoop|Black Elk mourns that the nation's sacred hoop was broken at Wounded Knee.|blackelk|Neihardt, Black Elk Speaks 25
+na-cornmaidens|The Corn Maidens|The Corn Maidens flee when they are mistreated, and the people must win them back.|zuni|Cushing, Zuñi Breadstuff; Bunzel
+na-mothercorn|Mother Corn|In the Pawnee Hako ceremony, Mother Corn leads the procession to the adopted child.|hako|Fletcher, The Hako
+#andean
+an-tutayquiri|Tutayquiri's conquests|Pariacaca's son Tutayquiri leads the conquest of the lowland Yunca peoples.|huarochiri|Huarochirí Manuscript 11–12
+an-ayarcachi|Ayar Cachi sealed in the cave|The strongest brother, whose slingshots break hills, is tricked back into the cave and sealed in.|betanzos|Betanzos 1.4
+an-pururaucas|The stones that became soldiers|When the Chanca attack Cuzco, the young Pachacuti is helped by stones that turn into warriors.|betanzos|Betanzos 1.8–9
+an-intiraymi|Inti Raymi|The Inca festival of the sun at the winter solstice.|garcilaso|Garcilaso, Royal Commentaries 6.20–23
+an-goldengarden|The golden garden of the Coricancha|The sun temple's garden held plants and animals of gold and silver.|garcilaso|Garcilaso, Royal Commentaries 3.24
+#australian
+au-wandjinaflood|The Wandjina's flood|When people mistreat a sacred bird, the Wandjina send rain and flood to drown them.|wandjina|Kimberley tradition (Mowaljarlai)
+au-ngurunderisky|Ngurunderi goes to the sky|After the wives drown, Ngurunderi enters the spirit world and his canoe becomes the Milky Way.|ngurunderi|Ngarrindjeri tradition (Clarke)
+au-dillybags|The stolen dilly bags|The Djanggawul brothers steal the sisters' sacred objects, and men take over ritual.|djanggawul|Berndt, Djanggawul
+au-bora|The first bora|Baiame establishes the bora initiation ground and its laws.|baiame|Howitt (1904)
+au-arrernteancestors|Ancestors of the tjurunga|Arrernte ancestors leave their spirit in tjurunga stones.|strehlowsongs|Strehlow, Songs of Central Australia
+#arabian
+ar-almaqah|Almaqah|The chief god of Saba, honoured at the temple of Mārib.|almaqah|Sabaean inscriptions
+ar-allatsafa|Allāt in the desert|Safaitic graffiti ask Allāt for peace and rain.|safaitic|Safaitic inscriptions (Al-Jallad)
+ar-muallaqa|The abandoned campsite|Imruʾ al-Qays opens his ode by weeping at the traces of his beloved's camp.|muallaqat|Muʿallaqa of Imruʾ al-Qays
+ar-belbattle|Bel fights the monster|At Palmyra, Bel fights a serpent-legged monster in a relief from his temple.|palmyrabel|Temple of Bel relief
+ar-kahl|Kahl of Qaryat al-Faw|The god Kahl protects the tombs and city of Kinda.|qaryatalfaw|Qaryat al-Faw inscriptions
+#korean
+ko-beartiger|The bear and the tiger|A bear and a tiger ask to become human; only the bear endures 21 days in a cave on garlic and mugwort.|dangun|Samguk yusa 1
+ko-yuhwa|Yuhwa and the sunlight|Locked away by King Geumwa, Yuhwa is touched by sunlight and lays the egg of Jumong.|tongmyong,samguksagi|Samguk sagi 13; Lay of King Tongmyŏng
+ko-heo|Queen Heo crosses the sea|Princess Hŏ Hwang-ok sails from Ayut'a with a stone pagoda to calm the waves and marries King Suro.|garak|Samguk yusa, Karakguk-gi
+ko-twosuns|Daebyeol and Sobyeol shoot the suns|The twin brothers shoot down a sun and a moon to end the scorching heat.|cheonjiwang|Cheonjiwang bon-puri
+#siberian
+si-urungajyy|Ürüng Ajyy Toyon|The Sakha supreme god of the Upper World sends heroes to protect the Middle World.|olonkho|Sakha olonkho
+si-whalegift|The Chukchi whale feast|Whales are welcomed as guests and sent back to the sea so they will return.|bogoras|Bogoras, The Chukchee
+#tibetan
+ti-hor|Gesar and the king of Hor|The king of Hor carries off Gesar's wife; Gesar returns in disguise and defeats him.|gesar|Epic of Gesar
+ti-northdemon|Gesar and the demon of the north|Gesar goes north to kill a man-eating demon king.|gesar|Epic of Gesar
+ti-nyatri|Nyatri Tsenpo arrives|The first king descends at Yarlung and is taken by herdsmen as a god.|oldtibetanchronicle|Old Tibetan Chronicle
+#southeastasian
+sea-benyakai|Benyakai floats as Sita|The demoness Benyakai disguises herself as Sita's corpse to trick Rama.|ramakien|Ramakien
+sea-badang|Badang the strongman|A slave gains superhuman strength from a water spirit and serves the king.|malayannals|Sejarah Melayu 6
+sea-swordfish|The swordfish attack|Swordfish attack Singapura; a boy suggests a wall of banana trunks, and the jealous king has him killed.|malayannals|Sejarah Melayu 10
+sea-sontinh|The mountain god and the water god|Sơn Tinh wins the princess; the water god Thủy Tinh floods the land each year in revenge.|linhnam|Lĩnh Nam chích quái
+sea-banhchung|The square and round rice cakes|Prince Lang Liêu offers square and round rice cakes for earth and sky and wins the throne.|linhnam|Lĩnh Nam chích quái
+#southamerican
+sam-deminan|Deminán and the turtle woman|One of four brothers gets a swelling on his back from which a turtle is born.|pane|Pané, Relación 10–11
+sam-maire|Maire the transformer|The Tupinambá hero Maire changes people into animals.|lery|Thevet, Cosmographie universelle
+sam-kreeh|The Moon flees the Sun|After the men's revolt, the moon woman Kreeh flees into the sky, pursued by her husband the Sun.|hain|Chapman, Drama and Power
+#scythian
+sc-sauromatians|The Amazons and the Scythians|Scythian youths marry Amazons, and their children become the Sauromatians.|herodotus4|Herodotus 4.110–117
+sc-anacharsis|Anacharsis|The wise Scythian Anacharsis is killed for performing Greek rites of the Mother of the Gods.|herodotus4|Herodotus 4.76–77
+sc-skyles|Skyles|A Scythian king secretly worships Dionysus in a Greek city and is killed by his people.|herodotus4|Herodotus 4.78–80
+sc-ares|The sword of Ares|The Scythians worship Ares as an iron sword on a great pile of brushwood.|herodotus4|Herodotus 4.62
+#melanesian
+mel-qatflood|Qat sails away|Qat builds a great canoe, and in a flood he sails away, promising to return.|codrington|Codrington, The Melanesians
+mel-tagaro|Tagaro|The Vanuatu creator Tagaro and his foolish brother Suqe.|codrington|Codrington, The Melanesians
+#etruscan
+et-cacu|Cacu the seer|The singing seer Cacu is captured by the brothers Vipinas.|etruscanmirrors|Bolsena mirror (British Museum)
+et-pava|Pava Tarchies reads the liver|The young seer Pava Tarchies reads a liver before an audience.|etruscanmirrors|Tuscania mirror (Florence)
+#armenian
+am-tork|Tork Angegh|The ugly giant Tork hurls boulders at enemy ships.|khorenatsi|Movses Khorenatsi, History 2.8
+am-artavazd|Artavazd chained in Masis|King Artavazd, cursed by his father, is chained in a cave on Mount Masis; dogs gnaw his chains.|khorenatsi|Movses Khorenatsi, History 2.61
+#caucasian
+cau-sosruquo|Sosruquo born from stone|The Circassian hero Sosruquo is born from a stone and tempered by the smith.|nartsagas|Colarusso, Nart Sagas
+cau-nartsend|The end of the Narts|Offered long life without fame or short life with glory, the Narts choose glory and perish.|nartsagas|Nart Sagas (Ossetian)
+#turkic
+tu-boghach|Boghach Khan|The son of Dirse Khan is named after killing a bull, then wounded by jealous men and healed by his mother.|dedekorkut|Book of Dede Korkut, story 1
+tu-bamsi|Bamsı Beyrek|The hero Beyrek is captive for sixteen years and returns on his bride's wedding day in disguise.|dedekorkut|Book of Dede Korkut, story 3
+tu-delidumrul|Deli Dumrul fights death|Deli Dumrul challenges the angel of death and is spared when his wife offers her life.|dedekorkut|Book of Dede Korkut, story 5
+`;
+
 // Blog posts. Body blocks: ["p",text] ["h",heading] ["ul",[items]] ["q",quote] ["myths",[ids]] ["docs",[ids]]
 // Inline links: [[myth:id|label]] [[text:id|label]] [[parallel:id|label]] [[feature:id|label]] [[t:id|label]]
 MS.posts = (MS.posts||[]).concat([
@@ -16163,6 +16255,7 @@ const views={
   const c={};MY.L.forEach(m=>c[m.t]=(c[m.t]||0)+1);
   const body=`<p class="sub">${L.length} myths${tag?" in "+esc(T(tag).name):""}, A–Z</p><div class="grid">${L.slice(0,300).map(mythCard).join("")||"<p>No matches.</p>"}</div>${L.length>300?`<p class="sub">Showing 300 of ${L.length} — search or pick a mythology to narrow.</p>`:""}`;
   return `<section><h1>Myths</h1><p class="lede">${MY.L.length} individual myths and legends, each told briefly and tied to the ancient documents it comes from, with exact references so you can read the source yourself.</p>
+  <p><a class="cta ghost" href="#chronicle">See them in historical order ›</a></p>
   <input id="myq" class="search" placeholder="Search myths, gods, heroes…" value="${esc(state.myq||"")}" style="width:100%;padding:.7rem 1rem;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:1rem;margin:.5rem 0 1rem">
   <div class="chips"><a class="chip ${!tag?"on":""}" href="#myths">All</a>${MS.traditions.filter(t=>c[t.id]).map(t=>`<a class="chip ${tag===t.id?"on":""}" href="#myths-${t.id}">${esc(t.name)} <span style="opacity:.6">${c[t.id]}</span></a>`).join("")}</div>
   <div id="myres">${body}</div></section>`},
@@ -16186,6 +16279,15 @@ const views={
  news(a){const m={welcome:["You're confirmed!","Thank you for confirming. Myth of the Week will arrive in your inbox. Your Starter Guide is below if you haven't downloaded it yet."],unsubscribed:["You've been unsubscribed","You won't get any more emails from us. If that was a mistake, you can sign up again below."]}[a]||["Myth of the Week","Sign up below."];
   return `<section><h1>${m[0]}</h1><p class="lede">${m[1]}</p><p><a class="cta" href="${GUIDE}" download>Download the Starter Guide (PDF)</a> <a class="cta ghost" href="#blog">Read the blog</a></p></section>${a==="welcome"?"":subBox("site",true)}`},
  subscribe(){return `<section><h1>Subscribe</h1><p class="lede">Free, one email a week, and a Starter Guide to download straight away.</p></section>${subBox("site",true)}`},
+ chronicle(tag){tag=tag||"";const yr=m=>{const ys=m.src.map(X).filter(Boolean).map(d=>d.yr);return ys.length?Math.min(...ys):9999};
+  const L=MY.L.filter(m=>!tag||m.t===tag).map(m=>[yr(m),m]).sort((a,b)=>a[0]-b[0]||a[1].title.localeCompare(b[1].title));
+  const ER=[[-99999,-2000,"Before 2000 BCE","The first written myths: Sumerian tablets and the Egyptian Pyramid Texts."],[-2000,-1000,"2000–1000 BCE","Babylon, Ugarit, the Hittites and Egypt's New Kingdom; the Rigveda is composed orally."],[-1000,-500,"1000–500 BCE","Homer, Hesiod, Assyria and the earliest biblical writing; Chinese classics take shape."],[-500,0,"500 BCE – 1 CE","Greek tragedy and philosophy, Persia, the Hellenistic world and the Dead Sea Scrolls."],[0,500,"1–500 CE","Rome, Nag Hammadi, the Puranas, Han and post-Han China, the Maya Classic period."],[500,1000,"500–1000 CE","Japan's Kojiki, Dunhuang, Irish and Old English writing, Tibet's first records."],[1000,1500,"1000–1500 CE","Icelandic Eddas and sagas, Welsh and Irish manuscripts, Persian epic, the Mongols."],[1500,1800,"1500–1800 CE","Spanish chronicles of the Americas, the Popol Vuh, Malay and Thai epics."],[1800,99999,"1800 – today","Oral traditions written down: Africa, the Pacific, Australia, Siberia and the Americas."]];
+  const c={};MY.L.forEach(m=>c[m.t]=(c[m.t]||0)+1);
+  const fy=y=>y===9999?"undated":y<0?(-y)+" BCE":y+" CE";
+  return `<section><h1>Chronicle of myths</h1><p class="lede">Every myth on the site placed in history by the date of its oldest surviving source — ${L.length} myths from the first clay tablets to traditions recorded in our own time.</p>
+  <p class="sub">The date is when the story is first written down or recorded, not when it was first told; many myths are much older than their oldest copy.</p>
+  <div class="chips"><a class="chip ${!tag?"on":""}" href="#chronicle">All</a>${MS.traditions.filter(t=>c[t.id]).map(t=>`<a class="chip ${tag===t.id?"on":""}" href="#chronicle-${t.id}">${esc(t.name)}</a>`).join("")}</div>
+  ${ER.map(([a,b,name,note],i)=>{const g=L.filter(([y])=>y>=a&&y<b);if(!g.length)return"";return `<details class="era" ${i<2||tag?"open":""}><summary><b>${name}</b> <span class="sub">· ${g.length} myths</span></summary><p class="sub">${note}</p><ul class="works">${g.map(([y,m])=>`<li><span class="yr">${fy(y)}</span> <a href="#myth-${m.id}"><b>${esc(m.title)}</b></a> <span class="kind">${esc(T(m.t)?T(m.t).name:m.t)}</span></li>`).join("")}</ul></details>`}).join("")}</section>`},
  library(tag){tag=tag||"";const q=(state.libq||"").toLowerCase();const mode=state.libmode||"authors";
   const inTag=a=>!tag||a.tags.includes(tag);
   let body;

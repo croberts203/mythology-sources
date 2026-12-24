@@ -113,6 +113,7 @@ details.pg summary{cursor:pointer;font-weight:600;margin:.6rem 0}
 .post .meta{color:var(--muted);font-size:.9rem}.post blockquote{border-left:3px solid var(--accent2);margin:1rem 0;padding:.2rem 1rem;color:var(--muted)}
 .docimg{margin:1rem 0 1.4rem}.docimg img{max-width:100%;max-height:520px;border-radius:12px;display:block;background:var(--line)}.docimg figcaption{font-size:.8rem;color:var(--muted);margin-top:.4rem}
 .card.hasimg{overflow:hidden}.card .thumb{float:right;width:84px;height:84px;object-fit:cover;border-radius:10px;margin:0 0 .4rem .8rem;background:var(--line)}
+.era{border-top:1px solid var(--line);padding:.6rem 0}.era summary{cursor:pointer;font-size:1.1rem;padding:.3rem 0}
 .storylist{counter-reset:s}.storylist .card{position:relative;padding-left:3.2rem}.storylist .card .n{position:absolute;left:1rem;top:1.05rem;font-weight:700;color:var(--accent);font-size:1.1rem}
 .done{color:#2e7d4f;font-weight:700;font-size:.85rem;margin-left:.4rem}
 .pager{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}.pager a{display:block;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;text-decoration:none;color:var(--fg);background:var(--card)}.pager a:hover{border-color:var(--accent)}.pager .lbl{display:block;color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}.pager .nx{text-align:right}
@@ -128,7 +129,7 @@ details.pg summary{cursor:pointer;font-weight:600;margin:.6rem 0}
 <header class="site">
   <a class="logo" href="#home"><svg viewBox="0 0 512 512"><rect width="512" height="512" rx="96" fill="#2f3b52"/><circle cx="256" cy="256" r="176" fill="none" stroke="#e0b07c" stroke-width="18"/><path d="M146 206 256 140 366 206Z" fill="#fbfaf7"/><rect x="150" y="214" width="212" height="18" fill="#fbfaf7"/><rect x="166" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="215" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="271" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="320" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="140" y="356" width="232" height="20" fill="#e0b07c"/></svg> Mythology Sources</a>
   <nav class="tabs" id="nav">
-    <a href="#traditions">Mythologies</a><a href="#myths">Myths</a><a href="#blog">Blog</a><a href="#texts">Documents</a><a href="#features">Deep dives</a><a href="#parallels">Parallels</a><a href="#timeline">Timeline</a><a href="#library">Library</a><a href="#method">How we work</a>
+    <a href="#traditions">Mythologies</a><a href="#myths">Myths</a><a href="#chronicle">Chronicle</a><a href="#blog">Blog</a><a href="#texts">Documents</a><a href="#features">Deep dives</a><a href="#parallels">Parallels</a><a href="#timeline">Timeline</a><a href="#library">Library</a><a href="#method">How we work</a>
   </nav>
 </header>
 <main id="app"></main>
@@ -292,6 +293,7 @@ const views={
   const c={};MY.L.forEach(m=>c[m.t]=(c[m.t]||0)+1);
   const body=`<p class="sub">${L.length} myths${tag?" in "+esc(T(tag).name):""}, A–Z</p><div class="grid">${L.slice(0,300).map(mythCard).join("")||"<p>No matches.</p>"}</div>${L.length>300?`<p class="sub">Showing 300 of ${L.length} — search or pick a mythology to narrow.</p>`:""}`;
   return `<section><h1>Myths</h1><p class="lede">${MY.L.length} individual myths and legends, each told briefly and tied to the ancient documents it comes from, with exact references so you can read the source yourself.</p>
+  <p><a class="cta ghost" href="#chronicle">See them in historical order ›</a></p>
   <input id="myq" class="search" placeholder="Search myths, gods, heroes…" value="${esc(state.myq||"")}" style="width:100%;padding:.7rem 1rem;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:1rem;margin:.5rem 0 1rem">
   <div class="chips"><a class="chip ${!tag?"on":""}" href="#myths">All</a>${MS.traditions.filter(t=>c[t.id]).map(t=>`<a class="chip ${tag===t.id?"on":""}" href="#myths-${t.id}">${esc(t.name)} <span style="opacity:.6">${c[t.id]}</span></a>`).join("")}</div>
   <div id="myres">${body}</div></section>`},
@@ -315,6 +317,15 @@ const views={
  news(a){const m={welcome:["You're confirmed!","Thank you for confirming. Myth of the Week will arrive in your inbox. Your Starter Guide is below if you haven't downloaded it yet."],unsubscribed:["You've been unsubscribed","You won't get any more emails from us. If that was a mistake, you can sign up again below."]}[a]||["Myth of the Week","Sign up below."];
   return `<section><h1>${m[0]}</h1><p class="lede">${m[1]}</p><p><a class="cta" href="${GUIDE}" download>Download the Starter Guide (PDF)</a> <a class="cta ghost" href="#blog">Read the blog</a></p></section>${a==="welcome"?"":subBox("site",true)}`},
  subscribe(){return `<section><h1>Subscribe</h1><p class="lede">Free, one email a week, and a Starter Guide to download straight away.</p></section>${subBox("site",true)}`},
+ chronicle(tag){tag=tag||"";const yr=m=>{const ys=m.src.map(X).filter(Boolean).map(d=>d.yr);return ys.length?Math.min(...ys):9999};
+  const L=MY.L.filter(m=>!tag||m.t===tag).map(m=>[yr(m),m]).sort((a,b)=>a[0]-b[0]||a[1].title.localeCompare(b[1].title));
+  const ER=[[-99999,-2000,"Before 2000 BCE","The first written myths: Sumerian tablets and the Egyptian Pyramid Texts."],[-2000,-1000,"2000–1000 BCE","Babylon, Ugarit, the Hittites and Egypt's New Kingdom; the Rigveda is composed orally."],[-1000,-500,"1000–500 BCE","Homer, Hesiod, Assyria and the earliest biblical writing; Chinese classics take shape."],[-500,0,"500 BCE – 1 CE","Greek tragedy and philosophy, Persia, the Hellenistic world and the Dead Sea Scrolls."],[0,500,"1–500 CE","Rome, Nag Hammadi, the Puranas, Han and post-Han China, the Maya Classic period."],[500,1000,"500–1000 CE","Japan's Kojiki, Dunhuang, Irish and Old English writing, Tibet's first records."],[1000,1500,"1000–1500 CE","Icelandic Eddas and sagas, Welsh and Irish manuscripts, Persian epic, the Mongols."],[1500,1800,"1500–1800 CE","Spanish chronicles of the Americas, the Popol Vuh, Malay and Thai epics."],[1800,99999,"1800 – today","Oral traditions written down: Africa, the Pacific, Australia, Siberia and the Americas."]];
+  const c={};MY.L.forEach(m=>c[m.t]=(c[m.t]||0)+1);
+  const fy=y=>y===9999?"undated":y<0?(-y)+" BCE":y+" CE";
+  return `<section><h1>Chronicle of myths</h1><p class="lede">Every myth on the site placed in history by the date of its oldest surviving source — ${L.length} myths from the first clay tablets to traditions recorded in our own time.</p>
+  <p class="sub">The date is when the story is first written down or recorded, not when it was first told; many myths are much older than their oldest copy.</p>
+  <div class="chips"><a class="chip ${!tag?"on":""}" href="#chronicle">All</a>${MS.traditions.filter(t=>c[t.id]).map(t=>`<a class="chip ${tag===t.id?"on":""}" href="#chronicle-${t.id}">${esc(t.name)}</a>`).join("")}</div>
+  ${ER.map(([a,b,name,note],i)=>{const g=L.filter(([y])=>y>=a&&y<b);if(!g.length)return"";return `<details class="era" ${i<2||tag?"open":""}><summary><b>${name}</b> <span class="sub">· ${g.length} myths</span></summary><p class="sub">${note}</p><ul class="works">${g.map(([y,m])=>`<li><span class="yr">${fy(y)}</span> <a href="#myth-${m.id}"><b>${esc(m.title)}</b></a> <span class="kind">${esc(T(m.t)?T(m.t).name:m.t)}</span></li>`).join("")}</ul></details>`}).join("")}</section>`},
  library(tag){tag=tag||"";const q=(state.libq||"").toLowerCase();const mode=state.libmode||"authors";
   const inTag=a=>!tag||a.tags.includes(tag);
   let body;
