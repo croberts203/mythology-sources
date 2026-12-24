@@ -102,6 +102,15 @@ table.pt th{color:var(--muted);font-weight:600;font-size:.82rem;text-transform:u
 details.pg summary{cursor:pointer;font-weight:600;margin:.6rem 0}
 .step{position:relative;padding-left:3.2rem;margin-top:2.4rem}.step>.num{position:absolute;left:0;top:.1rem;width:2.3rem;height:2.3rem;border-radius:50%;background:var(--accent);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:700}
 .step>h2{margin-top:0}.pathbar{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.pathbar a{border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;text-decoration:none;font-size:.88rem;color:var(--fg)}
+.sub-box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.3rem 1.4rem;margin:1.6rem 0}
+.sub-box h2,.sub-box h3{margin:.1rem 0 .4rem;font-family:var(--serif)}.sub-box ul{margin:.4rem 0 .8rem;padding-left:1.2rem}.sub-box li{margin:.2rem 0}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap;margin:.6rem 0}.sub-form input[type=email]{flex:1 1 220px;padding:.7rem .9rem;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font-size:1rem}
+.sub-form button{background:var(--accent);color:var(--bg);border:0;border-radius:10px;padding:.7rem 1.2rem;font-weight:600;font-size:1rem;cursor:pointer}
+.sub-int{display:flex;gap:.35rem;flex-wrap:wrap;margin:.3rem 0 .2rem}.sub-int label{border:1px solid var(--line);border-radius:999px;padding:.15rem .6rem;font-size:.82rem;cursor:pointer}.sub-int input{margin:0 .25rem 0 0}
+.sub-fine{font-size:.8rem;color:var(--muted);margin:.3rem 0 0}.sub-ok{background:var(--bg);border-radius:12px;padding:.8rem 1rem;margin-top:.6rem}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.post{max-width:720px}.post p{font:1.08rem/1.75 var(--serif)}.post h2{font-family:var(--serif);margin-top:1.8rem}.post ul{font:1.05rem/1.7 var(--serif)}
+.post .meta{color:var(--muted);font-size:.9rem}.post blockquote{border-left:3px solid var(--accent2);margin:1rem 0;padding:.2rem 1rem;color:var(--muted)}
 .storylist{counter-reset:s}.storylist .card{position:relative;padding-left:3.2rem}.storylist .card .n{position:absolute;left:1rem;top:1.05rem;font-weight:700;color:var(--accent);font-size:1.1rem}
 .done{color:#2e7d4f;font-weight:700;font-size:.85rem;margin-left:.4rem}
 .pager{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}.pager a{display:block;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;text-decoration:none;color:var(--fg);background:var(--card)}.pager a:hover{border-color:var(--accent)}.pager .lbl{display:block;color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}.pager .nx{text-align:right}
@@ -117,7 +126,7 @@ details.pg summary{cursor:pointer;font-weight:600;margin:.6rem 0}
 <header class="site">
   <a class="logo" href="#home"><svg viewBox="0 0 512 512"><rect width="512" height="512" rx="96" fill="#2f3b52"/><circle cx="256" cy="256" r="176" fill="none" stroke="#e0b07c" stroke-width="18"/><path d="M146 206 256 140 366 206Z" fill="#fbfaf7"/><rect x="150" y="214" width="212" height="18" fill="#fbfaf7"/><rect x="166" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="215" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="271" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="320" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="140" y="356" width="232" height="20" fill="#e0b07c"/></svg> Mythology Sources</a>
   <nav class="tabs" id="nav">
-    <a href="#traditions">Mythologies</a><a href="#myths">Myths</a><a href="#texts">Documents</a><a href="#features">Deep dives</a><a href="#parallels">Parallels</a><a href="#timeline">Timeline</a><a href="#library">Library</a><a href="#method">How we work</a>
+    <a href="#traditions">Mythologies</a><a href="#myths">Myths</a><a href="#blog">Blog</a><a href="#texts">Documents</a><a href="#features">Deep dives</a><a href="#parallels">Parallels</a><a href="#timeline">Timeline</a><a href="#library">Library</a><a href="#method">How we work</a>
   </nav>
 </header>
 <main id="app"></main>
@@ -155,6 +164,19 @@ const LIB=(()=>{const A=[],W=[],M={};let cur=null;(MS.lib||"").split("\n").forEa
   a.tags=[...new Set((a.tags||"").split(",").map(x=>x.trim()).filter(Boolean))];a.works=[];if(M[a.id]){cur=M[a.id];return}A.push(a);M[a.id]=a;cur=a;return}
  const m=l.match(/^(\d{3,4})\|(.+)\|([BATRE])$/);if(m&&cur){const w={y:+m[1],title:m[2],k:m[3],a:cur,doi:(MS.libDoi||{})[cur.id+"|"+m[2]]||""};cur.works.push(w);W.push(w)}});
  A.forEach(a=>a.works.sort((x,y)=>x.y-y.y));return {A,W,byId:Object.fromEntries(A.map(a=>[a.id,a]))}})();
+const NEWS_URL="https://rkxzfzzjzrnkiyopbdke.supabase.co/functions/v1/myth-newsletter";
+const GUIDE="guide/mythology-sources-starter-guide.pdf";
+const POSTS=(MS.posts||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));
+const inl=t=>esc(t).replace(/\[\[(myth|text|parallel|feature|t|author|post|library):([a-z0-9-]+)\|([^\]]+)\]\]/g,(m,k,id,l)=>`<a href="#${k}${id==="all"?"":"-"+id}">${l}</a>`).replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>").replace(/\*([^*]+)\*/g,"<i>$1</i>");
+const blk=b=>b[0]==="h"?`<h2>${inl(b[1])}</h2>`:b[0]==="ul"?`<ul>${b[1].map(x=>`<li>${inl(x)}</li>`).join("")}</ul>`:b[0]==="q"?`<blockquote>${inl(b[1])}</blockquote>`:b[0]==="myths"?`<div class="grid">${b[1].map(i=>MY.B[i]).filter(Boolean).map(mythCard).join("")}</div>`:b[0]==="docs"?`<div class="list">${b[1].map(X).filter(Boolean).map(textCard).join("")}</div>`:`<p>${inl(b[1])}</p>`;
+const fdate=d=>new Date(d+"T12:00:00").toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"});
+const postCard=p=>`<a class="card" href="#post-${p.id}"><span class="k">${fdate(p.date)}${p.kicker?" · "+esc(p.kicker):""}</span><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p></a>`;
+const INTS=[["norse","Norse"],["egypt","Egyptian"],["mesopotamia","Mesopotamian"],["greek","Greek & Roman"],["celtic","Celtic"],["indian","Indian"],["bible","Bible & Qur'an parallels"],["asia","East Asian"],["americas","Americas"],["africa","African & Pacific"]];
+const subBox=(src,big)=>`<section class="sub-box" id="subscribe"><span class="k">Free for subscribers</span><${big?"h2":"h3"}>Get Myth of the Week</${big?"h2":"h3"}>
+<p>Join the Mythology Sources list and you get:</p><ul><li><b>The free Starter Guide</b> (PDF): 52 myths to read in a year, each with its oldest document and where to read it, plus 30 essential books and a Norse pronunciation sheet. Download it right away.</li><li><b>Myth of the Week</b>: one short email a week with a myth, the ancient source it comes from, and what scholars say about it.</li><li><b>First look</b> at each new deep dive and blog post.</li></ul>
+<form class="sub-form" data-sub="${src}"><input type="email" name="email" required placeholder="Your email address" autocomplete="email" aria-label="Email address"><button type="submit">Send me the guide</button><span class="hp"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></span>
+<div class="sub-int" style="flex-basis:100%">${INTS.map(([k,l])=>`<label><input type="checkbox" name="int" value="${k}">${l}</label>`).join("")}</div></form>
+<p class="sub-fine">Optional: tick what interests you most. One email a week at most, never shared or sold, unsubscribe with one click.</p><div class="sub-res"></div></section>`;
 const MY=(()=>{const L=[],B={};let t=null;(MS.myths||"").split("\n").forEach(l=>{l=l.trim();if(!l||l.startsWith("//"))return;if(l[0]==="#"){t=l.slice(1).trim();return}
  const f=l.split("|");if(f.length<5||!t)return;const m={id:f[0],t,title:f[1],sum:f[2],src:f[3].split(",").map(x=>x.trim()).filter(Boolean),refs:f[4]};if(B[m.id])return;B[m.id]=m;L.push(m)});
  L.sort((a,b)=>a.title.localeCompare(b.title));return {L,B,by:t=>L.filter(m=>m.t===t),inText:id=>L.filter(m=>m.src.includes(id))}})();
@@ -179,6 +201,8 @@ const views={
   <div class="actions"><a class="cta" href="#traditions">Browse the mythologies</a><a class="cta ghost" href="#parallels">See the Bible & Qur'an parallels</a><a class="cta ghost" href="#timeline">Timeline</a><a class="cta ghost" href="#" data-ask="">Ask the Oracle</a></div>
   <div class="stats"><div><b>${MS.traditions.length}</b>mythologies</div><div><b>${MS.texts.length}</b>key documents</div><div><b>${MS.parallels.length}</b>parallels assessed</div><div><b>${LIB.W.length}</b>books by ${LIB.A.length} scholars</div></div></section>
   ${(()=>{const L=store.get("last",null);if(!L)return"";const o=L.kind==="f"?(MS.features||[]).find(x=>x.id===L.id):X(L.id);if(!o)return"";return `<div class="cont"><b>Continue where you left off:</b> <a href="#${L.kind==="f"?"feature":"text"}-${o.id}">${esc(o.title||o.name)} →</a></div>`})()}
+  ${POSTS.length?`<section><h2>From the blog</h2><div class="grid">${POSTS.slice(0,3).map(postCard).join("")}</div><p><a href="#blog">All posts ›</a></p></section>`:""}
+  ${subBox("site",true)}
   <section><h2>Choose a path</h2><p class="sub">Each mythology is a guided path: where the evidence comes from, the main stories in order, the original documents, the Bible and Qur'an comparisons, and the best books to read next.</p>
   <div class="grid">${MS.traditions.map(t=>[t,storiesFor(t.id).length,MS.texts.filter(x=>x.t===t.id).length]).sort((a,b)=>b[1]-a[1]||b[2]-a[2]).slice(0,6).map(([t,ns,nd])=>`<a class="card" href="#t-${t.id}"><span class="k">${ns?ns+" stories · ":""}${nd} documents</span><h3>${esc(t.name)}</h3><p>${esc(t.region)}</p></a>`).join("")}</div>
   <p><a href="#traditions">All ${MS.traditions.length} mythologies ›</a> · <a href="#library">Library of ${LIB.A.length} authors ›</a></p></section>
@@ -273,6 +297,19 @@ const views={
   ${docs.length?`<h2>The source documents</h2><div class="list">${docs.map(textCard).join("")}</div>`:""}
   ${rel.length?`<h2>Other myths from the same sources</h2><div class="grid">${rel.map(mythCard).join("")}</div>`:""}
   ${pager(pv?["#myth-"+pv.id,pv.title]:null,nx?["#myth-"+nx.id,nx.title]:null,["#myths-"+m.t,T(m.t).name+" myths"])}</section>`},
+ blog(tag){tag=tag||"";const L=POSTS.filter(p=>!tag||(p.tags||[]).includes(tag));const tg=[...new Set(POSTS.flatMap(p=>p.tags||[]))].filter(t=>T(t));
+  return `<section><h1>Blog</h1><p class="lede">Notes on myths, ancient documents and what scholars are arguing about — written from the sources, with links so you can check every claim.</p>
+  ${tg.length?`<div class="chips"><a class="chip ${!tag?"on":""}" href="#blog">All</a>${tg.map(t=>`<a class="chip ${tag===t?"on":""}" href="#blog-${t}">${esc(T(t).name)}</a>`).join("")}</div>`:""}
+  <div class="list">${L.map(postCard).join("")||"<p>No posts yet.</p>"}</div></section>${subBox("blog")}`},
+ post(id){const p=POSTS.find(x=>x.id===id);if(!p)return views.blog();const k=POSTS.indexOf(p),nx=POSTS[k-1],pv=POSTS[k+1];
+  return `<article class="post"><a class="back" href="#blog">← Blog</a><span class="k" style="display:block;margin-top:1rem">${p.kicker?esc(p.kicker):"Blog"}</span><h1>${esc(p.title)}</h1>
+  <p class="meta">${fdate(p.date)} · ${esc(p.author||"Mythology Sources")}${(p.tags||[]).filter(T).map(t=>` · <a href="#t-${t}">${esc(T(t).name)}</a>`).join("")}</p>
+  ${p.body.map(blk).join("")}
+  ${p.sources&&p.sources.length?`<h2>Sources and further reading</h2><ul>${p.sources.map(x=>`<li>${inl(x)}</li>`).join("")}</ul>`:""}
+  ${subBox("post")}${pager(pv?["#post-"+pv.id,pv.title]:null,nx?["#post-"+nx.id,nx.title]:null,["#blog","Blog"])}</article>`},
+ news(a){const m={welcome:["You're confirmed!","Thank you for confirming. Myth of the Week will arrive in your inbox. Your Starter Guide is below if you haven't downloaded it yet."],unsubscribed:["You've been unsubscribed","You won't get any more emails from us. If that was a mistake, you can sign up again below."]}[a]||["Myth of the Week","Sign up below."];
+  return `<section><h1>${m[0]}</h1><p class="lede">${m[1]}</p><p><a class="cta" href="${GUIDE}" download>Download the Starter Guide (PDF)</a> <a class="cta ghost" href="#blog">Read the blog</a></p></section>${a==="welcome"?"":subBox("site",true)}`},
+ subscribe(){return `<section><h1>Subscribe</h1><p class="lede">Free, one email a week, and a Starter Guide to download straight away.</p></section>${subBox("site",true)}`},
  library(tag){tag=tag||"";const q=(state.libq||"").toLowerCase();const mode=state.libmode||"authors";
   const inTag=a=>!tag||a.tags.includes(tag);
   let body;
@@ -303,7 +340,7 @@ const views={
 };
 const state={trad:""};
 function render(){const h=location.hash.replace(/^#\/?/,"");const i=h.search(/[-\/]/);const r=i>0?h.slice(0,i):h,a=i>0?h.slice(i+1):"";const v=views[r]?r:"home";
-  $("#app").innerHTML=views[v](a);document.querySelectorAll("#nav a").forEach(x=>{const n=x.getAttribute("href").slice(1);x.classList.toggle("on",n===v||(n==="traditions"&&v==="t")||(n==="texts"&&v==="text")||(n==="parallels"&&v==="parallel")||(n==="features"&&v==="feature")||(n==="library"&&(v==="author"||v==="scholars"))||(n==="myths"&&v==="myth"))});
+  $("#app").innerHTML=views[v](a);document.querySelectorAll("#nav a").forEach(x=>{const n=x.getAttribute("href").slice(1);x.classList.toggle("on",n===v||(n==="traditions"&&v==="t")||(n==="texts"&&v==="text")||(n==="parallels"&&v==="parallel")||(n==="features"&&v==="feature")||(n==="library"&&(v==="author"||v==="scholars"))||(n==="myths"&&v==="myth")||(n==="blog"&&v==="post"))});
   if(v==="feature"&&(MS.features||[]).find(x=>x.id===a))markRead("f",a);if(v==="text"&&X(a))markRead("d",a);
   if(v==="myth")markRead("m",a);
   if(v==="myths"){const q=$("#myq");q.oninput=()=>{state.myq=q.value;const d=document.createElement("div");d.innerHTML=views.myths(a);$("#myres").outerHTML=d.querySelector("#myres").outerHTML};}
@@ -313,6 +350,13 @@ function render(){const h=location.hash.replace(/^#\/?/,"");const i=h.search(/[-
   if(isNorsePage(v,a))annotate($("#app"));const pp=$("#prpop");if(pp)pp.style.display="none";
   if(v==="texts"){const q=$("#q");q.oninput=()=>{const p=q.selectionStart;$("#app").innerHTML=views.texts(q.value);bind();const n=$("#q");n.focus();n.setSelectionRange(p,p)};bind()}
   window.scrollTo(0,0)}
+document.addEventListener("submit",async e=>{const f=e.target.closest("[data-sub]");if(!f)return;e.preventDefault();const box=f.closest(".sub-box"),res=box.querySelector(".sub-res"),btn=f.querySelector("button");
+ const email=f.email.value.trim(),ints=[...f.querySelectorAll("[name=int]:checked")].map(x=>x.value).join(",");btn.disabled=true;btn.textContent="Sending…";
+ try{const r=await fetch(NEWS_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"subscribe",email,source:f.dataset.sub,interests:ints,company:f.company.value})});const j=await r.json().catch(()=>({}));
+  if(!r.ok||j.error)throw new Error(j.error||"Something went wrong. Please try again.");
+  store.set("subscribed",1);f.style.display="none";box.querySelector(".sub-int")&&(box.querySelector(".sub-fine").style.display="none");
+  res.innerHTML=`<div class="sub-ok"><b>You're on the list — thank you!</b><p style="margin:.4rem 0 .7rem">Here is your free Starter Guide. Before Myth of the Week begins we'll send one email to confirm your address; tap the link in it to confirm.</p><a class="cta" href="${GUIDE}" download>Download the Starter Guide (PDF)</a></div>`}
+ catch(err){btn.disabled=false;btn.textContent="Send me the guide";res.innerHTML=`<p class="sub-fine" style="color:#b3261e">${esc(err.message)}</p>`}});
 function bind(){const q=$("#q");if(q&&!q.oninput)q.oninput=()=>{const p=q.selectionStart;$("#app").innerHTML=views.texts(q.value);bind();const n=$("#q");n.focus();n.setSelectionRange(p,p)};
   document.querySelectorAll("[data-tr]").forEach(c=>c.onclick=e=>{e.preventDefault();state.trad=c.dataset.tr;$("#app").innerHTML=views.texts($("#q").value);bind()})}
 

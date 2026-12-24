@@ -1,6 +1,6 @@
 // Validates all content: node check.js  (exit 1 on any problem)
 global.window={};const fs=require('fs');
-const files=['data.js','data2.js','data3.js',...fs.readdirSync('data').filter(f=>/^batch-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...fs.readdirSync('data').filter(f=>/^feature-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...fs.readdirSync('data').filter(f=>/^myths-.*\.js$/.test(f)).sort().map(f=>'data/'+f)];
+const files=['data.js','data2.js','data3.js',...fs.readdirSync('data').filter(f=>/^batch-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...fs.readdirSync('data').filter(f=>/^feature-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...fs.readdirSync('data').filter(f=>/^myths-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...fs.readdirSync('data').filter(f=>/^blog-.*\.js$/.test(f)).sort().map(f=>'data/'+f)];
 eval(files.map(f=>fs.readFileSync(f,'utf8')).join('\n'));
 let bad=0;const err=m=>{console.log('ERROR',m);bad++};
 const ids=new Set();MS.texts.forEach(t=>{if(ids.has(t.id))err('duplicate text id '+t.id);ids.add(t.id);
@@ -16,4 +16,8 @@ console.log((MS.features||[]).length+' deep dives');
 {const tids2=new Set(MS.traditions.map(t=>t.id));let cur=null,n=0;const seen=new Set();(MS.myths||'').split('\n').forEach(l=>{l=l.trim();if(!l||l.startsWith('//'))return;if(l[0]==='#'){cur=l.slice(1).trim();if(!tids2.has(cur))err('myths: unknown tradition '+cur);return}
  const f=l.split('|');if(f.length!==5){err('myth line needs 5 fields: '+l.slice(0,60));return}if(seen.has(f[0]))err('duplicate myth '+f[0]);seen.add(f[0]);n++;
  f[3].split(',').map(x=>x.trim()).filter(Boolean).forEach(i=>{if(!ids.has(i))err('myth '+f[0]+' unknown source '+i)})});console.log(n+' myths');}
+{const myths=new Set();(MS.myths||'').split('\n').forEach(l=>{const f=l.trim().split('|');if(f.length===5)myths.add(f[0])});const tr=new Set(MS.traditions.map(t=>t.id));const fe=new Set((MS.features||[]).map(f=>f.id));const pids2=new Set(MS.parallels.map(p=>p.id));const seenp=new Set();
+ (MS.posts||[]).forEach(p=>{if(seenp.has(p.id))err('duplicate post '+p.id);seenp.add(p.id);if(!/^\d{4}-\d\d-\d\d$/.test(p.date))err('post '+p.id+' bad date');(p.tags||[]).forEach(t=>{if(!tr.has(t))err('post '+p.id+' bad tag '+t)});
+  const txt=JSON.stringify(p.body)+JSON.stringify(p.sources||[]);for(const m of txt.matchAll(/\[\[(myth|text|parallel|feature|t|author|post|library):([a-z0-9-]+)\|/g)){const k=m[1],i=m[2];const ok=k==='myth'?myths.has(i):k==='text'?ids.has(i):k==='parallel'?pids2.has(i):k==='feature'?fe.has(i):k==='t'?tr.has(i):true;if(!ok)err('post '+p.id+' bad link '+k+':'+i)}
+  p.body.forEach(b=>{if(b[0]==='myths')b[1].forEach(i=>{if(!myths.has(i))err('post '+p.id+' bad myth card '+i)});if(b[0]==='docs')b[1].forEach(i=>{if(!ids.has(i))err('post '+p.id+' bad doc card '+i)})})});console.log((MS.posts||[]).length+' blog posts')}
 process.exit(bad?1:0);

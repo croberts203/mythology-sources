@@ -102,6 +102,15 @@ table.pt th{color:var(--muted);font-weight:600;font-size:.82rem;text-transform:u
 details.pg summary{cursor:pointer;font-weight:600;margin:.6rem 0}
 .step{position:relative;padding-left:3.2rem;margin-top:2.4rem}.step>.num{position:absolute;left:0;top:.1rem;width:2.3rem;height:2.3rem;border-radius:50%;background:var(--accent);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:700}
 .step>h2{margin-top:0}.pathbar{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.pathbar a{border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;text-decoration:none;font-size:.88rem;color:var(--fg)}
+.sub-box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.3rem 1.4rem;margin:1.6rem 0}
+.sub-box h2,.sub-box h3{margin:.1rem 0 .4rem;font-family:var(--serif)}.sub-box ul{margin:.4rem 0 .8rem;padding-left:1.2rem}.sub-box li{margin:.2rem 0}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap;margin:.6rem 0}.sub-form input[type=email]{flex:1 1 220px;padding:.7rem .9rem;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font-size:1rem}
+.sub-form button{background:var(--accent);color:var(--bg);border:0;border-radius:10px;padding:.7rem 1.2rem;font-weight:600;font-size:1rem;cursor:pointer}
+.sub-int{display:flex;gap:.35rem;flex-wrap:wrap;margin:.3rem 0 .2rem}.sub-int label{border:1px solid var(--line);border-radius:999px;padding:.15rem .6rem;font-size:.82rem;cursor:pointer}.sub-int input{margin:0 .25rem 0 0}
+.sub-fine{font-size:.8rem;color:var(--muted);margin:.3rem 0 0}.sub-ok{background:var(--bg);border-radius:12px;padding:.8rem 1rem;margin-top:.6rem}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.post{max-width:720px}.post p{font:1.08rem/1.75 var(--serif)}.post h2{font-family:var(--serif);margin-top:1.8rem}.post ul{font:1.05rem/1.7 var(--serif)}
+.post .meta{color:var(--muted);font-size:.9rem}.post blockquote{border-left:3px solid var(--accent2);margin:1rem 0;padding:.2rem 1rem;color:var(--muted)}
 .storylist{counter-reset:s}.storylist .card{position:relative;padding-left:3.2rem}.storylist .card .n{position:absolute;left:1rem;top:1.05rem;font-weight:700;color:var(--accent);font-size:1.1rem}
 .done{color:#2e7d4f;font-weight:700;font-size:.85rem;margin-left:.4rem}
 .pager{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}.pager a{display:block;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;text-decoration:none;color:var(--fg);background:var(--card)}.pager a:hover{border-color:var(--accent)}.pager .lbl{display:block;color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}.pager .nx{text-align:right}
@@ -117,7 +126,7 @@ details.pg summary{cursor:pointer;font-weight:600;margin:.6rem 0}
 <header class="site">
   <a class="logo" href="#home"><svg viewBox="0 0 512 512"><rect width="512" height="512" rx="96" fill="#2f3b52"/><circle cx="256" cy="256" r="176" fill="none" stroke="#e0b07c" stroke-width="18"/><path d="M146 206 256 140 366 206Z" fill="#fbfaf7"/><rect x="150" y="214" width="212" height="18" fill="#fbfaf7"/><rect x="166" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="215" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="271" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="320" y="244" width="26" height="102" fill="#fbfaf7"/><rect x="140" y="356" width="232" height="20" fill="#e0b07c"/></svg> Mythology Sources</a>
   <nav class="tabs" id="nav">
-    <a href="#traditions">Mythologies</a><a href="#myths">Myths</a><a href="#texts">Documents</a><a href="#features">Deep dives</a><a href="#parallels">Parallels</a><a href="#timeline">Timeline</a><a href="#library">Library</a><a href="#method">How we work</a>
+    <a href="#traditions">Mythologies</a><a href="#myths">Myths</a><a href="#blog">Blog</a><a href="#texts">Documents</a><a href="#features">Deep dives</a><a href="#parallels">Parallels</a><a href="#timeline">Timeline</a><a href="#library">Library</a><a href="#method">How we work</a>
   </nav>
 </header>
 <main id="app"></main>
@@ -14881,6 +14890,101 @@ fi-turul|The turul bird|Emese dreams a turul bird impregnates her; her son Álmo
 fi-whitestag|The white stag|Hunor and Magor chase a white stag and become ancestors of the Huns and Hungarians.|kezai|Simon of Kéza, Gesta 1.4–5
 `;
 
+// Blog posts. Body blocks: ["p",text] ["h",heading] ["ul",[items]] ["q",quote] ["myths",[ids]] ["docs",[ids]]
+// Inline links: [[myth:id|label]] [[text:id|label]] [[parallel:id|label]] [[feature:id|label]] [[t:id|label]]
+MS.posts = (MS.posts||[]).concat([
+{ id:"welcome", date:"2026-12-24", kicker:"About this site", title:"Welcome to the Mythology Sources blog", tags:[],
+  summary:"What this site is for, how to find your way around it, and what the blog will cover.",
+  body:[
+   ["p","Most books and websites retell myths. Mythology Sources does something different: for every story it shows **the oldest document that actually survives** — a clay tablet, a papyrus, a medieval manuscript, a carved stone — with its date, where it was found, where it is kept now, and what academic scholars say about it."],
+   ["p","The site now covers 34 mythologies, from Sumer and Egypt to the Norse, the Inca, the Pacific and the steppe. You can follow each one as a guided path: start with where the evidence comes from, read the main stories in order, then go through the documents oldest first. The [[library:all|Library]] lists the scholars and translators worth reading next."],
+   ["h","What the blog is for"],
+   ["p","Here we will write about the questions people actually ask: Is the Flood story older than the Bible? Which 'ancient' texts are forgeries? Why do so many cultures have a dragon-slaying god? Every post links to the documents on the site so you can check the claims for yourself."],
+   ["p","If you'd like one myth a week in your inbox, with its source and what scholars say, sign up below. Subscribers also get a free Starter Guide to download straight away."]
+  ] },
+{ id:"flood-before-noah", date:"2026-12-24", kicker:"Mesopotamia & the Bible", title:"The flood before Noah: what the Mesopotamian tablets actually say", tags:["mesopotamia"],
+  summary:"Three Mesopotamian flood stories are older than any surviving copy of Genesis. Here is what each tablet says, how they differ from Noah, and what scholars conclude.",
+  body:[
+   ["p","On 3 December 1872, George Smith, a self-taught assistant at the British Museum, told a packed meeting in London that he had found a Babylonian account of the Flood on a tablet from Nineveh. The tablet was part of what we now call [[text:gilgamesh|the Epic of Gilgamesh]], and it caused a sensation: here was a story with a flood hero, a boat, animals and birds sent out to find land, written down centuries before the earliest surviving copies of Genesis."],
+   ["h","Three Mesopotamian versions"],
+   ["ul",[
+     "**The Sumerian Flood Story** ([[text:eridu|Eridu Genesis]]), on a tablet from Nippur of about 1600 BCE: the pious king Ziusudra is warned, survives seven days and nights in a boat, and is given eternal life.",
+     "**[[text:atrahasis|Atrahasis]]** (about 1700 BCE): the gods, annoyed by the noise of humans, try plague and famine before sending the flood; the god Enki warns Atrahasis to build a boat.",
+     "**Gilgamesh, Tablet XI** (copy from the 7th century BCE): Utnapishtim tells Gilgamesh how he survived, landed on a mountain, and sent out a dove, a swallow and a raven."
+   ]],
+   ["p","In 2014 Irving Finkel of the British Museum published the [[text:arktablet|Ark Tablet]], an Old Babylonian tablet with instructions for building the boat — not a box, as in Genesis, but a giant round coracle of rope and bitumen."],
+   ["h","How they differ from Noah"],
+   ["p","The overlap is striking, but so are the differences. In Mesopotamia many gods argue, one of them breaks ranks to warn the hero, and the gods later regret the flood when they go hungry without sacrifices. In Genesis one God sends the flood because of human wickedness, chooses Noah for his righteousness, and makes a covenant afterwards."],
+   ["h","What scholars conclude"],
+   ["p","Almost all scholars accept that the biblical writers knew a Mesopotamian flood tradition: the details of the birds, the mountain landing and the sacrifice are too close for coincidence. Where they differ is on how the story travelled — through Israel's long contact with Babylon and Assyria, or through older shared traditions of the Near East. The site rates this parallel [[parallel:flood|as strong]]."],
+   ["myths",["me-ziusudra","me-atrahasis","me-utnapishtim"]]
+  ],
+  sources:["Andrew George, The Babylonian Gilgamesh Epic (2003)","W. G. Lambert and A. R. Millard, Atra-hasis: The Babylonian Story of the Flood (1969)","Irving Finkel, The Ark Before Noah (2014)","David Damrosch, The Buried Book (2007)"] },
+{ id:"myths-that-never-were", date:"2026-12-24", kicker:"Forgeries", title:"Myths that never were: five famous forgeries", tags:["slavic","japanese","nativeamerican"],
+  summary:"Some 'ancient' mythologies were invented in the 19th and 20th centuries. Here are five of the most famous, and how scholars exposed them.",
+  body:[
+   ["p","Every mythology has gaps, and gaps tempt people to fill them. Over the last two centuries several 'lost' sacred texts have appeared that turned out to be modern. They are worth knowing, because they are still quoted online as genuine."],
+   ["h","1. The Walam Olum"],
+   ["p","Published in 1836 by the naturalist Constantine Rafinesque as a Lenape (Delaware) migration chronicle painted on sticks. Nobody else ever saw the sticks. In the 1990s David Oestreicher showed that the Lenape words were assembled from dictionaries. See [[text:walamolum|the Walam Olum]]."],
+   ["h","2. The Czech manuscripts of Václav Hanka"],
+   ["p","In 1817–18 Hanka 'found' poems that gave the Czechs an ancient epic literature, and added fake glosses naming Slavic gods to a real medieval dictionary. Scholars including Jan Gebauer and Tomáš Masaryk proved the forgery in the 1880s. See [[text:rukopiskralo|the Manuscripts of Dvůr Králové and Zelená Hora]] and [[text:materverborum|the Mater Verborum]]."],
+   ["h","3. The Book of Veles"],
+   ["p","Said to be wooden boards with a pre-Christian Slavic chronicle, found in 1919 and then lost. Only copies made by the émigré writers who published it exist, and linguists find its language impossible for any real period. See [[text:velesbook|the Book of Veles]]."],
+   ["h","4. Veda Slovena"],
+   ["p","Songs about Orpheus and a Slavic religion published in 1874 and 1881 as the oral tradition of Bulgarian Pomaks. They were most likely composed by the schoolteacher who 'collected' them. See [[text:vedaslovena|Veda Slovena]]."],
+   ["h","5. Hotsuma Tsutae"],
+   ["p","Presented from 1966 as a Japanese history older than the Kojiki, written in a native script. Japan had no writing before Chinese characters, and historians date the text to the Edo period or later. See [[text:hotsuma|Hotsuma Tsutae]]."],
+   ["h","How forgeries are caught"],
+   ["p","The same tests come up again and again: nobody can examine the original, the language mixes periods, the content answers exactly what its discoverer's generation wanted to hear, and the 'finder' had the skills to make it. Genuine documents, by contrast, are usually puzzling, incomplete and inconvenient."]
+  ],
+  sources:["David M. Oestreicher, 'Unmasking the Walam Olum' (1994)","Leszek Słupecki, Slavonic Pagan Sanctuaries (1994)","John R. Bentley, The Authenticity of Sendai Kuji Hongi (2006)"] },
+{ id:"codex-regius", date:"2026-12-24", kicker:"Norse", title:"How the Viking gods survived: the story of the Codex Regius", tags:["norse"],
+  summary:"Almost everything we know about Odin, Thor and Ragnarök in poetry comes from one small, battered book written in Iceland around 1270.",
+  body:[
+   ["p","If one manuscript had burned, we would not have the poem of the end of the world, the sayings of Odin, or the story of Thor dressing as a bride to get his hammer back. That manuscript is the **Codex Regius** of the [[text:poeticedda|Poetic Edda]], 45 vellum leaves written in Iceland around 1270."],
+   ["h","From an Icelandic farm to the Danish king"],
+   ["p","Nothing is known of the book until 1643, when Bishop Brynjólfur Sveinsson of Skálholt acquired it. In 1662 he sent it as a gift to King Frederick III of Denmark — hence the name, 'the king's book'. A gap in the middle shows that eight leaves had already been lost, taking much of the Sigurd story with them."],
+   ["h","The return"],
+   ["p","After Icelandic independence, the return of the medieval manuscripts from Copenhagen became a national cause. On 21 April 1971 a Danish naval ship brought the Codex Regius and Flateyjarbók to Reykjavík, watched by crowds at the harbour. It is now kept by the Árni Magnússon Institute."],
+   ["h","What is inside"],
+   ["p","The book opens with [[text:voluspa|Völuspá]], the prophecy of a seeress about the creation and end of the world, then [[text:havamal|Hávamál]], the words of Odin, and moves on to the heroic poems of Sigurd and Brynhild. Snorri Sturluson knew many of these poems and quoted them in his [[text:proseedda|Prose Edda]], written a few decades earlier."],
+   ["p","Scholars still argue how old the poems are. Some may go back to the Viking Age; others were shaped by Christian Iceland. That debate is the subject of the [[t:norse|Norse path]] on this site."],
+   ["myths",["no-ragnarok","no-odinrunes","no-thrym"]]
+  ],
+  sources:["Carolyne Larrington, The Poetic Edda (2014)","Terry Gunnell, The Origins of Drama in Scandinavia (1995)","Heather O'Donoghue, From Asgard to Valhalla (2007)"] },
+{ id:"dying-rising-gods", date:"2026-12-24", kicker:"Comparative religion", title:"Dying and rising gods: what scholars think now", tags:["canaan","mesopotamia","egypt"],
+  summary:"James Frazer grouped Osiris, Adonis, Attis and others as 'dying and rising gods'. The idea was later rejected, then partly revived. Here is where the debate stands.",
+  body:[
+   ["p","In The Golden Bough (1890 onward) James Frazer argued that many ancient peoples worshipped a god who died each year and came back to life with the crops. His list included Osiris, Adonis, Attis, Tammuz and Baal, and many later writers used it to say that the resurrection of Jesus was borrowed from paganism."],
+   ["h","The case against"],
+   ["p","In 1987 Jonathan Z. Smith wrote that the category was a 'misnomer'. Looked at document by document, most of Frazer's gods die but do not clearly return: [[myth:eg-osiris|Osiris]] becomes king of the dead rather than coming back to earth, and the evidence for Adonis or Attis rising is late and thin."],
+   ["h","The partial revival"],
+   ["p","In 2001 Tryggve Mettinger argued in The Riddle of Resurrection that a few Near Eastern gods really were believed to die and return — notably [[myth:ca-mot|Baal in the Ugaritic texts]] and Dumuzi, who in the Sumerian [[myth:me-inanna|Descent of Inanna]] spends half the year in the underworld. But he also concluded that there is no evidence that these myths shaped the earliest Christian belief in the resurrection."],
+   ["h","Where that leaves us"],
+   ["p","Most scholars today accept that some ancient gods died and returned, deny that they formed a single universal pattern, and see no direct line from them to the Gospels. The site rates the claim of borrowing as [[parallel:dyingrising|debated]] and explains each case separately."],
+   ["myths",["ca-mot","me-inanna","eg-osiris"]]
+  ],
+  sources:["James George Frazer, The Golden Bough (1890; 3rd ed. 1906–15)","Jonathan Z. Smith, 'Dying and Rising Gods', Encyclopedia of Religion (1987)","Tryggve N. D. Mettinger, The Riddle of Resurrection (2001)","Mark S. Smith, 'The Death of Dying and Rising Gods', Scandinavian Journal of the Old Testament (1998)"] },
+{ id:"ten-new-mythologies", date:"2026-12-24", kicker:"New on the site", title:"Ten new mythologies added", tags:["etruscan","armenian","caucasian","turkic","siberian","tibetan","southeastasian","southamerican","scythian","melanesian"],
+  summary:"Etruscan, Armenian, Caucasian, Turkic and Mongol, Siberian, Tibetan, Southeast Asian, Taíno and South American, Scythian and Thracian, and Melanesian and Micronesian traditions now have their own paths.",
+  body:[
+   ["p","The site now covers 34 mythologies. Today's additions fill some of the biggest gaps:"],
+   ["ul",[
+     "[[t:etruscan|Etruscan]]: the linen book reused as mummy wrappings, the bronze liver of Piacenza, and the child Tages who rose from a furrow.",
+     "[[t:armenian|Armenian]]: Hayk the archer, Vahagn born from a burning reed, and the Daredevils of Sassoun.",
+     "[[t:caucasian|Caucasian]]: the Nart sagas and Amirani, the giant chained in the Caucasus like Prometheus.",
+     "[[t:turkic|Turkic & Mongol]]: Tengri in the Orkhon inscriptions, the wolf and the doe, Dede Korkut and Manas.",
+     "[[t:siberian|Siberian & Arctic]]: the first picture of a shaman, the Sakha olonkho, and the sacred bear.",
+     "[[t:tibetan|Tibetan & Bon]]: the kings' sky-cord, the pinned demoness, and King Gesar.",
+     "[[t:southeastasian|Southeast Asian]]: the churning of the ocean at Angkor, Vietnam's hundred eggs, and the Malay Annals.",
+     "[[t:southamerican|Taíno & South American lowlands]]: the first myths ever written down in the Americas (1498), the Guaraní, and the Yanomami.",
+     "[[t:scythian|Scythian & Thracian]]: the golden gifts from the sky and the frozen tombs of the Altai.",
+     "[[t:melanesian|Melanesian & Micronesian]]: mana, the Kula and Nan Madol."
+   ]],
+   ["p","Hungarian origin legends — the turul bird and the white stag — have joined the Finnish, Baltic and Uralic path. Each new tradition will grow every night."]
+  ] }
+]);
+
 </script>
 <script>
 const $=s=>document.querySelector(s);
@@ -14902,6 +15006,19 @@ const LIB=(()=>{const A=[],W=[],M={};let cur=null;(MS.lib||"").split("\n").forEa
   a.tags=[...new Set((a.tags||"").split(",").map(x=>x.trim()).filter(Boolean))];a.works=[];if(M[a.id]){cur=M[a.id];return}A.push(a);M[a.id]=a;cur=a;return}
  const m=l.match(/^(\d{3,4})\|(.+)\|([BATRE])$/);if(m&&cur){const w={y:+m[1],title:m[2],k:m[3],a:cur,doi:(MS.libDoi||{})[cur.id+"|"+m[2]]||""};cur.works.push(w);W.push(w)}});
  A.forEach(a=>a.works.sort((x,y)=>x.y-y.y));return {A,W,byId:Object.fromEntries(A.map(a=>[a.id,a]))}})();
+const NEWS_URL="https://rkxzfzzjzrnkiyopbdke.supabase.co/functions/v1/myth-newsletter";
+const GUIDE="guide/mythology-sources-starter-guide.pdf";
+const POSTS=(MS.posts||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));
+const inl=t=>esc(t).replace(/\[\[(myth|text|parallel|feature|t|author|post|library):([a-z0-9-]+)\|([^\]]+)\]\]/g,(m,k,id,l)=>`<a href="#${k}${id==="all"?"":"-"+id}">${l}</a>`).replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>").replace(/\*([^*]+)\*/g,"<i>$1</i>");
+const blk=b=>b[0]==="h"?`<h2>${inl(b[1])}</h2>`:b[0]==="ul"?`<ul>${b[1].map(x=>`<li>${inl(x)}</li>`).join("")}</ul>`:b[0]==="q"?`<blockquote>${inl(b[1])}</blockquote>`:b[0]==="myths"?`<div class="grid">${b[1].map(i=>MY.B[i]).filter(Boolean).map(mythCard).join("")}</div>`:b[0]==="docs"?`<div class="list">${b[1].map(X).filter(Boolean).map(textCard).join("")}</div>`:`<p>${inl(b[1])}</p>`;
+const fdate=d=>new Date(d+"T12:00:00").toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"});
+const postCard=p=>`<a class="card" href="#post-${p.id}"><span class="k">${fdate(p.date)}${p.kicker?" · "+esc(p.kicker):""}</span><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p></a>`;
+const INTS=[["norse","Norse"],["egypt","Egyptian"],["mesopotamia","Mesopotamian"],["greek","Greek & Roman"],["celtic","Celtic"],["indian","Indian"],["bible","Bible & Qur'an parallels"],["asia","East Asian"],["americas","Americas"],["africa","African & Pacific"]];
+const subBox=(src,big)=>`<section class="sub-box" id="subscribe"><span class="k">Free for subscribers</span><${big?"h2":"h3"}>Get Myth of the Week</${big?"h2":"h3"}>
+<p>Join the Mythology Sources list and you get:</p><ul><li><b>The free Starter Guide</b> (PDF): 52 myths to read in a year, each with its oldest document and where to read it, plus 30 essential books and a Norse pronunciation sheet. Download it right away.</li><li><b>Myth of the Week</b>: one short email a week with a myth, the ancient source it comes from, and what scholars say about it.</li><li><b>First look</b> at each new deep dive and blog post.</li></ul>
+<form class="sub-form" data-sub="${src}"><input type="email" name="email" required placeholder="Your email address" autocomplete="email" aria-label="Email address"><button type="submit">Send me the guide</button><span class="hp"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></span>
+<div class="sub-int" style="flex-basis:100%">${INTS.map(([k,l])=>`<label><input type="checkbox" name="int" value="${k}">${l}</label>`).join("")}</div></form>
+<p class="sub-fine">Optional: tick what interests you most. One email a week at most, never shared or sold, unsubscribe with one click.</p><div class="sub-res"></div></section>`;
 const MY=(()=>{const L=[],B={};let t=null;(MS.myths||"").split("\n").forEach(l=>{l=l.trim();if(!l||l.startsWith("//"))return;if(l[0]==="#"){t=l.slice(1).trim();return}
  const f=l.split("|");if(f.length<5||!t)return;const m={id:f[0],t,title:f[1],sum:f[2],src:f[3].split(",").map(x=>x.trim()).filter(Boolean),refs:f[4]};if(B[m.id])return;B[m.id]=m;L.push(m)});
  L.sort((a,b)=>a.title.localeCompare(b.title));return {L,B,by:t=>L.filter(m=>m.t===t),inText:id=>L.filter(m=>m.src.includes(id))}})();
@@ -14926,6 +15043,8 @@ const views={
   <div class="actions"><a class="cta" href="#traditions">Browse the mythologies</a><a class="cta ghost" href="#parallels">See the Bible & Qur'an parallels</a><a class="cta ghost" href="#timeline">Timeline</a><a class="cta ghost" href="#" data-ask="">Ask the Oracle</a></div>
   <div class="stats"><div><b>${MS.traditions.length}</b>mythologies</div><div><b>${MS.texts.length}</b>key documents</div><div><b>${MS.parallels.length}</b>parallels assessed</div><div><b>${LIB.W.length}</b>books by ${LIB.A.length} scholars</div></div></section>
   ${(()=>{const L=store.get("last",null);if(!L)return"";const o=L.kind==="f"?(MS.features||[]).find(x=>x.id===L.id):X(L.id);if(!o)return"";return `<div class="cont"><b>Continue where you left off:</b> <a href="#${L.kind==="f"?"feature":"text"}-${o.id}">${esc(o.title||o.name)} →</a></div>`})()}
+  ${POSTS.length?`<section><h2>From the blog</h2><div class="grid">${POSTS.slice(0,3).map(postCard).join("")}</div><p><a href="#blog">All posts ›</a></p></section>`:""}
+  ${subBox("site",true)}
   <section><h2>Choose a path</h2><p class="sub">Each mythology is a guided path: where the evidence comes from, the main stories in order, the original documents, the Bible and Qur'an comparisons, and the best books to read next.</p>
   <div class="grid">${MS.traditions.map(t=>[t,storiesFor(t.id).length,MS.texts.filter(x=>x.t===t.id).length]).sort((a,b)=>b[1]-a[1]||b[2]-a[2]).slice(0,6).map(([t,ns,nd])=>`<a class="card" href="#t-${t.id}"><span class="k">${ns?ns+" stories · ":""}${nd} documents</span><h3>${esc(t.name)}</h3><p>${esc(t.region)}</p></a>`).join("")}</div>
   <p><a href="#traditions">All ${MS.traditions.length} mythologies ›</a> · <a href="#library">Library of ${LIB.A.length} authors ›</a></p></section>
@@ -15020,6 +15139,19 @@ const views={
   ${docs.length?`<h2>The source documents</h2><div class="list">${docs.map(textCard).join("")}</div>`:""}
   ${rel.length?`<h2>Other myths from the same sources</h2><div class="grid">${rel.map(mythCard).join("")}</div>`:""}
   ${pager(pv?["#myth-"+pv.id,pv.title]:null,nx?["#myth-"+nx.id,nx.title]:null,["#myths-"+m.t,T(m.t).name+" myths"])}</section>`},
+ blog(tag){tag=tag||"";const L=POSTS.filter(p=>!tag||(p.tags||[]).includes(tag));const tg=[...new Set(POSTS.flatMap(p=>p.tags||[]))].filter(t=>T(t));
+  return `<section><h1>Blog</h1><p class="lede">Notes on myths, ancient documents and what scholars are arguing about — written from the sources, with links so you can check every claim.</p>
+  ${tg.length?`<div class="chips"><a class="chip ${!tag?"on":""}" href="#blog">All</a>${tg.map(t=>`<a class="chip ${tag===t?"on":""}" href="#blog-${t}">${esc(T(t).name)}</a>`).join("")}</div>`:""}
+  <div class="list">${L.map(postCard).join("")||"<p>No posts yet.</p>"}</div></section>${subBox("blog")}`},
+ post(id){const p=POSTS.find(x=>x.id===id);if(!p)return views.blog();const k=POSTS.indexOf(p),nx=POSTS[k-1],pv=POSTS[k+1];
+  return `<article class="post"><a class="back" href="#blog">← Blog</a><span class="k" style="display:block;margin-top:1rem">${p.kicker?esc(p.kicker):"Blog"}</span><h1>${esc(p.title)}</h1>
+  <p class="meta">${fdate(p.date)} · ${esc(p.author||"Mythology Sources")}${(p.tags||[]).filter(T).map(t=>` · <a href="#t-${t}">${esc(T(t).name)}</a>`).join("")}</p>
+  ${p.body.map(blk).join("")}
+  ${p.sources&&p.sources.length?`<h2>Sources and further reading</h2><ul>${p.sources.map(x=>`<li>${inl(x)}</li>`).join("")}</ul>`:""}
+  ${subBox("post")}${pager(pv?["#post-"+pv.id,pv.title]:null,nx?["#post-"+nx.id,nx.title]:null,["#blog","Blog"])}</article>`},
+ news(a){const m={welcome:["You're confirmed!","Thank you for confirming. Myth of the Week will arrive in your inbox. Your Starter Guide is below if you haven't downloaded it yet."],unsubscribed:["You've been unsubscribed","You won't get any more emails from us. If that was a mistake, you can sign up again below."]}[a]||["Myth of the Week","Sign up below."];
+  return `<section><h1>${m[0]}</h1><p class="lede">${m[1]}</p><p><a class="cta" href="${GUIDE}" download>Download the Starter Guide (PDF)</a> <a class="cta ghost" href="#blog">Read the blog</a></p></section>${a==="welcome"?"":subBox("site",true)}`},
+ subscribe(){return `<section><h1>Subscribe</h1><p class="lede">Free, one email a week, and a Starter Guide to download straight away.</p></section>${subBox("site",true)}`},
  library(tag){tag=tag||"";const q=(state.libq||"").toLowerCase();const mode=state.libmode||"authors";
   const inTag=a=>!tag||a.tags.includes(tag);
   let body;
@@ -15050,7 +15182,7 @@ const views={
 };
 const state={trad:""};
 function render(){const h=location.hash.replace(/^#\/?/,"");const i=h.search(/[-\/]/);const r=i>0?h.slice(0,i):h,a=i>0?h.slice(i+1):"";const v=views[r]?r:"home";
-  $("#app").innerHTML=views[v](a);document.querySelectorAll("#nav a").forEach(x=>{const n=x.getAttribute("href").slice(1);x.classList.toggle("on",n===v||(n==="traditions"&&v==="t")||(n==="texts"&&v==="text")||(n==="parallels"&&v==="parallel")||(n==="features"&&v==="feature")||(n==="library"&&(v==="author"||v==="scholars"))||(n==="myths"&&v==="myth"))});
+  $("#app").innerHTML=views[v](a);document.querySelectorAll("#nav a").forEach(x=>{const n=x.getAttribute("href").slice(1);x.classList.toggle("on",n===v||(n==="traditions"&&v==="t")||(n==="texts"&&v==="text")||(n==="parallels"&&v==="parallel")||(n==="features"&&v==="feature")||(n==="library"&&(v==="author"||v==="scholars"))||(n==="myths"&&v==="myth")||(n==="blog"&&v==="post"))});
   if(v==="feature"&&(MS.features||[]).find(x=>x.id===a))markRead("f",a);if(v==="text"&&X(a))markRead("d",a);
   if(v==="myth")markRead("m",a);
   if(v==="myths"){const q=$("#myq");q.oninput=()=>{state.myq=q.value;const d=document.createElement("div");d.innerHTML=views.myths(a);$("#myres").outerHTML=d.querySelector("#myres").outerHTML};}
@@ -15060,6 +15192,13 @@ function render(){const h=location.hash.replace(/^#\/?/,"");const i=h.search(/[-
   if(isNorsePage(v,a))annotate($("#app"));const pp=$("#prpop");if(pp)pp.style.display="none";
   if(v==="texts"){const q=$("#q");q.oninput=()=>{const p=q.selectionStart;$("#app").innerHTML=views.texts(q.value);bind();const n=$("#q");n.focus();n.setSelectionRange(p,p)};bind()}
   window.scrollTo(0,0)}
+document.addEventListener("submit",async e=>{const f=e.target.closest("[data-sub]");if(!f)return;e.preventDefault();const box=f.closest(".sub-box"),res=box.querySelector(".sub-res"),btn=f.querySelector("button");
+ const email=f.email.value.trim(),ints=[...f.querySelectorAll("[name=int]:checked")].map(x=>x.value).join(",");btn.disabled=true;btn.textContent="Sending…";
+ try{const r=await fetch(NEWS_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"subscribe",email,source:f.dataset.sub,interests:ints,company:f.company.value})});const j=await r.json().catch(()=>({}));
+  if(!r.ok||j.error)throw new Error(j.error||"Something went wrong. Please try again.");
+  store.set("subscribed",1);f.style.display="none";box.querySelector(".sub-int")&&(box.querySelector(".sub-fine").style.display="none");
+  res.innerHTML=`<div class="sub-ok"><b>You're on the list — thank you!</b><p style="margin:.4rem 0 .7rem">Here is your free Starter Guide. Before Myth of the Week begins we'll send one email to confirm your address; tap the link in it to confirm.</p><a class="cta" href="${GUIDE}" download>Download the Starter Guide (PDF)</a></div>`}
+ catch(err){btn.disabled=false;btn.textContent="Send me the guide";res.innerHTML=`<p class="sub-fine" style="color:#b3261e">${esc(err.message)}</p>`}});
 function bind(){const q=$("#q");if(q&&!q.oninput)q.oninput=()=>{const p=q.selectionStart;$("#app").innerHTML=views.texts(q.value);bind();const n=$("#q");n.focus();n.setSelectionRange(p,p)};
   document.querySelectorAll("[data-tr]").forEach(c=>c.onclick=e=>{e.preventDefault();state.trad=c.dataset.tr;$("#app").innerHTML=views.texts($("#q").value);bind()})}
 
