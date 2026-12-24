@@ -1,10 +1,32 @@
-// DOIs confirmed against Crossref (title, author and record type all match)
+// DOIs confirmed against Crossref by tools/crossref.py (title, author and record type match)
 MS.libDoi={
+"frazer|Folk-Lore in the Old Testament": "10.31826/9781463229221",
+"harrison|Prolegomena to the Study of Greek Religion": "10.2307/j.ctv1ddczjt",
 "durkheim|The Elementary Forms of Religious Life": "10.1093/owc/9780199540129.001.0001",
+"malinowski|Argonauts of the Western Pacific": "10.4324/9781315772158",
+"freud|Totem and Taboo": "10.4324/9780203164709",
+"jung|The Archetypes and the Collective Unconscious (Collected Works 9.i)": "10.4324/9781315725642",
+"rank|The Myth of the Birth of the Hero": "10.1353/book.98244",
+"vangennep|The Rites of Passage (Les Rites de passage)": "10.4324/9781315017594",
+"propp|Morphology of the Folktale": "10.7560/783911",
 "propp|The Historical Roots of the Wonder Tale": "10.2979/18558.0",
-"lindow|Old Norse-Icelandic Literature: A Critical Guide (editor, with Carol Clover)": "10.7591/9781501741654",
-"clover|The Medieval Saga": "10.7591/9781501740510",
-"frankfort|The Intellectual Adventure of Ancient Man (with John A. Wilson, Thorkild Jacobsen and others; later Before Philosophy)": "10.7208/chicago/9780226112565.001.0001",
-"baines|Visual and Written Culture in Ancient Egypt": "10.1093/oso/9780198152507.001.0001",
-"kuhrt|The Ancient Near East c. 3000–330 BC (2 vols.)": "10.4324/9780203436257"
+"sthompson|Tales of the North American Indians": "10.2979/3097.0",
+"sthompson|Motif-Index of Folk-Literature (6 vols., 1932–36; rev. 1955–58)": "10.2979/2394.0",
+"levistrauss|Myth and Meaning": "10.4324/9781315851013",
+"eliade|The Myth of the Eternal Return": "10.1515/9780691238326",
+"eliade|The Forge and the Crucible": "10.7208/chicago/9780226026541.001.0001",
+"dumezil|Mythe et épopée (3 vols., 1968–73)": "10.14375/np.9782070284177",
+"vturner|The Ritual Process": "10.4324/9781315134666",
+"douglas|Purity and Danger": "10.4324/9780203361832",
+"douglas|Leviticus as Literature": "10.1093/0199244197.001.0001",
+"kirk|The Presocratic Philosophers (with J. E. Raven)": "10.1017/cbo9780511813375",
+"lincoln|Discourse and the Construction of Society": "10.1093/acprof:oso/9780199372362.001.0001",
+"jzsmith|Map Is Not Territory": "10.1163/9789004667464",
+"witzel|The Origins of the World's Mythologies": "10.1093/acprof:oso/9780195367461.001.0001",
+"puhvel|Comparative Mythology": "10.56021/9780801834134",
+"mlwest|Indo-European Poetry and Myth": "10.1093/acprof:oso/9780199280759.001.0001",
+"girard|Violence and the Sacred": "10.56021/9780801819636",
+"girard|The Scapegoat": "10.1353/book.98235",
+"frye|Anatomy of Criticism": "10.1515/9781400866908",
+"dundes|Interpreting Folklore": "10.2979/2067.0"
 };
