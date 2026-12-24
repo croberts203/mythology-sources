@@ -149,9 +149,10 @@ const parCard=p=>`<a class="card" href="#parallel-${p.id}">${pill(p.v)}<h3 style
 const TAGN={theory:"Myth theory & comparative",bible:"Bible & ancient Israel",quran:"Qur'an & Islamic origins"};
 const tagName=t=>TAGN[t]||(T(t)?T(t).name:t);
 const KIND={B:"Book",A:"Article",T:"Translation / edition",R:"Reference",E:"Edited volume"};
-const LIB=(()=>{const A=[],W=[];let cur=null;(MS.lib||"").split("\n").forEach(l=>{l=l.trim();if(!l||l.startsWith("//"))return;
+const LIB=(()=>{const A=[],W=[],M={};let cur=null;(MS.lib||"").split("\n").forEach(l=>{l=l.trim();if(!l||l.startsWith("//"))return;
+ if(l[0]==="+"){cur=M[l.slice(1).split("|")[0]]||null;return}
  if(l[0]==="@"){const p=l.slice(1).split("|");const a=p.length>=6?{id:p[0],name:p[1],dates:p[2],role:p[3],tags:p[4],why:p[5]}:{id:p[0],name:p[1],dates:"",role:p[2],tags:p[3],why:p[4]};
-  a.tags=[...new Set((a.tags||"").split(",").map(x=>x.trim()).filter(Boolean))];a.works=[];A.push(a);cur=a;return}
+  a.tags=[...new Set((a.tags||"").split(",").map(x=>x.trim()).filter(Boolean))];a.works=[];if(M[a.id]){cur=M[a.id];return}A.push(a);M[a.id]=a;cur=a;return}
  const m=l.match(/^(\d{3,4})\|(.+)\|([BATRE])$/);if(m&&cur){const w={y:+m[1],title:m[2],k:m[3],a:cur,doi:(MS.libDoi||{})[cur.id+"|"+m[2]]||""};cur.works.push(w);W.push(w)}});
  A.forEach(a=>a.works.sort((x,y)=>x.y-y.y));return {A,W,byId:Object.fromEntries(A.map(a=>[a.id,a]))}})();
 const LIBTAGS=(()=>{const c={};LIB.A.forEach(a=>a.tags.forEach(t=>c[t]=(c[t]||0)+1));return ["theory",...MS.traditions.map(t=>t.id),"bible","quran"].filter(t=>c[t]).map(t=>[t,c[t]])})();
