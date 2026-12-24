@@ -6291,6 +6291,69 @@ add("flood",["pane","lery"]); add("dragon",["khorenatsi"]); add("divinewriting",
 add("births",["secrethistory","gestahungarorum","linhnam"]); add("worldages",[]);
 })();
 
+// More traditions, 24 December 2026 (evening)
+MS.traditions.push(
+ { id:"afrodiaspora", name:"Afro-Caribbean & Afro-Brazilian", region:"Haiti, Cuba, Brazil and the Atlantic world", span:"c. 1700 – present",
+   intro:"Enslaved Africans carried the gods of the Fon, Yoruba and Kongo across the Atlantic, where they became the lwa of Haitian Vodou, the orishas of Cuban Santería (Lucumí) and the orixás of Brazilian Candomblé, often hidden behind Catholic saints.",
+   evidence:"Colonial descriptions from the 1790s, the oral traditions of priests and devotees, and ethnographies from the 1930s onward.",
+   caveat:"Early descriptions were written by hostile outsiders; these are living religions whose practitioners speak for themselves, and practice varies greatly from house to house.",
+   read:[["Maya Deren, Divine Horsemen (Internet Archive)","https://archive.org/search?query=Divine+Horsemen+Deren"]] },
+ { id:"amazigh", name:"Amazigh (Berber) & Canary Islands", region:"North Africa, the Sahara and the Canary Islands", span:"c. 500 BCE – 1600 CE (records)",
+   intro:"The Amazigh peoples of North Africa appear in Greek myth (Atlas, Antaeus, the oracle of Ammon) and in their own legends of queens such as Tin Hinan and Dihya. The Guanches of the Canary Islands, cut off from the mainland, kept their own gods until the Spanish conquest.",
+   evidence:"Greek and Roman writers, medieval Arabic historians such as Ibn Khaldun, archaeology, and Spanish accounts of the Guanches.",
+   caveat:"Almost nothing was written down by Amazigh people about their pre-Islamic religion; we depend on outsiders and on later oral tradition.",
+   read:[["Ibn Khaldun, History of the Berbers (Internet Archive)","https://archive.org/search?query=Ibn+Khaldoun+Histoire+des+Berb%C3%A8res"]] },
+ { id:"basque", name:"Basque", region:"The Basque Country (Spain and France)", span:"recorded 12th – 20th c. CE",
+   intro:"The Basques speak a language unrelated to any other in Europe and kept a distinctive folk mythology: the goddess Mari who lives in mountain caves, her consort Sugaar, the wild man Basajaun, and the lamiak with golden combs.",
+   evidence:"A 12th-century pilgrim's guide, records of the great witch trials of 1609–1614, and folklore collected in the 20th century, above all by José Miguel de Barandiarán.",
+   caveat:"Claims that this is a survival of a prehistoric religion cannot be proven; the witch-trial records are shaped by the persecutors.",
+   read:[["Barandiarán, Mitología vasca (Internet Archive)","https://archive.org/search?query=Barandiaran+mitologia+vasca"]] },
+ { id:"malagasy", name:"Malagasy", region:"Madagascar", span:"recorded 16th c. – present",
+   intro:"Madagascar was settled by people from Borneo and from East Africa, and its myths mix both: the creator Zanahary, the first inhabitants called Vazimba, the hero Ibonia, and the ancestors honoured by turning the bones (famadihana).",
+   evidence:"Sorabe manuscripts in Arabic script, a French governor's history of 1658, 19th-century royal histories recorded from Merina elders, and modern ethnography.",
+   caveat:"Royal traditions were shaped to support the Merina monarchy; regional traditions differ widely.",
+   read:[["Callet, Tantara ny Andriana (Internet Archive)","https://archive.org/search?query=Tantara+ny+Andriana"]] }
+);
+(function(){
+function D(id,t,name,yr,date,copy,lang,what,context,scholars,who,flag){var o={id:id,t:t,name:name,yr:yr,date:date,copy:copy,lang:lang,what:what,context:context,scholars:scholars,who:who};if(flag)o.flag=flag;MS.texts.push(o);}
+D("moreau","afrodiaspora","Moreau de Saint-Méry on 'Vaudoux' in Saint-Domingue",1797,"1797","Description de la partie française de l'isle Saint-Domingue, printed in Philadelphia.","French",
+ "A colonial lawyer describes a night ceremony in which a snake in a box is consulted through a priest and priestess, and dancers are possessed.","Written just before the Haitian Revolution.","The earliest detailed description of Vodou, hostile and partly hearsay.","Kate Ramsey (The Spirits and the Law, 2011)");
+D("boiscaiman","afrodiaspora","The Bois Caïman ceremony",1791,"August 1791 (accounts from 1814)","Antoine Dalmas, Histoire de la révolution de Saint-Domingue (1814), and later accounts.","French",
+ "A Vodou ceremony in a forest at which enslaved people swore an oath to rise up, shortly before the revolution began.","The start of the Haitian Revolution.","Its details are debated; historians agree a meeting took place, while much of the story grew later.","David Geggus (Haitian Revolutionary Studies, 2002)");
+D("deren","afrodiaspora","Maya Deren, Divine Horsemen",1953,"1953","Printed in London and New York.","English",
+ "The lwa of Haitian Vodou — Legba, Damballah, Erzulie, Ogou, the Gede — described by a filmmaker who was initiated.","Fieldwork in Haiti 1947–51.","A classic insider-outsider account.","Maya Deren; Joan Dayan");
+D("metrauxvodou","afrodiaspora","Alfred Métraux, Voodoo in Haiti",1958,"1958 (French); 1959 (English)","Printed in Paris.","French",
+ "A full ethnography of Haitian Vodou: temples, initiation, possession, the lwa and the dead.","Fieldwork in the 1940s.","The standard scholarly account for decades.","Alfred Métraux");
+D("elmonte","afrodiaspora","Lydia Cabrera, El Monte",1954,"1954","Printed in Havana.","Spanish",
+ "Afro-Cuban religion told by its practitioners: the orishas Yemayá, Ochún, Changó and Oyá, and the sacred forest (el monte).","Recorded in Cuba from elders.","The 'bible' of Afro-Cuban religion.","Lydia Cabrera; Ivor Miller");
+D("landes","afrodiaspora","Ruth Landes, The City of Women",1947,"1947","Printed in New York.","English",
+ "Candomblé in Salvador, Bahia, where women lead the houses of the orixás.","Fieldwork 1938–39.","A pioneering, debated study of Candomblé and gender.","Ruth Landes; J. Lorand Matory");
+D("tinhinan","amazigh","Tomb of Tin Hinan, Abalessa",400,"4th–5th century CE","Abalessa, Ahaggar, Algeria; excavated 1925; finds in the Bardo Museum, Algiers.","—",
+ "The burial of a woman with gold and silver jewellery, identified with Tin Hinan, the legendary ancestress of the Tuareg nobility.","Saharan Hoggar.","Links archaeology and Tuareg founding legend.","Gabriel Camps; Malika Hachid");
+D("ibnkhaldun","amazigh","Ibn Khaldun, History of the Berbers (Kitāb al-ʿIbar)",1380,"c. 1377–1382","Medieval manuscripts.","Arabic",
+ "The history of the Amazigh peoples, including the queen Dihya (al-Kāhina), a seer who resisted the Arab conquest in the 690s.","Written by the great North African historian.","The main medieval source on Berber history.","William McGuckin de Slane (trans., 1852–56)");
+D("espinosa","amazigh","Alonso de Espinosa, The Guanches of Tenerife",1594,"1594","Printed in Seville.","Spanish",
+ "The Guanche god Achamán, the demon Guayota who lives in the volcano Teide, and the appearance of the Virgin of Candelaria to shepherds.","Written by a Dominican friar after the conquest.","The main source on Guanche religion.","Clements Markham (trans., 1907)");
+D("barandiaran","basque","José Miguel de Barandiarán, Basque Mythology",1960,"1960","Printed in San Sebastián.","Spanish",
+ "The goddess Mari, her consort Sugaar, the wild man Basajaun, the lamiak, the cyclops Tartalo and other beings, gathered from villages across the Basque Country.","Fieldwork over decades.","The foundation of Basque mythology studies.","José Miguel de Barandiarán; Roslyn Frank");
+D("calixtinus","basque","Codex Calixtinus, Book V (Pilgrim's Guide)",1140,"c. 1140","Cathedral archive, Santiago de Compostela.","Latin",
+ "A pilgrim's guide to Santiago describes the Basques and Navarrese, records Basque words, and says they call God 'Urcia'.","For pilgrims to Santiago de Compostela.","Among the earliest records of the Basque language.","Paula Gerson et al. (1998)");
+D("lancre","basque","Pierre de Lancre, On the Inconstancy of Evil Angels",1612,"1612","Printed in Paris.","French",
+ "A judge's account of his witch-hunt in Labourd (1609): the sabbath, the goat-devil and the akelarre.","French Basque witch trials.","A key text of the European witch panic.","Gerhild Scholz Williams (trans., 2006)");
+D("logrono","basque","The Logroño (Zugarramurdi) witch trial",1610,"1609–1614","Records of the Spanish Inquisition; reports of Alonso de Salazar Frías.","Spanish",
+ "An auto-da-fé of accused witches from Zugarramurdi in 1610; the inquisitor Salazar then investigated and concluded there was no evidence of witchcraft.","The Spanish Inquisition.","Salazar's scepticism helped end witch-burning in Spain.","Gustav Henningsen (The Witches' Advocate, 1980)");
+D("sorabe","malagasy","Sorabe manuscripts",1600,"from the 16th century","Manuscripts of the Antemoro scribes; Bibliothèque nationale de France and elsewhere.","Malagasy in Arabic script",
+ "Malagasy texts of astrology, divination, healing and genealogy written in Arabic script by the Antemoro.","South-east Madagascar.","The earliest Malagasy writing.","Ludvig Munthe");
+D("flacourt","malagasy","Étienne de Flacourt, History of the Great Island of Madagascar",1658,"1658","Printed in Paris.","French",
+ "A French governor's description of Malagasy peoples, their god Zanahary, sacrifices and diviners (ombiasy).","French post at Fort Dauphin.","The first European history of Madagascar.","Claude Allibert (ed., 1995)");
+D("callet","malagasy","François Callet, Tantara ny Andriana",1873,"1873–1902","Printed in Antananarivo.","Malagasy",
+ "Histories of the Merina kings recorded from elders: the Vazimba first inhabitants, the founding kings and Andrianampoinimerina's unification.","Collected by a Jesuit missionary.","The main source on Merina royal tradition.","G. S. Chapus & E. Ratsimba (French trans., 1953–58)");
+D("ibonia","malagasy","The Ibonia epic",1870,"recorded 19th century","Collections by missionaries such as W. E. Cousins and Lars Dahle.","Malagasy",
+ "The miraculous hero Ibonia, born after his mother's long pregnancy, wins back his bride from the powerful Raivato.","Malagasy oral epic.","The best-known Malagasy epic.","Lee Haring (Ibonia: Epic of Madagascar, 1994)");
+D("famadihana","malagasy","Famadihana (turning of the bones)",1971,"described 19th century – present","Ethnographies, notably Maurice Bloch, Placing the Dead (1971).","Malagasy",
+ "Families take the ancestors' bodies from the tomb, rewrap them in new silk shrouds and dance with them before returning them.","Highland Madagascar.","A celebrated example of ancestor ritual.","Maurice Bloch");
+})();
+
 // Batch 2026-12-24a — round 6: every mythology, weighted to those with fewest documents
 (function(){
 function D(id,t,name,yr,date,copy,lang,what,context,scholars,who,flag){var o={id:id,t:t,name:name,yr:yr,date:date,copy:copy,lang:lang,what:what,context:context,scholars:scholars,who:who};if(flag)o.flag=flag;MS.texts.push(o);}
@@ -11101,6 +11164,44 @@ MS.lib = (MS.lib||"") + `
 2010|Anonymus and Master Roger|T
 `;
 
+// Library: scholars for the traditions added 24 December 2026 (evening)
+MS.lib = (MS.lib||"") + `
+@deren|Maya Deren|1917–1961|Filmmaker and ethnographer|afrodiaspora|Insider account of Haitian Vodou.
+1953|Divine Horsemen: The Living Gods of Haiti|B
+@kmbrown|Karen McCarthy Brown|1942–2015|Anthropologist (Drew)|afrodiaspora|Life of a Vodou priestess in Brooklyn.
+1991|Mama Lola: A Vodou Priestess in Brooklyn|B
+@desmangles|Leslie G. Desmangles|Historian of religion (Trinity College)|afrodiaspora|Vodou and Catholicism in Haiti.
+1992|The Faces of the Gods: Vodou and Roman Catholicism in Haiti|B
+@geggus|David Geggus|Historian (Florida)|afrodiaspora|The Haitian Revolution, including Bois Caïman.
+2002|Haitian Revolutionary Studies|B
+@lcabrera|Lydia Cabrera|1899–1991|Ethnographer (Cuba)|afrodiaspora|Afro-Cuban religion.
+1954|El Monte|B
+1974|Yemayá y Ochún|B
+@rlandes|Ruth Landes|1908–1991|Anthropologist|afrodiaspora|Candomblé in Bahia.
+1947|The City of Women|B
+@kramsey|Kate Ramsey|Historian (Miami)|afrodiaspora|Vodou and the law in Haiti.
+2011|The Spirits and the Law: Vodou and Power in Haiti|B
+@camps|Gabriel Camps|1927–2002|Archaeologist (Aix-en-Provence)|amazigh|The Berbers and their history.
+1980|Les Berbères: Aux marges de l'histoire|B
+@brettfentress|Michael Brett and Elizabeth Fentress|—|Historians|amazigh|History of the Berbers.
+1996|The Berbers|B
+@cmarkham|Clements Markham|1830–1916|Geographer and translator|amazigh,andean|Espinosa on the Guanches in English.
+1907|The Guanches of Tenerife (Alonso de Espinosa)|T
+@barandiaran|José Miguel de Barandiarán|1889–1991|Ethnographer and priest|basque|Founder of Basque mythology studies.
+1960|Mitología vasca|B
+@carobaroja|Julio Caro Baroja|1914–1995|Anthropologist|basque|Witches and Basque culture.
+1961|Las brujas y su mundo (Eng. The World of the Witches, 1964)|B
+@henningsen|Gustav Henningsen|Folklorist (Copenhagen)|basque|The Basque witch trials and the sceptical inquisitor.
+1980|The Witches' Advocate: Basque Witchcraft and the Spanish Inquisition (1609–1614)|B
+@haring|Lee Haring|Folklorist (Brooklyn College)|malagasy|Malagasy oral literature.
+1992|Verbal Arts in Madagascar|B
+1994|Ibonia: Epic of Madagascar|T
+@feeleyharnik|Gillian Feeley-Harnik|Anthropologist (Michigan)|malagasy|Royal service and the dead in Madagascar.
+1991|A Green Estate: Restoring Independence in Madagascar|B
++mbloch
+1971|Placing the Dead: Tombs, Ancestral Villages and Kinship Organization in Madagascar|B
+`;
+
 // Library: Norse and Germanic
 MS.lib = (MS.lib||"") + `
 @grimm|Jacob Grimm|1785–1863|Philologist and folklorist|norse,theory|Founded the study of Germanic mythology; collected fairy tales with his brother Wilhelm.
@@ -14982,6 +15083,42 @@ cau-nartsend|The end of the Narts|Offered long life without fame or short life w
 tu-boghach|Boghach Khan|The son of Dirse Khan is named after killing a bull, then wounded by jealous men and healed by his mother.|dedekorkut|Book of Dede Korkut, story 1
 tu-bamsi|Bamsı Beyrek|The hero Beyrek is captive for sixteen years and returns on his bride's wedding day in disguise.|dedekorkut|Book of Dede Korkut, story 3
 tu-delidumrul|Deli Dumrul fights death|Deli Dumrul challenges the angel of death and is spared when his wife offers her life.|dedekorkut|Book of Dede Korkut, story 5
+`;
+
+// Myths for the traditions added 24 December 2026 (evening)
+MS.myths = (MS.myths||"") + `
+#afrodiaspora
+ad-legba|Papa Legba opens the gate|Every Vodou ceremony begins by asking the old man Legba, who stands at the crossroads, to open the gate between the worlds.|deren,metrauxvodou|Deren, Divine Horsemen; Métraux, Voodoo in Haiti
+ad-damballah|Damballah and Ayida-Wedo|The serpent Damballah and his wife the rainbow Ayida-Wedo encircle the world and bring rain and fertility.|deren,metrauxvodou|Deren, Divine Horsemen
+ad-erzulie|Erzulie Freda|The lwa of love and luxury, who weeps because no love is ever enough.|deren|Deren, Divine Horsemen
+ad-gede|Baron Samedi and the Gede|Guardians of the cemetery and the dead, the Gede are bawdy tricksters who also protect children.|deren,metrauxvodou|Métraux, Voodoo in Haiti
+ad-boiscaiman|The oath at Bois Caïman|At a forest ceremony in 1791 the enslaved swore to rise against their masters, beginning the Haitian Revolution.|boiscaiman|Dalmas (1814); Geggus (2002)
+ad-yemaya|Yemayá, mother of the sea|The orisha of the sea is mother of many orishas; in Cuba she is honoured as Our Lady of Regla.|elmonte|Cabrera, El Monte; Yemayá y Ochún (1974)
+ad-ochun|Ochún and the honey|The river goddess Ochún, sweet and sensual, dances with honey to lure the wild Ogún out of the forest.|elmonte|Cabrera, El Monte
+ad-chango|Changó and Oyá|The thunder orisha Changó and the storm goddess Oyá, who keeps the cemetery gates.|elmonte|Cabrera, El Monte
+ad-iemanja|Iemanjá in Bahia|Each 2 February, Bahians send gifts out to sea for Iemanjá.|landes|Landes, The City of Women
+#amazigh
+az-tinhinan|Tin Hinan, mother of the Tuareg|The noble ancestress Tin Hinan came from the north to the Ahaggar with her servant, founding the Tuareg noble lines.|tinhinan|Tuareg tradition; Camps
+az-dihya|Dihya, the Kahina|The seer-queen Dihya leads Amazigh resistance against the Arab armies and dies in battle around 700.|ibnkhaldun|Ibn Khaldun, Kitāb al-ʿIbar
+az-guayota|Guayota steals the sun|The demon Guayota, living in Mount Teide, imprisons the sun inside the volcano until Achamán defeats him.|espinosa|Espinosa, The Guanches of Tenerife; Canarian tradition
+az-candelaria|The Virgin on the beach|Guanche shepherds find a statue of a woman on the shore at Candelaria before the conquest.|espinosa|Espinosa, The Guanches of Tenerife 2
+az-antaeus|Heracles and Antaeus|In Libya Heracles wrestles the giant Antaeus, who grows stronger when he touches the earth, and lifts him off the ground.|apollodorus|Apollodorus 2.5.11
+az-atlas|Mount Atlas, pillar of heaven|Herodotus says the Libyans call a tall slender mountain 'the pillar of heaven' and themselves Atlantes.|herodotus4|Herodotus 4.184
+az-ammon|The oracle of Ammon|The ram-headed god Ammon in the Libyan desert gives oracles; Alexander the Great visits him.|herodotus2,herodotus4|Herodotus 2.42, 4.181
+#basque
+bq-mari|Mari of Anboto|The goddess Mari lives in a cave on Mount Anboto and moves between mountains as a ball of fire.|barandiaran|Barandiarán, Mitología vasca
+bq-sugaar|Sugaar's Friday storms|Mari's consort, the serpent Sugaar, meets her on Fridays, bringing storms.|barandiaran|Barandiarán, Mitología vasca
+bq-basajaun|San Martín Txiki and the Basajaun|A clever man tricks the wild men Basajaun into revealing how to sow wheat and make saws.|barandiaran|Barandiarán, Mitología vasca
+bq-lamiak|The lamiak|Water spirits combing their hair with golden combs by streams.|barandiaran|Barandiarán, Mitología vasca
+bq-tartalo|Tartalo|A one-eyed giant who eats shepherds; a young man blinds him and escapes.|barandiaran|Barandiarán, Mitología vasca
+bq-akelarre|The akelarre|Witch-hunters described a sabbath around a goat-devil, the 'akelarre'.|lancre,logrono|De Lancre (1612); Henningsen (1980)
+#malagasy
+mg-zanahary|Zanahary and Earth|The sky god Zanahary and the Earth make humans; when people die, he takes back the breath and the Earth takes back the body.|flacourt,callet|Malagasy tradition (Flacourt; Callet)
+mg-vazimba|The Vazimba|The first people of the highlands, displaced by the Merina; their spirits are honoured at sacred sites.|callet|Callet, Tantara ny Andriana
+mg-ibonia|Ibonia wins his bride|Ibonia wins back his bride from Raivato through a series of contests.|ibonia|Haring, Ibonia
+mg-andrianampoinimerina|Andrianampoinimerina unites Imerina|The great king declares that 'the sea is the border of my rice field'.|callet|Callet, Tantara ny Andriana
+mg-famadihana|The turning of the bones|The dead are rewrapped and honoured so they rest well and bless the family.|famadihana|Bloch, Placing the Dead
+mg-sikidy|Sikidy divination|Diviners lay out seeds in patterns to read fate, recorded in the Sorabe.|sorabe|Sorabe manuscripts
 `;
 
 // Blog posts. Body blocks: ["p",text] ["h",heading] ["ul",[items]] ["q",quote] ["myths",[ids]] ["docs",[ids]]
