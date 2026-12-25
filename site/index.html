@@ -8887,6 +8887,372 @@ add("heavenhell",["macconglinne"]);
 add("dragon",["vishapakar"]);
 })();
 
+// Batch 2026-12-25-0852 run — new Sámi tradition, new documents for many traditions
+(function(){
+function D(id,t,name,yr,date,copy,lang,what,context,scholars,who,flag){var o={id:id,t:t,name:name,yr:yr,date:date,copy:copy,lang:lang,what:what,context:context,scholars:scholars,who:who};if(flag)o.flag=flag;MS.texts.push(o);}
+function add(pid, ids){ var p=MS.parallels.find(function(x){return x.id===pid}); if(p) ids.forEach(function(i){ if(p.texts.indexOf(i)<0) p.texts.push(i); }); }
+// ---- Sámi (new tradition) ----
+MS.traditions.push(
+ { id:"sami", name:"Sámi", region:"Sápmi: northern Norway, Sweden and Finland and the Kola Peninsula of Russia", span:"recorded c. 1180 – present (mostly 1640s – 1920s)",
+   intro:"The Sámi, the reindeer herders, fishers and hunters of the far north of Europe, honoured the Sun (Beaivi), the thunderer Horagalles, the Wind Man, the lord of wild animals, and a family of birth goddesses, the Áhkkát, who placed a soul in every child. Sacred stones (sieidi) stood by lakes and on fells, and the noaidi, the shaman, beat his painted drum to send his soul to the land of the dead and to the holy mountains of the helper spirits.",
+   evidence:"A brief notice in the 12th-century Historia Norwegie; Olaus Magnus (1555); the reports that Swedish priests wrote for the Lapponia of Johannes Schefferus (1673); the Danish-Norwegian missionary records of the 1710s–1730s (Isaac Olsen, Hans Skanke, Jens Kildal) and E. J. Jessen's survey printed with Knud Leem in 1767; the surviving drums; and 19th- and 20th-century collections and Sámi writers such as Lars Levi Laestadius and Johan Turi.",
+   caveat:"Almost all the old evidence was written by missionaries whose task was to destroy the religion they described, often from the confessions of Sámi forced to give up their drums. Practice differed greatly between the South, Lule, North and East Sámi, and the names of the gods were recorded in many spellings.",
+   read:[["Johannes Schefferus, The History of Lapland (Internet Archive)","https://archive.org/search?query=Schefferus+History+of+Lapland"],["J. A. Friis, Lappisk mythologi (Internet Archive)","https://archive.org/search?query=Friis+Lappisk+mythologi"]] }
+);
+D("olausmagnus","sami","Olaus Magnus, Historia de gentibus septentrionalibus (A Description of the Northern Peoples)",1555,"1555","Printed in Rome in 1555; many later editions and abridgements.","Latin",
+ "A vast illustrated description of Scandinavia by the exiled Catholic archbishop of Uppsala, with chapters on the Sámi and Finns: their skis and reindeer, their worship, and the magicians who sold winds to sailors tied up in knots.",
+ "Olaus wrote in Rome after the Swedish Reformation, drawing on his own travels in the north in 1518–19 and on older tradition; the woodcuts became the standard picture of the North for two centuries.",
+ "A precious early witness, but mixing observation with hearsay and classical commonplaces about the far north.",
+ "P. G. Foote (ed., English trans., Hakluyt Society 1996–98); John Granlund");
+D("rheenrelation","sami","Samuel Rheen, En kortt Relation om Lapparnes Lefwarne och Sedher (A Short Account of the Lapps' Life and Customs)",1671,"written c. 1671","Manuscript; printed in 1897 by K. B. Wiklund in the series Svenska landsmålen.","Swedish",
+ "A priest's account of the Lule Sámi of Jokkmokk: their gods Thor (Horagalles), Storjunkare and the Sun, the sacrifices at sacred stones, the drum and the noaidi's trance, the bear hunt and the burial of the bear's bones.",
+ "Rheen served as pastor in Jokkmokk and wrote his report at the request of the Swedish chancellery for the book that became Schefferus' Lapponia.",
+ "One of the most valuable of the 'priests' reports' used by Schefferus; a hostile but well-informed witness.",
+ "Håkan Rydving; Louise Bäckman; K. B. Wiklund (ed. 1897)");
+D("graanrelation","sami","Olof Graan, Relation eller en fullkomblig beskrifning om Lapparnas ursprung (Account of the Origin of the Lapps)",1672,"written c. 1672","Manuscript; printed in 1899 in Svenska landsmålen.","Swedish",
+ "A priest's report on the Ume and Pite Sámi, describing their origin, their gods and sacred stones, their sacrifices and the use of the drum.",
+ "Graan, pastor in Piteå and later in Skellefteå, wrote for the same Swedish government inquiry that produced Schefferus' Lapponia.",
+ "Used alongside Rheen as a primary source for the South and Ume Sámi religion of the 17th century.",
+ "Håkan Rydving; Louise Bäckman");
+D("isaacolsen","sami","Isaac Olsen, Om lappernes vildfarelser og overtro (On the Errors and Superstitions of the Lapps)",1715,"written c. 1715","Manuscript in the Royal Library, Copenhagen; printed by Just Qvigstad in Kildeskrifter til den lappiske mythologi (1910).","Danish",
+ "A detailed account of the religion of the coastal Sámi of Finnmark: the noaidi's helper spirits, the holy Saivo mountains and their spirit animals, the land of the dead, the drum and its figures, and sacrifices.",
+ "Olsen was a schoolmaster and catechist who worked among the Sámi for about twenty years before joining Thomas von Westen's Danish-Norwegian mission.",
+ "Perhaps the richest single early source on North Sámi religion, written by a man who learned the language well.",
+ "Just Qvigstad (ed. 1910); Håkan Rydving; Rune Blix Hagen");
+D("skanke","sami","Hans Skanke, Epitomes historiae missionis Lapponicae (with the Nærmere Efterretning om den lappiske Hedendom)",1730,"c. 1728–31","Manuscript; the section on Sámi religion was printed by Just Qvigstad in 1945.","Danish",
+ "A history of the Danish-Norwegian mission to the Sámi, with a systematic account of the Sámi gods, the birth goddesses, the dead, the sacrifices and the drum, based on the papers of the missionary Thomas von Westen.",
+ "Skanke was a priest and teacher at the mission seminary in Trondheim; much of what von Westen learned survives only through him.",
+ "An important but second-hand source, systematised by a theologian.",
+ "Just Qvigstad; Håkan Rydving");
+D("kildal","sami","Jens Kildal, Afguderiets Dempelse og den sande Lærdoms Fremgang (The Suppression of Idolatry and the Progress of True Doctrine)",1730,"written c. 1730s","Manuscript; printed in 1807 in Skandinavisk Litteraturselskabs Skrifter.","Danish",
+ "A missionary priest's account of the Sámi religion of Nordland: the high god Radien and his son, the birth goddesses Madderakka and her daughters, the land of the dead, the noaidi's drum, and sacrifices to the sieidi stones.",
+ "Kildal was the missionary priest at Saltdal and Skjerstad; he confiscated drums and questioned Sámi about their beliefs.",
+ "A key source for the 'divine family' of the Sámi; scholars debate how far its tidy system reflects Sámi thought rather than the missionaries' questions.",
+ "Håkan Rydving; Louise Bäckman; Juha Pentikäinen");
+D("leemlapper","sami","Knud Leem, Beskrivelse over Finmarkens Lapper (with E. J. Jessen, Afhandling om de norske Finners og Lappers hedenske Religion)",1767,"1767","Printed in Copenhagen in Danish and Latin, with engravings; Jessen's treatise on the heathen religion was bound with it.","Danish and Latin",
+ "Leem's description of the Sámi of Finnmark, followed by Erich Johan Jessen-Schardebøll's survey of their pre-Christian religion compiled from the mission archives: the gods Radien, Beiwe, Horagalles and Bieggolmai, the birth goddesses, Rutu the plague, the holy days, the dead and Saivo.",
+ "Leem was a missionary and Sámi linguist; Jessen, a Danish official, summarised the reports of von Westen's mission.",
+ "The standard 18th-century compendium, used by every later writer; it repeats the missionaries' systematisation.",
+ "Håkan Rydving; Rune Blix Hagen");
+D("friislappisk","sami","J. A. Friis, Lappisk mythologi, eventyr og folkesagn (Sámi Mythology, Tales and Legends)",1871,"1871","Printed in Christiania (Oslo).","Norwegian",
+ "A collection of Sámi legends and folktales from northern Norway together with a survey of the old religion drawn from the missionary records: stories of Stallo, of the underground people, of noaidi who fought in animal form, and of the sun and thunder.",
+ "Friis was professor of Sámi at the University of Christiania and also compiled a Sámi dictionary.",
+ "A useful collection, though Friis retold the tales in Norwegian and combined variants.",
+ "Just Qvigstad; Håkan Rydving");
+D("laestadiusfrag","sami","Lars Levi Laestadius, Fragments of Lappish Mythology (Fragmenter i lappska mythologien)",1845,"written c. 1840–45","Manuscript, written for the French Recherche expedition, long thought lost; edited in Swedish by Juha Pentikäinen (1997), English translation by Börje Vähämäki (2002).","Swedish",
+ "A study of Sámi gods, spirits, sacrifices and legends by the famous revivalist preacher, who was of partly Sámi descent and spent his life among them: the Sun, Tiermes, Ruotta the disease spirit, the Saivo, the underground people, and many legends.",
+ "Laestadius, pastor at Karesuando and Pajala and a noted botanist, wrote the work for the French scientist Paul Gaimard; it lay unpublished in archives for 150 years.",
+ "Valuable because Laestadius knew the language and the people, though he also argued with earlier writers and had his own theological views.",
+ "Juha Pentikäinen (ed. 1997); Börje Vähämäki (trans. 2002)");
+// ---- Malagasy ----
+D("sibree","malagasy","James Sibree, The Great African Island: Chapters on Madagascar",1880,"1880","Printed in London by Trübner.","English",
+ "A missionary's survey of Madagascar's geography, peoples, customs, religion and folklore, including burial customs, ancestral beliefs and proverbs.",
+ "Sibree, a missionary architect of the London Missionary Society, worked in Madagascar from 1863 and later edited the Antananarivo Annual.",
+ "A standard 19th-century source; its views of Malagasy religion are those of a Protestant missionary of his time.",
+ "Gwyn Campbell; Maurice Bloch");
+// ---- fork B documents ----
+D("williamsfiji","melanesian","Thomas Williams and James Calvert, Fiji and the Fijians",1858,"1858 (2 vols.)","Printed in London in 1858; volume 1, by the Wesleyan missionary Thomas Williams, describes the islands, their people and their religion.","English",
+ "A missionary's description of Fijian life and religion, written from Williams's years on the islands (1840–1853), with accounts of the serpent god Degei, his bird and the great flood, and of the road the souls of the dead must travel.",
+ "Written to support the Methodist mission; Williams saw the old religion as heathenism, but he lived among Fijians for thirteen years and recorded much that is not found elsewhere.",
+ "G. C. Henderson (edited Williams's journal, 1931); Basil Thomson (The Fijians, 1908) built on it",
+ "Missionary record");
+D("deaconmalekula","melanesian","A. Bernard Deacon, Malekula: A Vanishing People in the New Hebrides",1934,"Field notes 1926–1927; published 1934","Published in London by George Routledge in 1934, edited from the notes Deacon left when he died on Malekula in 1927.","English",
+ "Deacon's ethnography of Malekula (Vanuatu), with the beliefs about the journey of the dead and the sand drawings a ghost must complete to pass the guardian of the land of the dead.",
+ "Deacon died of blackwater fever at 24; Camilla Wedgwood assembled the book from his notebooks, so parts are unfinished.",
+ "Camilla H. Wedgwood (editor); John Layard (Stone Men of Malekula, 1942)",
+ "Ethnography");
+D("lyontablet","etruscan","The Claudian Tablet (Tabula Claudiana), Lyon",48,"48 CE","Bronze tablet found in 1528 on the Croix-Rousse hill at Lyon; kept in the Lugdunum museum (Musée gallo-romain), Lyon. CIL XIII 1668.","Latin",
+ "The speech of the emperor Claudius to the Senate in 48 CE urging that Gauls be admitted to it. In passing he says that, according to Etruscan writers, King Servius Tullius was the Etruscan Mastarna, faithful companion of Caelius Vivenna, who settled on the Caelian hill and named it after his leader.",
+ "Claudius had written a twenty-book history of the Etruscans, now lost; this tablet preserves a scrap of the Etruscan version of early Roman history. Tacitus gives a reworked version of the speech (Annals 11.24).",
+ "Miriam Griffin ('The Lyons Tablet and Tacitean Hindsight', 1982); T. J. Cornell (The Beginnings of Rome, 1995)",
+ "Inscription");
+D("tacitusannals","roman","Tacitus, Annals",115,"c. 115–120 CE","Books 1–6 survive in a single manuscript, the First Medicean (Florence, Biblioteca Medicea Laurenziana, Plut. 68.1); books 11–16 in the Second Medicean (Plut. 68.2). Books 7–10 and parts of 5, 6, 16 are lost.","Latin",
+ "Tacitus' history of Rome from the death of Augustus to Nero. In digressions he records old traditions, such as the Etruscan chief Caeles Vibenna who gave the Caelian hill its name (4.65), and he gives his own version of Claudius' speech on the Gauls (11.24).",
+ "Written by a senator under Trajan and Hadrian; the antiquarian notes are asides in a political history.",
+ "Ronald Syme (Tacitus, 1958); A. J. Woodman (translation, 2004); F. R. D. Goodyear (commentary on books 1–2)",
+ "Historian");
+D("plutsulla","roman","Plutarch, Life of Sulla",100,"c. 100–120 CE","Medieval Greek manuscripts of Plutarch's Parallel Lives.","Greek",
+ "Plutarch's biography of the dictator Sulla. In chapter 7 he records the portents of 88 BCE, among them a trumpet heard from a clear sky, which Etruscan seers explained as the sign that one age of the world was ending and another beginning.",
+ "Plutarch drew on Sulla's own lost memoirs; the Etruscan doctrine of the ages agrees with what Censorinus reports of the Etruscan saecula.",
+ "Bernadotte Perrin (Loeb, 1916); Robin Waterfield (Roman Lives, 1999)",
+ "Biographer");
+D("plutsertorius","roman","Plutarch, Life of Sertorius",100,"c. 100–120 CE","Medieval Greek manuscripts of Plutarch's Parallel Lives.","Greek",
+ "Plutarch's biography of the Roman rebel Sertorius, who fought in Spain and Mauretania. In chapter 9 he tells how Sertorius opened the tomb of the giant Antaeus at Tingis (Tangier) and gives the local legend of the city's founding.",
+ "One of the few ancient texts to record a local North African tradition about Antaeus, though through Greek eyes; Plutarch ties it to the kings of Mauretania who claimed descent from Heracles.",
+ "C. F. Konrad (Plutarch's Sertorius: A Historical Commentary, 1994); Bernadotte Perrin (Loeb)",
+ "Biographer");
+D("leoafricanus","amazigh","Leo Africanus (al-Ḥasan al-Wazzān), Description of Africa",1526,"Completed in Rome in 1526; printed in 1550","A manuscript dated 1526 is in the Biblioteca Nazionale Centrale, Rome (V.E. 953); first printed in Venice by Giovanni Battista Ramusio in 1550.","Italian",
+ "A description of North and West Africa by a diplomat from Fez who was captured by corsairs and baptised in Rome. It reports the peoples, cities and customs of the Maghreb, including the diviners of Fez who claimed to speak with spirits and the traditions about the origin of the Berbers.",
+ "Written for Italian readers by a Muslim convert whose own loyalties are debated; Ramusio's printed text alters the manuscript in places.",
+ "Natalie Zemon Davis (Trickster Travels, 2006); Dietrich Rauchenberger (edition of the manuscript, 1999); Oumelbanine Zhiri",
+ "Geographer");
+D("taranathatara","tibetan","Tāranātha, The Origin of the Tārā Tantra (sGrol ma'i rgyud kyi byung khungs)",1604,"1604","Woodblock editions of Tāranātha's collected works; English translation by David Templeman (Library of Tibetan Works and Archives, Dharamsala, 1981).","Tibetan",
+ "A history of the goddess Tārā and her tantras by the Jonang scholar Tāranātha, beginning with the story of the princess who vowed, aeons ago, to reach enlightenment in a woman's body.",
+ "Tāranātha drew on Indian and Tibetan sources now partly lost; the account is devotional history rather than critical history.",
+ "David Templeman (translator); Stephan Beyer (The Cult of Tārā, 1973)",
+ "Religious history");
+D("bustonchos","tibetan","Bu-ston Rin-chen-grub, History of Buddhism (Chos 'byung)",1322,"1322","Woodblock editions of Bu-ston's collected works; translated into English by E. Obermiller (Heidelberg, 1931–1932).","Tibetan",
+ "A history of Buddhism in India and Tibet by the great editor of the Tibetan canon, with the legends of the Indian masters, among them Nāgārjuna's journey to the realm of the nāgas to fetch the Perfection of Wisdom.",
+ "Bu-ston wrote as a scholastic who also catalogued the canon; his legends of Indian saints became standard in Tibet.",
+ "E. Obermiller (translator); David Seyfort Ruegg",
+ "Religious history");
+D("plomleyfriendly","australian","N. J. B. Plomley (ed.), Friendly Mission: The Tasmanian Journals and Papers of George Augustus Robinson",1830,"Journals 1829–1834; edited 1966","Robinson's manuscript journals are in the Mitchell Library, State Library of New South Wales, Sydney; edited by Plomley (Hobart: Tasmanian Historical Research Association, 1966).","English (with Tasmanian words)",
+ "The journals of George Augustus Robinson, who travelled across Tasmania in 1829–1834 to persuade the surviving Aboriginal people to surrender. He wrote down what his Aboriginal companions, among them Woorrady and Truganini, told him of the creator Moinee, the star being Dromerdene and the first man.",
+ "Robinson's mission ended with the removal of the people to Flinders Island, where many died; his journals are among the very few records of Tasmanian Aboriginal belief, filtered through his own understanding.",
+ "N. J. B. Plomley (editor); Lyndall Ryan (Tasmanian Aborigines: A History since 1803, 2012)",
+ "Colonial journal");
+D("abulghaziturk","turkic","Abu al-Ghazi Bahadur, Shajara-i Turk (Genealogical Tree of the Turks)",1665,"Begun c. 1660; completed after the author's death (1663/4) by his son Anusha","Manuscripts in St Petersburg and Tashkent; edited and translated into French by Petr I. Desmaisons (1871–1874).","Chagatai Turkic",
+ "The khan of Khiva's history of the Turks and Mongols from Adam to his own day, with the Oghuz legends of how the Turkic tribes got their names: the Kipchak born in a hollow tree, the Qangli who made the first carts, and others.",
+ "Abu al-Ghazi used Rashid al-Din and oral tradition; this work is separate from his genealogy of the Turkmens.",
+ "Petr I. Desmaisons (edition and translation); Yuri Bregel",
+ "Chronicle");
+D("villasboasxingu","southamerican","Orlando and Cláudio Villas Boas, Xingu: The Indians, Their Myths",1970,"1970 (Portuguese); English 1973","First published as Xingu: os índios, seus mitos (Rio de Janeiro: Zahar, 1970); English translation (New York: Farrar, Straus and Giroux, 1973).","Portuguese",
+ "Myths of the peoples of the Upper Xingu in Brazil, written down by the two brothers who founded the Xingu Indigenous Park: the creator Mavutsinim, the first Kuarup feast for the dead, and the sun and moon brothers Kuat and Iaê who won daylight from the king vulture.",
+ "Retold by sympathetic outsiders in their own words rather than transcribed; the Kamaiurá, Kalapalo and other Xingu peoples tell many variants.",
+ "Ellen B. Basso (The Kalapalo Indians, 1973); Eduardo Galvão",
+ "Ethnography");
+D("civrieuxwatunna","southamerican","Marc de Civrieux, Watunna: An Orinoco Creation Cycle",1970,"1970 (Spanish); English 1980","First published as Watunna: mitología makiritare (Caracas, 1970); English edition translated by David M. Guss (San Francisco: North Point Press, 1980).","Spanish (from Ye'kuana)",
+ "The sacred creation cycle of the Ye'kuana (Makiritare) of southern Venezuela, told to Civrieux over twenty years: the sky god Wanadi, his evil twin Odosha born from his buried placenta, and the making of the world.",
+ "The Watunna is a living oral tradition sung at festivals; Civrieux's text is an arrangement of many tellings.",
+ "David M. Guss (To Weave and Sing, 1989)",
+ "Ethnography");
+D("pricefirsttime","afrodiaspora","Richard Price, First-Time: The Historical Vision of an Afro-American People",1983,"Recorded 1966–1980; published 1983","Published by Johns Hopkins University Press, Baltimore, 1983; Price's field recordings were made with Saramaka elders in Suriname.","English (translated from Saramaccan)",
+ "The Saramaka Maroons' own memory of 'First-Time' (c. 1685–1762), when their ancestors escaped Dutch plantations and fought until the peace treaty of 1762, set beside the colonial archives.",
+ "First-Time knowledge is guarded and dangerous to speak; Price published only what elders allowed, and compared it with Dutch records.",
+ "Richard Price; Sally Price",
+ "Oral history");
+D("harrisnights","afrodiaspora","Joel Chandler Harris, Nights with Uncle Remus",1883,"1883","Published in Boston (James R. Osgood) in 1883.","English (Black Southern dialect)",
+ "Harris's second collection of African American animal tales, told through the fictional Uncle Remus and the Gullah storyteller Daddy Jack: Brer Rabbit, Brer Fox, Brer Terrapin and the other creatures.",
+ "The stories came from Black storytellers whom Harris rarely named, framed by a nostalgic plantation setting; folklorists have traced many to West and Central African tales.",
+ "Alan Dundes; John Roberts (From Trickster to Badman, 1989); Florence E. Baer (Sources and Analogues of the Uncle Remus Tales, 1980)",
+ "Folklore collection");
+D("hippocratesairs","scythian","Hippocratic Corpus, Airs, Waters, Places",-420,"late 5th century BCE","Medieval Greek manuscripts and an early medieval Latin translation.","Greek",
+ "A medical treatise on how climate shapes bodies and character, with a long section on the Scythians and Sauromatians: the warrior maidens who must kill enemies before they marry, and the Scythian men the Scythians themselves say are struck by a god.",
+ "One of the earliest Greek ethnographies, close in date to Herodotus; its explanations are medical theory, but it preserves Scythian customs and beliefs.",
+ "Jacques Jouanna (Budé edition, 1996); W. H. S. Jones (Loeb, 1923); Rosalind Thomas (Herodotus in Context, 2000)",
+ "Medical treatise");
+// ---- fork C documents ----
+// Andean
+D("murua","andean","Martín de Murúa, Historia general del Piru",1616,"c. 1590 (Galvin manuscript); 1616 (Getty manuscript)","Two illustrated manuscripts: the earlier Galvin manuscript (c. 1590, private collection) and the final version of 1616 in the J. Paul Getty Museum, Los Angeles (Ms. Ludwig XIII 16).","Spanish",
+ "A history of the Incas by a Mercedarian friar, with the lives of the Inca kings and queens, Inca laws and customs, and stories told in Cuzco, among them the love of the chosen woman Chuquillanto and the shepherd Acoytapra.",
+ "Murúa worked in the southern Andes in the 1580s–1610s; the Andean chronicler Felipe Guaman Poma de Ayala drew some of the pictures in the Galvin manuscript and later quarrelled with him.",
+ "Valuable for its Cuzco traditions and its illustrations, though Murúa copied freely from earlier writers and his romance-like tales may owe something to Spanish literary taste.",
+ "Thomas B. F. Cummins and Barbara Anderson (Getty facsimile, 2008); Manuel Ballesteros Gaibrois (edition)");
+D("cobo","andean","Bernabé Cobo, Historia del Nuevo Mundo",1653,"completed 1653","Part of the work survives in manuscript in Seville; it was first printed by Marcos Jiménez de la Espada (Seville, 1890–1895).","Spanish",
+ "A natural and moral history of the Americas by a Jesuit who spent more than forty years in Peru and Mexico. Its books on the Incas describe their origin legends, the gods (Viracocha, the Sun, Thunder, the Moon and the stars), the huacas, the ceque lines of Cuzco and the yearly festivals.",
+ "Cobo drew on earlier lost works, notably those of Polo de Ondegardo and Cristóbal de Molina, as well as on his own enquiries.",
+ "Late but careful and systematic; it preserves the fullest list of the shrines of Cuzco.",
+ "Roland Hamilton (English translations, 1979 and 1990); John H. Rowe; Brian S. Bauer");
+D("anonimotrujillo","andean","Anonymous History of Trujillo (Historia anónima de 1604)",1604,"1604","A manuscript account of the city of Trujillo; published by Rubén Vargas Ugarte in 1936.","Spanish",
+ "A short history of Trujillo on the north coast of Peru which preserves the native tradition of the kings of Chimor: their founder Taycanamo came by sea on a balsa raft, and his descendants ruled the coast until the Inca conquest.",
+ "Written by an unknown author in the early colonial city that grew up near the ruins of Chan Chan, the Chimú capital.",
+ "One of very few sources on the Chimú dynasty; John H. Rowe used it to reconstruct the list of the kings of Chimor.",
+ "Rubén Vargas Ugarte; John H. Rowe ('The Kingdom of Chimor', 1948)");
+// Arabian
+D("maydani","arabian","Al-Maydānī, Majmaʿ al-amthāl (The Collection of Proverbs)",1120,"before 1124 CE","Many manuscripts; printed at Būlāq (Cairo) in 1867; Latin edition by G. W. Freytag, Arabum proverbia (1838–1843).","Arabic",
+ "More than six thousand Arabic proverbs, each with the story that is said to explain it, among them many tales of pre-Islamic Arabia: Ḥunayn's shoes, the reward of Sinimmār, the boon companions of Jadhīma and the wars of the tribes.",
+ "Al-Maydānī of Nishapur (d. 1124) gathered his material from earlier collections going back to the philologists of the 8th and 9th centuries.",
+ "The stories are often aetiological, invented or reshaped to explain a saying, but they keep old Bedouin lore.",
+ "G. W. Freytag; Rudolf Sellheim (Die klassisch-arabischen Sprichwörtersammlungen, 1954)");
+D("thalabiqisas","arabian","Al-Thaʿlabī, ʿArāʾis al-majālis fī qiṣaṣ al-anbiyāʾ (Lives of the Prophets)",1030,"before 1035 CE","Many manuscripts; printed in Cairo in the 19th century; English translation by William M. Brinner (2002).","Arabic",
+ "A popular collection of stories of the prophets from Adam to Jesus, rich in legends drawn from Jewish and Christian lore and from Arab storytellers, including the story of Bilqīs, queen of Sheba, and her ancestry among the jinn.",
+ "Al-Thaʿlabī (d. 1035) was a Qurʾān commentator of Nishapur.",
+ "A literary compilation of 'Isrāʾīliyyāt' and popular legend, not a historical source for the events it describes.",
+ "William M. Brinner (translation, 2002); Walid A. Saleh");
+// Finnic and Baltic
+D("faehlmann","finnish","Friedrich Robert Faehlmann, Estonian myths (Estnische Sagen)",1840,"1840–1852","Published in the Verhandlungen der Gelehrten Estnischen Gesellschaft (Tartu).","German",
+ "Short prose myths of the Estonian gods: Vanemuine, the god of song, whose singing taught the creatures their voices; Koit and Hämarik, the lovers of dawn and dusk; the making of the river Emajõgi; and the gods' banishment from the land.",
+ "Faehlmann, a Tartu physician and a founder of the Learned Estonian Society, also prepared the first plan of the epic Kalevipoeg.",
+ "Most scholars now regard these as literary creations of the national romantic movement, built from a few folk motifs and from Finnish and Greek models rather than genuine folk myths.",
+ "Oskar Loorits; Ülo Valk");
+D("jucewicz","finnish","Liudvikas Adomas Jucevičius (Ludwik Adam Jucewicz), Wspomnienia Żmudzi (Memories of Samogitia)",1842,"1842","Printed in Vilnius.","Polish",
+ "A romantic description of Samogitia (western Lithuania), its customs and legends, which first published the legend of Jūratė, the sea goddess in her amber palace, and the fisherman Kastytis.",
+ "Jucevičius was a Lithuanian folklorist of the romantic period who wrote in Polish.",
+ "The Jūratė legend is not attested before him and may be partly his own creation; it became a national story through the poem of Maironis (1920).",
+ "Norbertas Vėlius; Gintaras Beresnevičius");
+// Korean
+D("jejubonpuri","korean","Jeju shaman narratives (Chasa, Samseung halmang, Igong and Munjeon bon-puri)",1937,"recorded 1930s – present","Recorded from the simbang (shamans) of Jeju Island; first published by Akamatsu Chijō and Akiba Takashi (Chōsen fuzoku no kenkyū, 1937–1938), later by Jin Seong-gi and Hyeon Yong-jun.","Korean (Jeju dialect)",
+ "The bon-puri are the origin songs sung at Jeju rituals: how Gangnim became the messenger who fetches the dead, how the goddess of childbirth won her office, how the boy Hallakkungi brought flowers of life from the western heaven, and how the gods of the house came to the gate, the kitchen and the privy.",
+ "Jeju has kept the richest body of Korean shamanic myth, sung in full at the great rituals (keut) by trained shamans.",
+ "A living oral tradition whose versions differ from shaman to shaman; the written texts are 20th-century transcriptions.",
+ "Hyeon Yong-jun; Jin Seong-gi; Boudewijn Walraven");
+// Southeast Asian
+D("tantupanggelaran","southeastasian","Tantu Panggelaran",1500,"c. 15th–16th c. CE","Palm-leaf manuscripts in Bali and Java, now in Leiden University Library and elsewhere; edited by Theodoor Pigeaud (1924).","Old Javanese",
+ "A prose account of how the gods settled the island of Java: Bhaṭāra Guru has humans made, and the gods carry the top of the cosmic mountain Mahameru from India to Java to stop the island rocking; pieces that fall on the way become the volcanoes of Java. It also tells of hermitages and the origins of crafts.",
+ "Written in Java in the last centuries of the Hindu-Buddhist period, it links Indian gods to Javanese mountains and religious communities.",
+ "A key source for Javanese Shaiva religion and sacred geography.",
+ "Theodoor G. Th. Pigeaud (De Tantu Panggĕlaran, 1924)");
+D("khunchang","southeastasian","Khun Chang Khun Phaen",1917,"oral from c. 17th c.; standard text 1917–1918","Sung by professional performers in central Thailand; written down at the Bangkok court in the 19th century; standard edition by Prince Damrong Rajanubhab (1917–1918).","Thai",
+ "The great Thai folk epic of the soldier and magician Khun Phaen, the rich ugly Khun Chang, and the woman Wanthong whom they both love. Khun Phaen forges the magic sword Skystorm, buys the horse Color of Mist and makes Kuman Thong, a spirit-son, from his own unborn child.",
+ "Based on a tale set in Ayutthaya-period Suphanburi, it grew in performance (sepha) over centuries.",
+ "A rich source for Thai beliefs about spirits, amulets and magic.",
+ "Chris Baker and Pasuk Phongpaichit (English translation, 2010)");
+D("rizalmakiling","southeastasian","José Rizal, Mariang Makiling",1890,"31 December 1890","Published in the Filipino reformist newspaper La Solidaridad (Madrid).","Spanish",
+ "A retelling of the Tagalog legend of Mariang Makiling, the beautiful spirit of Mount Makiling in Laguna, who helped the poor with gifts that turned to gold and who vanished from human sight.",
+ "Rizal, the Filipino national hero, grew up at Calamba below the mountain and wrote the tale as a record of the legends of his home.",
+ "A literary version of a living local legend; many variant tales of Maria Makiling exist.",
+ "Damiana L. Eugenio (Philippine Folk Literature: The Legends, 2001)");
+// Polynesian
+D("thrum","polynesian","Thomas G. Thrum, Hawaiian Folk Tales",1907,"1907","Published in Chicago by A. C. McClurg.","English",
+ "A collection of Hawaiian legends translated or retold by Thrum and by Hawaiian and haole contributors: Nanaue the shark-man, Kahalaopuna of Mānoa, the menehune, Pele, the owl war and others.",
+ "Thrum, a Honolulu publisher, edited the Hawaiian Annual and gathered tales from Hawaiian-language newspapers and informants.",
+ "A popular rather than critical collection, but widely used by Martha Beckwith and later folklorists.",
+ "Martha Warren Beckwith (Hawaiian Mythology, 1940)");
+// African
+D("casalis","african","Eugène Casalis, Les Bassoutos",1859,"1859 (English 1861)","Printed in Paris; English translation, The Basutos, London 1861.","French",
+ "An account of the Basotho of Lesotho by a missionary who lived among them from 1833, with their customs, proverbs, praise poems and tales, including the story of the monster Kammapa who swallowed all people and of the hero Litaolane who killed it.",
+ "Casalis of the Paris Evangelical Missionary Society worked under King Moshoeshoe I.",
+ "An early and sympathetic record, though shaped by its missionary aims.",
+ "Eugène Casalis; Daniel P. Kunene");
+D("hahntsuni","african","Theophilus Hahn, Tsuni-ǁGoam: The Supreme Being of the Khoi-Khoi",1881,"1881","Published in London by Trübner.","English",
+ "A study of the religion of the Khoikhoi (Nama) of southern Africa, with their stories of the god Tsui-ǁGoab who fought the evil Gaunab, and of the hero Heitsi-Eibib who died and rose many times and whose graves are cairns of stones.",
+ "Hahn, son of a Rhenish missionary, grew up among the Nama in Namibia and spoke their language.",
+ "A pioneering source, though his comparative and philological theories are now outdated.",
+ "Alan Barnard (Hunters and Herders of Southern Africa, 1992)");
+D("kaidara","african","Amadou Hampâté Bâ, Kaïdara: récit initiatique peul",1969,"1969","Published in Paris by Julliard (Classiques africains), with Lilyan Kesteloot.","Fula (Fulfulde) and French",
+ "A Fulani initiatory poem in which three companions, Hammadi, Hamtoudo and Demboubi, descend into the underground land of the god Kaïdara, pass a series of strange symbols, and receive gold; only Hammadi seeks the meaning of what he saw and becomes wise.",
+ "Hampâté Bâ, the Malian writer and scholar, transcribed and translated the text from the oral teaching of Fulani masters of knowledge.",
+ "An initiatory text of the pastoral Fulani, presented by its editor with his own interpretation.",
+ "Amadou Hampâté Bâ; Lilyan Kesteloot");
+// Slavic
+D("kitezh","slavic","The Kitezh Chronicle (Kitezhskii letopisets)",1700,"late 17th – 18th c. CE","Manuscripts copied among the Old Believers of the Volga region.","Russian (Church Slavonic style)",
+ "A pious legend of the town of Great Kitezh, built by Prince Georgii Vsevolodovich, which at the approach of Batu's Mongol army in 1238 was made invisible by God and hidden in the lake Svetloyar, where the righteous may still hear its bells.",
+ "Written by Old Believers who hoped for a hidden refuge from a fallen world; pilgrims still gather at Lake Svetloyar.",
+ "A late religious legend with no basis in the chronicles of the Mongol invasion.",
+ "V. L. Komarovich (Kitezhskaia legenda, 1936)");
+D("bruncvik","slavic","Bruncvík (The Old Czech romance of Bruncvík)",1400,"late 14th – 15th c. CE","Old Czech verse and prose versions in several manuscripts and early printed books.","Old Czech",
+ "The romance of Bruncvík, prince of Bohemia, who sails seeking adventure, helps a lion fight a seven-headed dragon, and wins a magic sword that cuts off heads by itself; the lion follows him home, and the lion on the Czech coat of arms is said to come from it.",
+ "A Czech adaptation of the knightly romance about Duke Ernst and Henry the Lion, made to celebrate the Bohemian kingdom.",
+ "A literary romance that became a folk legend: a statue of Bruncvík stands on the Charles Bridge in Prague, where his sword is said to be walled up.",
+ "Josef Hrabák (Starší česká literatura)");
+D("vukpripovijetke","slavic","Vuk Karadžić, Serbian Folk Tales (Srpske narodne pripovijetke)",1853,"1853","Printed in Vienna.","Serbian",
+ "Prose folktales collected by Vuk Stefanović Karadžić and his helpers, among them 'Baš Čelik' (Steel Head), 'The Golden Apple-Tree and the Nine Peahens' and 'The Bear's Son'.",
+ "Vuk, the reformer of the Serbian language, collected oral tales as well as epic songs.",
+ "A foundational collection; the tales were lightly edited into standard literary Serbian.",
+ "Vuk Stefanović Karadžić; Duncan Wilson");
+// Native American
+D("boascentral","nativeamerican","Franz Boas, The Central Eskimo",1888,"1888","Published in the Sixth Annual Report of the Bureau of Ethnology (Washington).","English",
+ "An ethnography of the Inuit of Baffin Island and Hudson Bay, based on Boas's year there in 1883–1884, with their stories of Sedna, of the sun and moon who were sister and brother, of Kiviung and of the spirits of the dead.",
+ "The first major work of the founder of American anthropology.",
+ "A classic primary source, recorded through interpreters and in Inuit words.",
+ "Franz Boas; Ludger Müller-Wille");
+D("cheyennecampfires","nativeamerican","George Bird Grinnell, By Cheyenne Campfires",1926,"1926","Published by Yale University Press.","English",
+ "Cheyenne stories collected by Grinnell over forty years: war stories, tales of mysteries and medicine, the culture hero Sweet Medicine, the great race between the buffalo and the people, and the trickster Wihio.",
+ "Grinnell visited the Northern and Southern Cheyenne from 1890 onwards.",
+ "A trusted collection, though retold in Grinnell's English.",
+ "George Bird Grinnell; Margot Liberty");
+// Gnostic
+D("gospelphilip","gnostic","Gospel of Philip (Nag Hammadi Codex II,3)",350,"Coptic copy c. 350 CE; Greek original 3rd c. CE","Nag Hammadi Codex II, Coptic Museum, Cairo.","Coptic (from Greek)",
+ "A Valentinian collection of sayings and short teachings on the sacraments, above all the 'bridal chamber', with the teaching that death came when Eve was separated from Adam and that Christ came to reunite them.",
+ "Found in 1945 near Nag Hammadi in Upper Egypt.",
+ "Not a narrative gospel; its sayings are loosely linked.",
+ "Wesley W. Isenberg; Bentley Layton; Hans-Martin Schenke");
+D("exegesissoul","gnostic","Exegesis on the Soul (Nag Hammadi Codex II,6)",350,"Coptic copy c. 350 CE; Greek original c. 200 CE","Nag Hammadi Codex II, Coptic Museum, Cairo.","Coptic (from Greek)",
+ "A short myth of the soul as a woman who falls from her Father's house into a body, is used and abandoned by lovers, repents, and is cleansed and reunited with her heavenly brother-bridegroom; it quotes Homer and the prophets.",
+ "Found at Nag Hammadi; its author used Greek literary education and the Bible.",
+ "Often classed as Gnostic, though it lacks the full Gnostic myth of the creator.",
+ "William C. Robinson; Madeleine Scopello");
+D("harangawaita","gnostic","Haran Gawaita (The Inner Harran)",700,"composed after the Arab conquest (7th c. CE or later); copies of the 19th c.","Mandaean manuscripts; edited and translated by E. S. Drower (1953) from a manuscript in her own collection (now in the Bodleian Library, Oxford).","Mandaic",
+ "A Mandaean scroll telling how the Nasoraeans left Jerusalem under the protection of King Ardban and settled in the 'inner Harran' and the Median hills, how Jerusalem was later destroyed, and the history of the Mandaean priesthood down to the Islamic conquest.",
+ "The Mandaeans of southern Iraq and Khuzestan keep it as an account of their origins.",
+ "Its historical value is disputed: some scholars take it as evidence for a western origin of the Mandaeans, others as late legend.",
+ "E. S. Drower; Rudolf Macuch; Jorunn J. Buckley");
+D("contracelsum","gnostic","Origen, Against Celsus (Contra Celsum)",248,"c. 248 CE","Vatican manuscript Vat. gr. 386 (13th c.) and others.","Greek",
+ "Origen's reply to the pagan Celsus' attack on Christianity, written about seventy years after it; in book 6 Origen describes the 'Ophite diagram', a chart of circles with the seven archons and the passwords the soul must speak to pass them.",
+ "Origen wrote at Caesarea in Palestine.",
+ "Origen quotes Celsus at length, so the work preserves both Celsus' and Origen's knowledge of Gnostic groups.",
+ "Henry Chadwick (translation, 1953); Marcel Borret");
+// Pseudepigrapha
+D("ladderjacob","pseudepigrapha","Ladder of Jacob",1300,"original 1st–2nd c. CE?; Slavonic copies 14th c. onward","Preserved only in Old Church Slavonic, within the Explanatory Palaea (Tolkovaia Paleia).","Old Church Slavonic (from Greek or Hebrew)",
+ "An expansion of Jacob's dream at Bethel: the ladder has twelve steps with faces of kings, the angel Sariel explains that they are the kingdoms that will rule over Israel, and Jacob prays for the meaning.",
+ "Probably a Jewish work later reworked by Christians.",
+ "Its date and origin are uncertain.",
+ "H. G. Lunt (in Charlesworth, Old Testament Pseudepigrapha, 1985)");
+D("prayerjoseph","pseudepigrapha","Prayer of Joseph",230,"1st c. CE? (quoted c. 230 CE)","Known only from quotations by Origen (Commentary on John 2.31) and in the Philocalia.","Greek",
+ "A lost Jewish writing in which Jacob reveals that he is Israel, an archangel and 'first minister before the face of God', who came down to earth and wrestled with the angel Uriel over their rank.",
+ "Origen cites it as a work 'not to be despised'.",
+ "Only three fragments survive; it is important for early Jewish angel speculation.",
+ "Jonathan Z. Smith");
+D("livesprophets","pseudepigrapha","Lives of the Prophets",400,"1st c. CE? (oldest copy 6th c.)","Greek manuscripts, the oldest the 6th-century Codex Marchalianus (Vatican, Vat. gr. 2125).","Greek",
+ "Short biographies of the prophets giving their birthplaces, deaths and burial places, with legends: Isaiah's prayer that brought the water of Siloam, Jeremiah hiding the ark in a rock, Ezekiel parting the river Chebar.",
+ "Probably a Jewish work from Palestine later expanded by Christians.",
+ "Valuable as evidence for the cult of prophets' tombs.",
+ "D. R. A. Hare; Anna Maria Schwemer");
+D("threemacc","pseudepigrapha","Third Book of Maccabees",50,"1st c. BCE – 1st c. CE","Codex Alexandrinus (British Library) and Codex Venetus; part of the Greek Bible of the Orthodox churches.","Greek",
+ "A story set under Ptolemy IV Philopator, who tries to enter the Temple at Jerusalem and is struck down, then orders the Jews of Egypt to be trampled by drunken elephants in the hippodrome; two angels appear and the elephants turn on his own troops.",
+ "Written by an Alexandrian Jew, despite its title it has nothing to do with the Maccabees.",
+ "A historical romance; Josephus tells a similar elephant story of Ptolemy VIII.",
+ "Hugh Anderson; Sara Raup Johnson");
+// Egypt
+D("nectanebodream","egypt","The Dream of Nectanebo",-160,"Greek copy c. 160 BCE","Greek papyrus Leiden U (UPZ I 81), from the archive of Ptolemaios at the Serapeum of Memphis; Demotic fragments also survive.","Greek (from Egyptian)",
+ "King Nectanebo II dreams that Isis sits on her papyrus boat with the gods, and the god Onuris complains that his temple at Sebennytos is unfinished; the king sets the sculptor Petesis to work, but Petesis gets drunk and chases a girl, and the text breaks off.",
+ "A tale about the last native pharaoh, copied by a recluse at the Memphis Serapeum.",
+ "An Egyptian story translated into Greek, related to prophecies of Egypt's fall to foreigners.",
+ "Kim Ryholt; Ludwig Koenen");
+D("alexanderromance","egypt","Alexander Romance (Pseudo-Callisthenes)",250,"c. 3rd c. CE (recension A)","Oldest Greek text in Paris, Bibliothèque nationale, Par. gr. 1711 (11th c.); many later versions in Latin, Syriac, Armenian, Ethiopic and other languages.","Greek",
+ "A fictional life of Alexander the Great, which makes him the son of the exiled pharaoh Nectanebo II, a magician who seduced Queen Olympias disguised as the god Ammon, and fills his campaigns with wonders.",
+ "Probably compiled in Alexandria from older Egyptian and Greek material.",
+ "One of the most widely read books of the Middle Ages; it is legend, not history.",
+ "Richard Stoneman; Ken Dowden (translation)");
+// Mesopotamia
+D("earlykings","mesopotamia","Chronicle of Early Kings (ABC 20)",-500,"copies c. 6th–5th c. BCE?","Two Late Babylonian tablets in the British Museum (BM 26472 and BM 96152).","Akkadian",
+ "A chronicle of the kings of Akkad and later rulers which includes the story of Erra-imitti of Isin, who set the gardener Enlil-bani on the throne as a substitute king and died while sipping hot broth, so that the gardener kept the throne.",
+ "Part of the Babylonian chronicle tradition; its early sections are legendary.",
+ "Valuable for the history of the substitute-king custom.",
+ "A. K. Grayson (Assyrian and Babylonian Chronicles, 1975); Jean-Jacques Glassner");
+D("nabonidussippar","mesopotamia","Sippar Cylinder of Nabonidus",-550,"c. 550 BCE","Clay cylinders from Sippar; the best known copy is in the British Museum (BM 91109).","Akkadian",
+ "Nabonidus records that at the start of his reign Marduk and Sin appeared to him in a dream and ordered him to rebuild the temple of Sin at Harran; when he objected that the Medes held it, Marduk foretold that Cyrus would scatter them in the third year.",
+ "One of the building inscriptions of the last Babylonian king.",
+ "A key text for Nabonidus' devotion to the moon god and for the rise of Cyrus.",
+ "Paul-Alain Beaulieu; Hanspeter Schaudig");
+D("shittimarduk","mesopotamia","Kudurru of Šitti-Marduk",-1120,"c. 1120 BCE","Limestone boundary stone in the British Museum (BM 90858).","Akkadian",
+ "A royal grant to the chariot officer Šitti-Marduk which describes Nebuchadnezzar I's campaign against Elam in the summer heat, when 'the axes burned like fire', the victory at the river Ulaya and the return of Marduk's statue to Babylon.",
+ "Set up under Nebuchadnezzar I of the Second Dynasty of Isin.",
+ "A vivid near-contemporary witness to the return of Marduk, which later Babylonians remembered in poems.",
+ "L. W. King (1912); W. G. Lambert");
+// Canaan (Phoenicia and Syria)
+D("pollux","canaan","Julius Pollux, Onomasticon",180,"c. 180 CE","Medieval manuscripts of an abridged version (oldest 10th c.).","Greek",
+ "A thesaurus of Greek words arranged by subject, dedicated to the emperor Commodus; under the words for purple it tells how Heracles' dog bit a murex shell on the shore of Tyre and stained its mouth, revealing the purple dye.",
+ "Pollux taught rhetoric at Athens.",
+ "The story is a Tyrian origin legend for the famous purple industry.",
+ "Erich Bethe (edition, 1900–1937)");
+D("herodian","canaan","Herodian, History of the Empire after Marcus",240,"c. 240 CE","Medieval Greek manuscripts.","Greek",
+ "A history of Rome from 180 to 238 CE, which describes the great black conical stone worshipped at Emesa in Syria as the sun god Elagabal, said to have fallen from heaven, and the young emperor Elagabalus who brought it to Rome.",
+ "Herodian, a Greek from the eastern provinces, wrote as a contemporary.",
+ "A vivid but rhetorical history; his account of Elagabalus is hostile.",
+ "C. R. Whittaker (Loeb, 1969–1970)");
+D("vitaisidori","canaan","Damascius, Life of Isidore (Philosophical History)",520,"c. 520 CE","Fragments in Photius' Bibliotheca (codex 242, 9th c.) and in the Suda.","Greek",
+ "A life of the philosopher Isidore by the last head of the Platonic school at Athens, full of anecdotes and lore, including the Phoenician story of Eshmun of Beirut, the youth loved by the goddess Astronoe who maimed himself to escape her and was revived by her as a god.",
+ "Damascius was born in Damascus and knew Syrian traditions.",
+ "Late, fragmentary and coloured by Neoplatonism, but one of the few sources on Eshmun.",
+ "Polymnia Athanassiadi (edition and translation, 1999)");
+// Greek
+D("leocrates","greek","Lycurgus, Against Leocrates",-330,"330 BCE","Medieval manuscripts of the Attic orators (Codex Crippsianus, British Library, Burney 95).","Greek",
+ "A speech for the prosecution of an Athenian who fled the city after the defeat at Chaeronea; to show what patriotism means, Lycurgus tells how King Codrus gave his life for Athens and quotes Praxithea's speech from Euripides' lost Erechtheus.",
+ "Lycurgus was the leading Athenian statesman of the 330s BCE.",
+ "The oldest full telling of the Codrus legend.",
+ "J. O. Burtt (Loeb, 1954); Johannes Engels");
+D("diogeneslaertius","greek","Diogenes Laertius, Lives of the Eminent Philosophers",230,"c. 3rd c. CE","Medieval manuscripts, the oldest the 12th-century Codex Neapolitanus (Naples, III B 29).","Greek",
+ "Lives and sayings of the Greek philosophers from Thales to Epicurus, full of legends: the golden tripod passed among the Seven Sages, Epimenides' sleep of fifty-seven years, Pythagoras' golden thigh and Empedocles' leap into Etna.",
+ "A compilation from many older biographers whose works are lost.",
+ "Indispensable but uncritical; many of its stories are anecdotes invented long after the philosophers' lives.",
+ "Tiziano Dorandi (edition, 2013); R. D. Hicks (Loeb, 1925)");
+D("platorepublic","greek","Plato, Republic (books 2–3)",-375,"c. 375 BCE","Medieval manuscripts, the oldest Paris, Bibliothèque nationale, gr. 1807 (9th c.).","Greek",
+ "In the second and third books of the Republic Plato's brother Glaucon tells the story of the ring of Gyges, and Socrates proposes the 'Phoenician tale' that citizens were born from the earth with gold, silver, bronze or iron mixed into their souls.",
+ "Plato's dialogue on justice and the ideal city.",
+ "Both are myths composed or adapted by Plato for philosophical purposes.",
+ "S. R. Slings (edition, 2003); Christopher Rowe");
+// Hittite
+D("hattusiliannals","hittite","Annals of Hattusili I (CTH 4)",-1600,"c. 1600 BCE (copies 13th c. BCE)","Akkadian–Hittite bilingual tablets from Hattusa (Boğazköy), now in the Museum of Anatolian Civilizations, Ankara, and the Vorderasiatisches Museum, Berlin.","Hittite and Akkadian",
+ "The record of six years of campaigns by the early Hittite king Hattusili I in Anatolia and northern Syria, ending with his crossing of the Euphrates, in which he compares himself to Sargon of Akkad and boasts that he destroyed Hahhum, which Sargon had spared.",
+ "One of the oldest Hittite historical texts, known from later copies kept in the royal archives.",
+ "The comparison with Sargon shows how the Hittite kings measured themselves against Mesopotamian legend.",
+ "Gary Beckman; Theo van den Hout");
+
+add("thunder",["laestadiusfrag","rheenrelation"]);
+add("socialclasses",["platorepublic"]);
+})();
+
 // Deep dive: the Egyptian afterlife and the judgment of the dead
 MS.features = MS.features || [];
 MS.features.push({
@@ -13627,6 +13993,267 @@ MS.lib=(MS.lib||"")+`
 @weinstock|Stefan Weinstock|1901–1971|Historian of Roman religion (Oxford)|etruscan,roman|Etruscan cosmology and Caesar's cult.
 1946|Martianus Capella and the Cosmic System of the Etruscans|A
 1971|Divus Julius|B
+`;
+
+// Library: scholars added 2026-12-25 08:52 run
+MS.lib=(MS.lib||"")+`
+@manker|Ernst Manker|1893–1972|Ethnographer (Nordiska museet, Stockholm)|sami|The standard corpus of the surviving Sámi drums.
+1938|Die lappische Zaubertrommel I: Die Trommel als Denkmal materieller Kultur|B
+1950|Die lappische Zaubertrommel II: Die Trommel als Urkunde geistigen Lebens|B
+@leem|Knud Leem|1697–1774|Missionary and linguist|sami|Eighteenth-century description of the Sámi of Finnmark.
+1767|Beskrivelse over Finmarkens Lapper (Description of the Lapps of Finnmark)|T
+@schefferus|Johannes Schefferus|1621–1679|Humanist scholar (Uppsala)|sami|The first scholarly book on the Sámi.
+1673|Lapponia|T
+1674|The History of Lapland (English translation of Lapponia)|T
+@jafriis|Jens Andreas Friis|1821–1896|Linguist (Christiania)|sami|Collector of Sámi myth and folktale.
+1871|Lappisk Mythologi, Eventyr og Folkesagn|T
+@lehtola|Veli-Pekka Lehtola|Historian (Oulu)|sami|Sámi history and culture told by a Sámi scholar.
+2002|The Sámi People: Traditions in Transition|B
+@nkent|Neil Kent|Historian|sami|A cultural history of the Sámi.
+2014|The Sámi Peoples of the North: A Social and Cultural History|B
++rydving
+2010|Tracing Sami Traditions: In Search of the Indigenous Religion among the Western Sami during the 17th and 18th Centuries|B
+@sibree|James Sibree|1836–1929|Missionary (London Missionary Society)|malagasy|Victorian observer of Madagascar and its customs.
+1880|The Great African Island: Chapters on Madagascar|B
+1896|Madagascar Before the Conquest: The Island, the Country, and the People|B
+@huntingtonmetcalf|Richard Huntington and Peter Metcalf|—|Anthropologists|malagasy|Death ritual in Madagascar and Borneo.
+1979|Celebrations of Death: The Anthropology of Mortuary Ritual|B
+@lambek|Michael Lambek|Anthropologist (Toronto)|malagasy|Spirit possession in Mayotte and northwest Madagascar.
+1981|Human Spirits: A Cultural Account of Trance in Mayotte|B
+2002|The Weight of the Past: Living with History in Mahajanga, Madagascar|B
+@ferrand|Gabriel Ferrand|1864–1935|Orientalist and diplomat|malagasy|Malagasy folktales and the Arabic-script sorabe manuscripts.
+1893|Contes populaires malgaches|T
+@paulhan|Jean Paulhan|1884–1968|Writer and editor|malagasy|The Merina proverb-poetry he heard as a young teacher in Antananarivo.
+1913|Les Hain-Tenys merinas|T
+@ruud|Jørgen Ruud|Missionary and ethnographer|malagasy|Malagasy fady (taboos).
+1960|Taboo: A Study of Malagasy Customs and Beliefs|B
+@gallop|Rodney Gallop|1901–1948|Diplomat and folklorist|basque|An affectionate English portrait of Basque life and song.
+1930|A Book of the Basques|B
+@wwebster|Wentworth Webster|1828–1907|Clergyman and folklorist|basque|The first English collection of Basque legends.
+1877|Basque Legends|T
+@rcollins|Roger Collins|Historian (Edinburgh)|basque|The Basques from prehistory to the Middle Ages.
+1986|The Basques|B
+@trask|R. L. Trask|1944–2004|Linguist (Sussex)|basque|The standard history of the Basque language.
+1997|The History of Basque|B
+@turfa|Jean MacIntosh Turfa|Archaeologist (Pennsylvania)|etruscan|Etruscan divination and the brontoscopic calendar.
+2012|Divining the Etruscan World: The Brontoscopic Calendar and Religious Practice|B
+2013|The Etruscan World (editor)|R
+@barkerrasmussen|Graeme Barker and Tom Rasmussen|—|Archaeologists|etruscan|Etruscan society and landscape.
+1998|The Etruscans|B
+@rbloch|Raymond Bloch|1914–1997|Historian of Roman and Etruscan religion (Paris)|etruscan,roman|Etruscan divination and religion.
+1958|The Etruscans|B
+@ananikian|Mardiros H. Ananikian|Scholar of Armenian religion|armenian|The classic English survey of Armenian myth.
+1925|Armenian Mythology (The Mythology of All Races, vol. 7)|B
+@abeghian|Manuk Abeghian|1865–1944|Philologist (Yerevan)|armenian|Armenian folk belief.
+1899|Der armenische Volksglaube|B
+@hewsen|Robert H. Hewsen|Historian|armenian|The historical geography of Armenia.
+2001|Armenia: A Historical Atlas|R
+@hovannisian|Richard G. Hovannisian|Historian (UCLA)|armenian|A standard history of the Armenian people.
+1997|The Armenian People from Ancient to Modern Times (editor, 2 vols.)|R
+@adontz|Nicholas Adontz|1871–1942|Historian|armenian|Early Armenian society and its noble houses.
+1908|Armeniia v epokhu Iustiniana (Eng. Armenia in the Period of Justinian, 1970)|B
+@suny|Ronald Grigor Suny|Historian (Michigan)|caucasian|Georgian history from antiquity.
+1988|The Making of the Georgian Nation|B
+@cking|Charles King|Political scientist (Georgetown)|caucasian|A history of the Caucasus.
+2008|The Ghost of Freedom: A History of the Caucasus|B
++colarusso
+2016|Tales of the Narts: Ancient Myths and Legends of the Ossetians (with Tamirlan Salbiev)|T
++dumezil
+1924|Le Festin d'immortalité|B
+@radloff|Wilhelm Radloff (Vasily Radlov)|1837–1918|Turkologist (St Petersburg)|turkic,siberian|The great nineteenth-century collection of Turkic oral poetry, including the Manas.
+1866|Proben der Volkslitteratur der türkischen Stämme (first of ten volumes)|T
+1884|Aus Sibirien|B
++nchadwick
+1969|Oral Epics of Central Asia (with Victor Zhirmunsky)|B
+@barfield|Thomas J. Barfield|Anthropologist (Boston University)|turkic|The steppe empires and China.
+1989|The Perilous Frontier: Nomadic Empires and China|B
+@findley|Carter Vaughn Findley|Historian (Ohio State)|turkic|The Turks from the steppe to the modern world.
+2005|The Turks in World History|B
+@bogoras|Waldemar Bogoras|1865–1936|Ethnographer (Jesup North Pacific Expedition)|siberian|The Chukchi and their myths.
+1904|The Chukchee (1904–1909)|B
+1918|Tales of Yukaghir, Lamut, and Russianized Natives of Eastern Siberia|T
+@jochelson|Waldemar Jochelson|1855–1937|Ethnographer (Jesup North Pacific Expedition)|siberian|The Koryak and Yukaghir, with their Raven myths.
+1908|The Koryak|B
+1926|The Yukaghir and the Yukaghirized Tungus|B
+@shirokogoroff|Sergei M. Shirokogoroff|1887–1939|Anthropologist|siberian|The classic study of Tungus (Evenki) shamanism.
+1935|Psychomental Complex of the Tungus|B
+@balzer|Marjorie Mandelstam Balzer|Anthropologist (Georgetown)|siberian|Siberian shamanism and its revival.
+1990|Shamanism: Soviet Studies of Traditional Religion in Siberia and Central Asia (editor)|R
+2011|Shamans, Spirituality, and Cultural Revitalization: Explorations in Siberia and Beyond|B
+@willerslev|Rane Willerslev|Anthropologist|siberian|Animism among Yukaghir hunters.
+2007|Soul Hunters: Hunting, Animism, and Personhood among the Siberian Yukaghirs|B
+@shternberg|Lev Shternberg|1861–1927|Ethnographer|siberian,ainu|The peoples of the Amur and Sakhalin.
+1933|Giliaki, orochi, goldy, negidal'tsy, ainy (Gilyaks, Orochi, Goldi, Negidal, Ainu)|B
+@slezkine|Yuri Slezkine|Historian (Berkeley)|siberian|Russia and the peoples of the North.
+1994|Arctic Mirrors: Russia and the Small Peoples of the North|B
+@znamenski|Andrei A. Znamenski|Historian|siberian|How the West imagined the Siberian shaman.
+2007|The Beauty of the Primitive: Shamanism and the Western Imagination|B
+@nebesky|René de Nebesky-Wojkowitz|1923–1959|Tibetologist (Vienna)|tibetan|The protective deities of Tibet.
+1956|Oracles and Demons of Tibet: The Cult and Iconography of the Tibetan Protective Deities|B
+@kvaerne|Per Kværne|Historian of religion (Oslo)|tibetan|The Bon religion.
+1995|The Bon Religion of Tibet: The Iconography of a Living Tradition|B
+@thuber|Toni Huber|Tibetologist (Humboldt University, Berlin)|tibetan|Sacred mountains and pilgrimage.
+1999|The Cult of Pure Crystal Mountain: Popular Pilgrimage and Visionary Landscape in Southeast Tibet|B
+@ramble|Charles Ramble|Anthropologist (EPHE, Paris)|tibetan|Local gods and village religion in the Himalaya.
+2008|The Navel of the Demoness: Tibetan Buddhism and Civil Religion in Highland Nepal|B
+@rdavidson|Ronald M. Davidson|Buddhologist (Fairfield)|tibetan|The rebirth of Tibetan culture after the empire.
+2005|Tibetan Renaissance: Tantric Buddhism in the Rebirth of Tibetan Culture|B
+@cibeckwith|Christopher I. Beckwith|Historian (Indiana)|tibetan,turkic|The Tibetan empire and the steppe.
+1987|The Tibetan Empire in Central Asia|B
+2009|Empires of the Silk Road|B
+@vanschaik|Sam van Schaik|Tibetologist (British Library)|tibetan|A history of Tibet drawing on the Dunhuang manuscripts.
+2011|Tibet: A History|B
+@hrichardson|Hugh E. Richardson|1905–2000|Diplomat and Tibetologist|tibetan|The inscriptions of the Tibetan empire.
+1985|A Corpus of Early Tibetan Inscriptions|T
+@skeat|Walter William Skeat|1866–1953|Colonial ethnographer|southeastasian|Malay magic and the peoples of the Malay Peninsula.
+1900|Malay Magic|B
+1906|Pagan Races of the Malay Peninsula (with C. O. Blagden)|B
+@winstedt|Richard O. Winstedt|1878–1966|Malay scholar|southeastasian|The layers of Malay magic.
+1925|Shaman, Saiva and Sufi: A Study of the Evolution of Malay Magic|B
+@tambiah|Stanley J. Tambiah|1929–2014|Anthropologist (Harvard)|southeastasian|Buddhism and spirit cults in Thailand.
+1970|Buddhism and the Spirit Cults in North-east Thailand|B
+1976|World Conqueror and World Renouncer|B
+@scharer|Hans Schärer|1904–1947|Missionary and anthropologist|southeastasian|The Ngaju Dayak idea of God.
+1946|Die Gottesidee der Ngadju Dajak in Süd-Borneo (Eng. Ngaju Religion, 1963)|B
+@jmatkinson|Jane Monnig Atkinson|Anthropologist (Lewis & Clark)|southeastasian|Wana shamans of Sulawesi.
+1989|The Art and Politics of Wana Shamanship|B
+@keeler|Ward Keeler|Anthropologist (Texas)|southeastasian|Javanese wayang.
+1987|Javanese Shadow Plays, Javanese Selves|B
+@dillehay|Tom D. Dillehay|Archaeologist (Vanderbilt)|southamerican|Mapuche mounds and ritual narrative.
+2007|Monuments, Empires, and Resistance: The Araucanian Polity and Ritual Narratives|B
+@steward|Julian H. Steward|1902–1972|Anthropologist|southamerican|The standard reference on South American peoples.
+1946|Handbook of South American Indians (editor, 7 vols., 1946–1959)|R
+@seeger|Anthony Seeger|Ethnomusicologist (UCLA)|southamerican|Song and myth among the Suyá (Kĩsêdjê).
+1987|Why Suyá Sing: A Musical Anthropology of an Amazonian People|B
+@tgregor|Thomas Gregor|Anthropologist (Vanderbilt)|southamerican|The Mehinaku of the Upper Xingu.
+1985|Anxious Pleasures: The Sexual Lives of an Amazonian People|B
+@rmwright|Robin M. Wright|Historian of religion (Florida)|southamerican|Baniwa religion and the Kuwai myth.
+1998|Cosmos, Self, and History in Baniwa Religion|B
+@jdhill|Jonathan D. Hill|Anthropologist (Southern Illinois)|southamerican|Wakuénai sacred chants.
+1993|Keepers of the Sacred Chants: The Poetics of Ritual Power in an Amazonian Society|B
+@shughjones|Stephen Hugh-Jones|Anthropologist (Cambridge)|southamerican|Barasana initiation and the sacred flutes.
+1979|The Palm and the Pleiades: Initiation and Cosmology in Northwest Amazonia|B
+@chughjones|Christine Hugh-Jones|Anthropologist|southamerican|Barasana space, time and myth.
+1979|From the Milk River: Spatial and Temporal Processes in Northwest Amazonia|B
+@basso|Ellen B. Basso|Anthropologist (Arizona)|southamerican|Kalapalo myth and storytelling.
+1985|A Musical View of the Universe: Kalapalo Myth and Ritual Performances|B
+1987|In Favor of Deceit: A Study of Tricksters in an Amazonian Society|B
+@rostovtzeff|Michael Rostovtzeff|1870–1952|Historian (Yale)|scythian|Greeks and Iranians on the north shore of the Black Sea.
+1922|Iranians and Greeks in South Russia|B
+1929|The Animal Style in South Russia and China|B
+@ejacobson|Esther Jacobson|Art historian (Oregon)|scythian,siberian|Scythian art and its meanings.
+1995|The Art of the Scythians: The Interpenetration of Cultures at the Edge of the Hellenic World|B
+@talbotrice|Tamara Talbot Rice|1904–1993|Art historian|scythian|A popular classic on the Scythians.
+1957|The Scythians|B
+@parzinger|Hermann Parzinger|Archaeologist (Berlin)|scythian|The archaeology of the Scythians.
+2004|Die Skythen|B
+@bateson|Gregory Bateson|1904–1980|Anthropologist|melanesian|The Iatmul naven ceremony.
+1936|Naven|B
+@mstrathern|Marilyn Strathern|Anthropologist (Cambridge)|melanesian|Gender and exchange in Melanesia.
+1988|The Gender of the Gift|B
+@astrathern|Andrew Strathern|Anthropologist (Pittsburgh)|melanesian|Moka exchange in the Papua New Guinea highlands.
+1971|The Rope of Moka|B
+@herdt|Gilbert H. Herdt|Anthropologist|melanesian|Sacred flutes and initiation among the Sambia.
+1981|Guardians of the Flutes: Idioms of Masculinity|B
+@sfeld|Steven Feld|Anthropologist and ethnomusicologist|melanesian|The Kaluli myth of the boy who became a muni bird.
+1982|Sound and Sentiment: Birds, Weeping, Poetics, and Song in Kaluli Expression|B
+@schieffelin|Edward L. Schieffelin|Anthropologist|melanesian|The Kaluli gisaro ceremony.
+1976|The Sorrow of the Lonely and the Burning of the Dancers|B
+@fbarth|Fredrik Barth|1928–2016|Anthropologist (Oslo)|melanesian|Secret knowledge and its variation in inner New Guinea.
+1975|Ritual and Knowledge among the Baktaman of New Guinea|B
+1987|Cosmologies in the Making: A Generative Approach to Cultural Variation in Inner New Guinea|B
+@fortune|Reo F. Fortune|1903–1979|Anthropologist|melanesian|Dobu sorcery and Manus religion.
+1932|Sorcerers of Dobu|B
+1935|Manus Religion|B
+@mmead|Margaret Mead|1901–1978|Anthropologist|melanesian|Three peoples of the Sepik region compared.
+1935|Sex and Temperament in Three Primitive Societies|B
+@keesing|Roger M. Keesing|1935–1993|Anthropologist|melanesian|The Kwaio and their ancestors.
+1982|Kwaio Religion: The Living and the Dead in a Solomon Island Society|B
+@knauft|Bruce M. Knauft|Anthropologist (Emory)|melanesian|Sorcery among the Gebusi.
+1985|Good Company and Violence: Sorcery and Social Action in a Lowland New Guinea Society|B
+@jrobbins|Joel Robbins|Anthropologist (Cambridge)|melanesian|Christianity among the Urapmin.
+2004|Becoming Sinners: Christianity and Moral Torment in a Papua New Guinea Society|B
+@kblee|Ki-baik Lee|1924–2004|Historian (Sogang)|korean|The standard modern history of Korea.
+1984|A New History of Korea (trans. Edward W. Wagner with Edward J. Shultz)|B
+@gryckmans|Gonzague Ryckmans|1887–1969|Orientalist (Louvain)|arabian|Pre-Islamic religions of Arabia.
+1951|Les religions arabes préislamiques|B
+@henninger|Joseph Henninger|1906–1991|Ethnologist|arabian|Collected essays on the religion of ancient Arabia.
+1981|Arabica sacra: Aufsätze zur Religionsgeschichte Arabiens und seiner Randgebiete|B
+@kkrohn|Kaarle Krohn|1863–1933|Folklorist (Helsinki)|finnish|Founder of the Finnish historical-geographic method.
+1914|Suomalaisten runojen uskonto (The Religion of the Finnish Poems)|B
+1926|Die folkloristische Arbeitsmethode|B
+@kirby|W. F. Kirby|1844–1912|Entomologist and translator|finnish|An early English Kalevala in the original metre.
+1907|Kalevala: The Land of Heroes|T
+@friberg|Eino Friberg|Translator|finnish|A modern verse Kalevala.
+1988|The Kalevala: Epic of the Finnish People|T
+@anttonen|Pertti J. Anttonen|Folklorist|finnish|Folklore, the Kalevala and the nation.
+2005|Tradition through Modernity: Postmodernism and the Nation-State in Folklore Scholarship|B
+@tarkka|Lotte Tarkka|Folklorist (Helsinki)|finnish|Karelian oral poetry in its villages.
+2013|Songs of the Border People: Genre, Reflexivity, and Performance in Karelian Oral Poetry|B
+@dbates|Daisy Bates|1859–1951|Journalist and ethnographer|australian|Decades among Aboriginal people of Western and South Australia.
+1938|The Passing of the Aborigines|B
+@kolig|Erich Kolig|Anthropologist (Otago)|australian|Change in Aboriginal religion.
+1981|The Silent Revolution: The Effects of Modernization on Australian Aboriginal Religion|B
+@gammage|Bill Gammage|Historian (ANU)|australian|Aboriginal land management and the law of the Dreaming.
+2011|The Biggest Estate on Earth: How Aborigines Made Australia|B
+@rwwilliamson|Robert W. Williamson|1856–1932|Anthropologist|polynesian|A comparative survey of central Polynesia.
+1924|The Social and Political Systems of Central Polynesia|B
+1933|Religious and Cosmic Beliefs of Central Polynesia|B
+@fornander|Abraham Fornander|1812–1887|Judge and historian (Hawaii)|polynesian|Hawaiian chants and traditions gathered from Hawaiian scholars.
+1878|An Account of the Polynesian Race (3 vols., 1878–1885)|B
+1916|Fornander Collection of Hawaiian Antiquities and Folk-Lore (1916–1920)|T
+@finney|Ben R. Finney|1933–2017|Anthropologist (Hawaii)|polynesian|The voyages of the canoe Hōkūleʻa.
+1994|Voyage of Rediscovery: A Cultural Odyssey through Polynesia|B
+@curta|Florin Curta|Historian (Florida)|slavic|Where the early Slavs came from.
+2001|The Making of the Slavs: History and Archaeology of the Lower Danube Region, c. 500–700|B
+@wigzell|Faith Wigzell|Slavist (UCL)|slavic|Russian divination and fortune-telling.
+1998|Reading Russian Fortunes: Print Culture, Gender and Divination in Russia from 1765|B
+@evelevin|Eve Levin|Historian (Kansas)|slavic|Church law and daily life among the Orthodox Slavs.
+1989|Sex and Society in the World of the Orthodox Slavs, 900–1700|B
+@niederle|Lubor Niederle|1865–1944|Archaeologist (Prague)|slavic|The great survey of Slavic antiquities.
+1902|Slovanské starožitnosti (Slavic Antiquities, 1902–1925)|B
+@kropej|Monika Kropej|Folklorist (Ljubljana)|slavic|Slovene supernatural beings.
+2012|Supernatural Beings from Slovenian Myth and Folktales|B
+@zelenin|Dmitry Zelenin|1878–1954|Ethnographer|slavic|The 'unclean dead' and East Slavic folk belief.
+1916|Ocherki russkoi mifologii (Sketches of Russian Mythology)|B
+1927|Russische (Ostslavische) Volkskunde|B
+@murra|John V. Murra|1916–2006|Anthropologist|andean|The Andean economy and the 'vertical archipelago'.
+1975|Formaciones económicas y políticas del mundo andino|B
+1980|The Economic Organization of the Inka State|B
+@bastien|Joseph W. Bastien|Anthropologist|andean|The mountain as a body in an Andean ayllu.
+1978|Mountain of the Condor: Metaphor and Ritual in an Andean Ayllu|B
+@abercrombie|Thomas A. Abercrombie|Anthropologist (NYU)|andean|Memory and ritual among the K'ulta of Bolivia.
+1998|Pathways of Memory and Power: Ethnography and History among an Andean People|B
+@thahn|Theophilus Hahn|1842–1905|Philologist|african|The Khoekhoe supreme being.
+1881|Tsuni-ǁGoam: The Supreme Being of the Khoi-Khoi|B
+@biesele|Megan Biesele|Anthropologist|african|Ju/'hoan storytelling.
+1993|Women Like Meat: The Folklore and Foraging Ideology of the Kalahari Ju/'hoan|B
+@rlhewitt|Roger L. Hewitt|Linguist|african|The narratives of the southern San in the Bleek and Lloyd archive.
+1986|Structure, Meaning and Ritual in the Narratives of the Southern San|B
+@lmarshall|Lorna Marshall|1898–2002|Ethnographer|african|Life and belief at Nyae Nyae.
+1976|The !Kung of Nyae Nyae|B
+1999|Nyae Nyae !Kung Beliefs and Rites|B
+@skotnes|Pippa Skotnes|Artist and scholar (Cape Town)|african|The Bleek and Lloyd archive.
+2007|Claim to the Country: The Archive of Lucy Lloyd and Wilhelm Bleek|B
+@deacondowson|Janette Deacon and Thomas A. Dowson (editors)|—|Archaeologists|african|Essays on the /Xam archive.
+1996|Voices from the Past: /Xam Bushmen and the Bleek and Lloyd Collection|B
+@rhorton|Robin Horton|1932–2019|Philosopher and anthropologist|african|African thought compared with Western science.
+1993|Patterns of Thought in Africa and the West|B
+@zahan|Dominique Zahan|1915–1991|Anthropologist|african|Bambara and African religious thought.
+1970|Religion, spiritualité et pensée africaines (Eng. The Religion, Spirituality, and Thought of Traditional Africa, 1979)|B
+@laflesche|Francis La Flesche|1857–1932|Omaha ethnologist|nativeamerican|Osage ritual recorded by an Omaha scholar.
+1921|The Osage Tribe: Rite of the Chiefs; Sayings of the Ancient Men|T
+@deangulo|Jaime de Angulo|1887–1950|Linguist|nativeamerican|California stories retold.
+1953|Indian Tales|T
+@curtin|Jeremiah Curtin|1835–1906|Folklorist and translator|nativeamerican|Wintu and Yana creation myths.
+1898|Creation Myths of Primitive America|T
+@merkur|Daniel Merkur|Historian of religion (Toronto)|nativeamerican|Inuit shamanism.
+1985|Becoming Half Hidden: Shamanism and Initiation among the Inuit|B
+@rink|Hinrich Rink|1819–1893|Geologist and administrator in Greenland|nativeamerican|Greenland Inuit tales.
+1875|Tales and Traditions of the Eskimo|T
++hultkrantz
+1953|Conceptions of the Soul among North American Indians|B
+1957|The North American Indian Orpheus Tradition|B
 `;
 
 // Library: Egypt
@@ -18546,6 +19173,318 @@ ro-torquatusson|Manlius executes his son|During the Latin war the consul Titus M
 ro-deciusson|The son of Decius repeats the vow|At the battle of Sentinum the consul Publius Decius Mus, son of the consul who had devoted himself to the gods of the dead, did as his father had done and rode into the enemy line to die, and the Romans won.|livy610|Livy 10.28–29
 #mesoamerica
 mx-oxomoco|Oxomoco and Cipactonal|The first human couple, the old woman Oxomoco and the old man Cipactonal, were the first diviners. Some say the gods made them before the first sun; they invented the count of days and the reading of the calendar with maize kernels.|historiamexicanos,aztec|Historia de los mexicanos por sus pinturas ch. 1–2; Sahagún, Florentine Codex 10.29
+`;
+
+// Myths added 2026-12-25-0852 run. Format: "#tradition" then "id|Title|retelling|source ids|reference"
+MS.myths=(MS.myths||"")+`
+#sami
+sa-madderakka|Madderatja and Madderakka make the child|The missionary records describe a divine pair who began every human life: Madderatja (Máttaráhčči), the ancestor father, received the soul from the high god and passed it to Madderakka, the first mother, who gave it a body and placed it in a woman's womb. So every child came to its mother as a gift handed down by the ancestors.|kildal,leemlapper|Kildal (c. 1730s); Jessen's treatise in Leem (1767), on Madderakka
+sa-akkadaughters|The three daughters of Madderakka|Madderakka had three daughters who cared for women and children. Sarakka helped at the birth and eased the mother's pain, Juksakka, the bow woman, could turn an unborn girl into a boy who would be a hunter, and Uksakka lived under the threshold of the tent and guarded the child as it went in and out.|kildal,leemlapper,skanke|Jessen's treatise in Leem (1767); Skanke (c. 1730); Kildal (c. 1730s)
+sa-radien|Radien, the ruler of heaven|In the records of the Danish-Norwegian mission the highest power is Radien-attje, the ruling father, who rests above the world while his son Radien-kiedde does his work and created the world. Souls came from Radien before they were given to Madderatja, and the Sámi drew the Radien family at the top of their drums.|kildal,leemlapper,skanke|Kildal (c. 1730s); Jessen's treatise in Leem (1767), on Radien
+sa-horagalles|Horagalles and his hammer|Horagalles, the thunderer whose name means 'Thor-man', was carved as a wooden figure with a hammer, and with the hammer he drove away the evil spirits and trolls that hid in the mountains. Rheen reports that the Sámi called the rainbow the thunder god's bow, with which he shot at the trolls.|rheenrelation,schefferus,leemlapper|Rheen (c. 1671), on Thor (Horagalles); Schefferus, Lapponia (1673), ch. 10
+sa-bieggolmai|The Wind Man and his shovels|Bieggolmai, the Wind Man, ruled the winds and was pictured holding a shovel, or two shovels: with one he shovelled the wind out of his cave and with the other he shovelled it back. The Sámi offered to him so that he would calm storms and drive their reindeer home from the fells.|leemlapper,schefferus|Jessen's treatise in Leem (1767), on Bieggolmai; Schefferus, Lapponia (1673)
+sa-beaivi|Offerings to the Sun|The Sun, Beaivi, was mother of the reindeer and of growing things, and the Sámi sacrificed to her white female animals, since white was her colour. At the summer solstice they smeared their doorposts with butter or made rings of birch twigs so that the Sun would return and the reindeer calve well.|rheenrelation,leemlapper,schefferus|Rheen (c. 1671); Jessen's treatise in Leem (1767), on Beiwe; Schefferus, Lapponia (1673)
+sa-leibolmai|The alder man and the returning bear hunters|Leib-olmai, the alder man, was lord of the forest game and of the bear. When the hunters came home with a slain bear, the women could not look at them directly but only through a brass ring, and spat the red juice of chewed alder bark into their faces before the hunters entered the tent by the back door.|rheenrelation,schefferus|Schefferus, Lapponia (1673), on the bear hunt; Rheen (c. 1671)
+sa-bearbones|The bear's bones laid back in order|After the bear feast the Sámi gathered every bone of the bear and buried them in their proper order in a grave, laying the skeleton as it had been in life. They believed that the bear would rise again and that, if a single bone were broken or lost, it would come back maimed or take revenge.|rheenrelation,schefferus|Rheen (c. 1671), on the bear feast; Schefferus, Lapponia (1673)
+sa-rutu|Rutu, the plague that rides|Rutu (Ruotta) was the spirit of plague and deadly sickness, who lived in the underworld and rode out on a horse. To send him away the Sámi buried a horse alive or set up a sacrifice with a little horse and a spear, so that he would ride back to his own place far from the camp.|leemlapper,laestadiusfrag|Jessen's treatise in Leem (1767), on Rutu; Laestadius, Fragments (c. 1840–45), on Ruotta
+sa-jabmeaimo|Jábmeáibmu, the land of the dead|The dead went down into Jábmeáibmu, the home of the dead under the earth, ruled by Jábmeáhkká, the old woman of the dead. There they lived much as on earth, and they could send sickness to the living to draw them down, so the noaidi had to bargain with them by sacrifice.|isaacolsen,kildal,leemlapper|Isaac Olsen (c. 1715); Kildal (c. 1730s); Jessen's treatise in Leem (1767)
+sa-saivo|The holy Saivo mountains|The Saivo were holy mountains or lakes with a double floor, where a happier people of spirits lived with their own reindeer. From Saivo came the noaidi's helper animals, the Saivo bird, the Saivo fish and the Saivo snake, which guided his soul on its journeys, and families that honoured their Saivo were helped by the spirits there.|isaacolsen,leemlapper|Isaac Olsen (c. 1715), on the Saivo; Jessen's treatise in Leem (1767)
+sa-noaiditrance|The noaidi's soul goes to fetch the sick|When someone fell gravely ill the noaidi beat his drum and sang until he fell down as if dead, and his soul travelled to the land of the dead to bargain for the sick person's soul. No one could touch his body while he lay in the trance, and the women went on singing to remind him of the way home.|schefferus,rheenrelation,isaacolsen|Schefferus, Lapponia (1673), ch. 11; Rheen (c. 1671); Isaac Olsen (c. 1715)
+sa-noaidireindeer|The two noaidi who fought as reindeer bulls|Legends tell how two rival noaidi sent out their spirits in the shape of reindeer bulls to fight each other. The bulls clashed far off in the fells while the men lay as if asleep, and the noaidi whose bull was killed fell sick and died soon after.|friislappisk,qvigstad|Friis, Lappisk mythologi (1871); Qvigstad, Lappiske eventyr og sagn
+sa-ailekes|The holy-day men|The Ailekes olmak, the holy-day men, kept watch over the Saturdays, Sundays and other feast days. Anyone who worked on those days, chopping wood or sewing or making a noise, would be punished by them with sickness or misfortune, so the Sámi kept the days quiet and offered to the holy-day men.|leemlapper,skanke|Jessen's treatise in Leem (1767), on Ailekes olmak; Skanke (c. 1730)
+sa-storjunkare|Storjunkare, the great lord of the hunt|Storjunkare, 'the great lord', was the power who ruled the wild reindeer, birds and fish of a district, and was worshipped at sacred stones on mountains and by lakes. The priests reported that he sometimes appeared to the Sámi as a tall, finely dressed gentleman with a gun, and that hunters vowed reindeer to him in return for good luck.|rheenrelation,graanrelation,schefferus|Rheen (c. 1671); Graan (c. 1672); Schefferus, Lapponia (1673), ch. 10
+sa-ulda|The underground people and their herds|Beneath the ground lived the uldá or gufihtar, a people like the Sámi but invisible, with fine reindeer, cattle and dogs of their own. They could be heard singing and their herds glimpsed in the mist, they rewarded those who poured out food for them and punished those who camped on their land, and they sometimes stole a human baby and left their own in its place.|friislappisk,qvigstad,turi|Friis, Lappisk mythologi (1871); Turi, Muitalus sámiid birra (1910); Qvigstad, Lappiske eventyr og sagn
+sa-brothers|The Sámi and the Swede were brothers|Johan Turi tells that the Sámi and the Swedes were once brothers. When a terrible storm came one of them grew afraid and crept under a board, and God made the board into a house, so that his children became settled people who live in houses, while the brother who stayed out in the storm became the father of the Sámi, who live in the open.|turi|Turi, Muitalus sámiid birra (1910), opening chapter
+sa-windknots|The magicians who sold the wind|Olaus Magnus tells that the Finns and Sámi on the coasts sold winds to sailors held up by calm, tied in three knots on a cord. Untying the first knot brought a gentle breeze, the second a strong wind, and the third a storm that could wreck the ship.|olausmagnus|Olaus Magnus, Historia de gentibus septentrionalibus (1555), book 3
+sa-tiermes|Tiermes and the trolls in the rocks|Laestadius records that Tiermes, the thunder, hunted the trolls and evil beings who hid in the fells and the stones. When lightning struck a rock it was Tiermes shooting at the troll inside it, and the Sámi took shelter in the open rather than near a great stone in a storm.|laestadiusfrag,rheenrelation|Laestadius, Fragments (c. 1840–45), on Tiermes; Rheen (c. 1671)
+sa-jabmeakka|Offerings buried for the old woman of the dead|To keep Jábmeáhkká and the dead from taking the living, the Sámi buried a sacrificial animal alive or dug a pit to send offerings down to her. The missionaries record that a black animal was preferred for the powers below, as white ones were given to the Sun and the gods above.|leemlapper,kildal|Jessen's treatise in Leem (1767), on Jabmeakka; Kildal (c. 1730s)
+#ainu
+ai-pananpe|Panaumbe and Penaumbe|Panaumbe, the man from downstream, had a lucky adventure and came home rich, and Penaumbe, the man from upstream, tried to copy him exactly. But Penaumbe spoiled it all by greed and rudeness and was beaten or killed, as he is at the end of almost every tale of the pair.|chamberlainaino|Chamberlain, Aino Folk-Tales (1888), tales of Panaumbe and Penaumbe
+ai-chikisani|The hero born of the elm tree|The culture hero Ainurakkur, also called Okikurmi, was the son of the elm-tree goddess Chikisani and a god of thunder who fell in love with her. From the elm the first fire was drilled, and so the hero belongs both to the sky and to the trees of the Ainu land.|philippiainu,batchelorainu|Philippi, Songs of Gods, Songs of Humans (1979), introduction; Batchelor (1901)
+ai-famine|The famine of deer and fish|Once the god who owns the deer and the god who owns the salmon stopped sending their animals, and the Ainu starved. The cause was that people had been careless, killing the animals with sticks and throwing away their bones without honour; when the gods were appeased with wine and inau and the people promised to treat the animals properly, the deer and fish returned.|philippiainu|Philippi, Songs of Gods, Songs of Humans (1979)
+ai-crowsun|The crow that saved the sun|A demon wanted to swallow the sun goddess as she rose in the morning, so that the world would be dark for ever. A crow flew straight into the demon's mouth, and the sun was saved; Batchelor reports that for this reason the Ainu honoured the crow.|batchelorainu|Batchelor, The Ainu and Their Folk-Lore (1901)
+ai-poiyaunpe|The boy raised by his sister in the fortress|In the heroic yukar the young hero Poiyaunpe is raised by his elder sister in a fortified house on the hills, never knowing who his parents were. When he grows up he goes out to fight the Repunkur, the people across the sea, winning battles, treasure and a bride, while his sister's magic watches over him.|philippiainu,kindaichiyukar|Philippi, Songs of Gods, Songs of Humans (1979), heroic songs; Kindaichi (1931)
+ai-beargoddess|The man who married the bear goddess|A hunter lost in the mountains was taken in by a beautiful woman who was the bear goddess in human form. He lived with her as her husband, and when he finally returned home he had to honour the bears for ever, since they were his wife's people.|chamberlainaino|Chamberlain, Aino Folk-Tales (1888)
+#malagasy
+mg-fanany|The fanany, the serpent from the grave|The Betsileo believed that a worm or grub that came from the corpse of a nobleman grew into a fanany, a serpent or lizard in which the dead lord lived on. People honoured it as the ancestor and led it back to the family tomb.|sibree,ellismadagascar|Sibree, The Great African Island (1880); Ellis, History of Madagascar (1838)
+mg-fandroana|Ralambo and the royal bath|The Merina traditions say that King Ralambo established the fandroana, the royal bath at the New Year. The sovereign bathed in water before the people and sprinkled them with it, and the people ate preserved meat together, renewing the life of the kingdom.|callet,ellismadagascar|Callet, Tantara ny Andriana, on Ralambo; Ellis, History of Madagascar (1838), on the fandroana
+mg-imaitsoanala|Imaitsoanala, the girl from the green forest|In a Merina tale a lovely girl, Imaitsoanala, 'green of the forest', is found in the forest and taken by a prince as his wife. His jealous first wives try to destroy her, but her magic and her protectors restore her, and she becomes the chief wife.|dahle|Dahle, Specimens of Malagasy Folk-lore (Anganon'ny Ntaolo, 1877)
+mg-ancestorspeech|The ancestors who speak through the living|The Merina honoured their royal ancestors as powers who still ruled the land, and the kings appealed to them as guardians of the kingdom. Ellis records that the people believed the spirits of the departed could appear and speak through mediums and in dreams, and offered at their tombs.|ellismadagascar,sibree|Ellis, History of Madagascar (1838); Sibree (1880)
+#taiwanese
+tw-cloudleopard|The clouded leopard leads the Rukai home|The ancestors of the Rukai of Kucapungane were led over the mountains by a clouded leopard. Where the leopard lay down and would not move they built their village, and for this reason the Rukai do not hunt the clouded leopard.|banzokuchosa|Banzoku chōsa hōkokusho, Rukai volume
+tw-balenge|Balenge marries the snake of the lake|A Rukai noblewoman, Balenge, was loved by the hundred-pacer snake, lord of the sacred lake. She married him and went down into the lake, and the Rukai remember her when they see the snake patterns on their carvings.|ogawaasai,banzokuchosa|Ogawa and Asai (1935), Rukai texts; Banzoku chōsa hōkokusho
+tw-womenisland|The man on the island of women|An Amis man drifted to an island where only women lived and was kept by them, until he escaped. A great fish or whale carried him home on its back, and in return he offered it pigs and rice cakes, which is remembered in the Amis offerings to the sea.|banzokuchosa,ogawaasai|Banzoku chōsa hōkokusho, Amis volume; Ogawa and Asai (1935)
+tw-hakawan|The giant Hakawan|The Atayal tell of a giant called Hakawan whose enormous body crossed rivers and whose member stretched across the water like a bridge and even reached into women's houses. The people killed him by tricking him into swallowing red-hot stones, or with a burning log.|banzokuchosa,ogawaasai|Banzoku chōsa hōkokusho, Atayal volume; Ogawa and Asai (1935)
+tw-saisiyatflood|The Saisiyat ancestors made from flesh|After a great flood only a brother and sister or a single man survived. A god killed him, cut his body into pieces and threw them into the water, and each piece became an ancestor of one of the Saisiyat clans.|banzokuchosa,ogawaasai|Banzoku chōsa hōkokusho, Saisiyat volume; Ogawa and Asai (1935)
+tw-atayalflood|The girl given to the flood|When a flood rose and covered the land, the Atayal climbed to the top of Mount Dabajian. To make the water go down they threw first an ugly girl and then a beautiful one into the flood, and the waters went down.|banzokuchosa,ogawaasai|Banzoku chōsa hōkokusho, Atayal volume; Ogawa and Asai (1935)
+#albanian
+al-dhampir|The dhampir, the vampire's child|In Albanian and Balkan belief the child of a lugat or vampire and a living woman was a dhampir. He alone could see vampires and was hired to hunt them down and destroy them.|elsiedict|Elsie, A Dictionary of Albanian Religion (2001), s.v. dhampir
+al-verbt|Verbt, the blind god of fire and wind|In the north, Verbt or Verbti was a god of fire and the north wind who hated filth and punished those who threw rubbish into fire or water. Early Christian missionaries made him a demon, and he is remembered in the old reproach that Christians had dirtied the fire.|elsiedict|Elsie, A Dictionary of Albanian Religion (2001), s.v. Verbt
+al-dordolec|The dordolec, bringer of rain|In time of drought a girl or boy was dressed in leaves and branches as the dordolec and led from house to house. People poured water over the dordolec while the children sang for rain, a custom shared with the Romanian paparuda and the Slavic dodola.|elsiedict|Elsie, A Dictionary of Albanian Religion (2001), s.v. dordolec
+al-bukuraedetit|The Beauty of the Sea|E Bukura e Detit, the Beauty of the Sea, was a mermaid queen of the depths who appears in Albanian tales beside her sister, the Beauty of the Earth. She guards treasures and the water of life, and heroes must outwit her to win them.|elsiedict|Elsie, A Dictionary of Albanian Religion (2001), s.v. E Bukura e Detit
+al-porcul|The enchanted pig|A princess is married, as fate foretold, to a pig that turns into a handsome youth at night. When she burns his pigskin too soon he vanishes, and she must wear out iron shoes searching for him, journeying to the Moon, the Sun and the Wind before she wins him back.|ispirescu|Ispirescu, Legende sau basmele românilor (1882), Porcul cel fermecat
+al-sarea|Salt in the food|An emperor asks his three daughters how much they love him; the youngest says she loves him as food loves salt, and he drives her away in anger. Later, served a meal without salt at her wedding, he understands her words and is reconciled with her.|ispirescu|Ispirescu, Legende sau basmele românilor (1882), Sarea în bucate
+al-fatfrumospar|Făt-Frumos with the golden hair|A boy raised by a hermit bathes in a magic spring and his hair turns to gold; he hides it under a cap and works as a lowly gardener at an emperor's court. The youngest princess sees his secret and chooses him, and he proves himself by winning the emperor's wars.|ispirescu|Ispirescu, Legende sau basmele românilor (1882), Făt-Frumos cu părul de aur
+al-soareleluna|The Sun wishes to marry the Moon|In a Romanian ballad the Sun falls in love with his sister Ileana Simziana, the Moon, and asks to marry her. She refuses, and God punishes the incestuous wish by setting them for ever apart, so that the Sun chases the Moon across the sky but never reaches her.|alecsandri|Alecsandri, Poezii poporale. Balade, Soarele și Luna
+al-tomaalimos|Toma Alimoș|The outlaw Toma Alimoș is treacherously struck down by the boyar Manea. Holding his wounds closed, he rides after Manea, kills him, and then rides into the forest to choose his own grave and die.|alecsandri|Alecsandri, Poezii poporale. Balade, Toma Alimoș
+#siberian
+si-bearfoster|The woman who had a bear as foster son|A lonely old woman raised a bear cub as her son, and when it grew up it hunted seals for her and fed her. The villagers grew jealous and planned to kill it, so she sent it away in tears, and it went on providing for her from afar.|rinktales|Rink, Tales and Traditions of the Eskimo (1875)
+si-caribou|How the caribou was made|The Iglulik told Rasmussen that a woman made the first caribou out of her breeches and the walrus out of her skin coat. At first the caribou had tusks and the walrus antlers, so they were too dangerous; she switched them round, giving the walrus tusks and the caribou antlers.|rasmusseniglulik|Rasmussen, Intellectual Culture of the Iglulik Eskimos (1929)
+si-firstpeople|The two men who came out of the earth|The first people came out of the earth, two men who lived alone. One of them sang a magic song and changed into a woman, and from the two came all the people of the land.|rasmusseniglulik|Rasmussen, Intellectual Culture of the Iglulik Eskimos (1929)
+si-moonman|The Moon Man and the shamans|The Moon Spirit, who lives in a house in the sky, helps the Iglulik by sending game and giving children to barren women. Shamans travelled to him in trance, and he could also punish those who broke the taboos.|rasmusseniglulik|Rasmussen, Intellectual Culture of the Iglulik Eskimos (1929)
+si-inugpasugjuk|The giant Inugpasugjuk|Inugpasugjuk was a giant so huge that he waded in the sea and caught seals in his hand, and to him human beings were like tiny creatures. He was not hostile to people, but his size made every meeting with humans perilous and comic.|rasmusseniglulik|Rasmussen, Intellectual Culture of the Iglulik Eskimos (1929)
+#melanesian
+mel-turukawa|Degei's bird and the great flood|The serpent god Degei kept a bird, Turukawa, whose call woke him every morning. Two of his grandsons shot the bird with their bows and hid its body; when Degei learned what they had done he sent a great flood over the islands, and only a few people escaped in canoes and floating bowls to become the ancestors of the Fijians.|williamsfiji|Williams, Fiji and the Fijians (1858), vol. 1, on Degei and the deluge
+mel-nangganangga|The road of the Fijian dead|The souls of the dead travel west along a fixed road to a leaping place where they plunge into the sea to reach the land of the dead. On the way they meet dangers, among them the spirit Nangganangga, who waits for the souls of unmarried men and dashes them against a stone.|williamsfiji|Williams, Fiji and the Fijians (1858), vol. 1, on the future state
+mel-temessavsap|The guardian ghost and the sand drawing|In south-west Malekula the dead must pass a female guardian ghost who sits by the entrance to the land of the dead. She draws a figure in the sand and rubs out half of it; the soul must complete the drawing correctly, and if it cannot, she devours it, which is why the living learn the sand drawings.|deaconmalekula|Deacon, Malekula (1934), on the journey of the dead and the sand tracings
+mel-gelam|Gelam and the wooden dugong|Gelam, a young man of Moa, was cheated of the best food by his mother and decided to leave. He carved a dugong out of wood, climbed inside it and swam east across the strait to Mer, where he came to rest and turned into the long hill that the people of Mer still call by his name.|haddontorres|Reports of the Cambridge Anthropological Expedition to Torres Straits, vol. 6 (1908)
+#etruscan
+et-twelvecities|Tarchon founds the twelve cities|When Tyrrhenus brought his people from Lydia, he settled them in the land that took his name and founded twelve cities, appointing Tarchon as their founder. Tarquinia was named after Tarchon, who was said to have been born with white hair because of his wisdom.|strabo|Strabo, Geography 5.2.2
+et-mezentiuswine|Mezentius demands the first wine|The Etruscan king Mezentius of Caere agreed to help the Rutulians against Aeneas only in return for the wine of Latium. The Latins instead vowed the vintage to Jupiter, won the war, and so founded the wine festival of the Vinalia; Cato told the story as Mezentius ordering men to give him the first fruits they owed the gods.|fasti,macrobius|Ovid, Fasti 4.863–900; Macrobius, Saturnalia 3.5.10
+et-nortia|The nails in the temple of Nortia|At Volsinii, the old antiquarian Cincius said, nails were driven into the wall of the temple of the Etruscan goddess Nortia to mark the passing of the years. The Romans explained their own rite of the annual nail on the Capitol in the same way.|livy610|Livy 7.3.5–8
+et-caelesvibenna|Caeles Vibenna and the Caelian hill|An Etruscan war leader, Caeles Vibenna, came to Rome with his band, and the hill where he settled was named the Caelian after him. The emperor Claudius, drawing on Etruscan writers, added that his faithful companion Mastarna took the hill after Caeles' misfortunes, changed his name and reigned at Rome as King Servius Tullius.|lyontablet,tacitusannals|Claudian Tablet, Lyon (CIL XIII 1668), col. 1; Tacitus, Annals 4.65
+et-sullatrumpet|The trumpet that ended an age|In 88 BCE, among other portents, a trumpet was heard sounding from a clear sky, so loud and mournful that people were terrified. The Etruscan seers declared that it marked a change of age: the world passes through eight ages, each with its own way of life, and heaven gives a sign when one ends and another begins.|plutsulla,censorinus|Plutarch, Sulla 7.3–6
+et-snakepriests|The priests with snakes and torches|In a battle with the Romans in the 350s BCE, the priests of the Falisci and Tarquinii advanced in front of their army carrying live snakes and burning torches, like Furies. The Roman soldiers fled in terror until their consuls shamed them into returning to the fight.|livy610|Livy 7.17.2–5
+#caucasian
+cau-nana|Nino heals Queen Nana|Queen Nana of Kartli, a fierce worshipper of the old gods, fell gravely ill and no doctor could help her. She was carried to the captive holy woman Nino, who laid her down, prayed with her vine cross and healed her, and the queen turned to Christ before her husband King Mirian did.|kartlis,shatberdi|Kartlis Tskhovreba, The Conversion of Kartli by Nino
+cau-kamar|Amirani carries off Kamar|The hero Amirani and his brothers rode to the land of the sky to win Kamar, daughter of the lord of heaven, guarded in a tower. Amirani seized her and fled, fighting off her father's pursuit, and brought her home as his bride before his pride led him to challenge God and be chained.|amirani|Georgian Amirani tales (19th-century collections)
+#tibetan
+ti-lotusborn|The lotus-born child of Dhanakośa|The childless king Indrabhūti of Oḍḍiyāna found a beautiful eight-year-old boy sitting in a lotus flower in the middle of Lake Dhanakośa. He took him to the palace and raised him as his son and heir, and the child was later known as Padmasambhava, the Lotus-born.|padmathangyig|Padma Thang Yig, early chapters
+ti-oddiyanaexile|The prince exiled from Oḍḍiyāna|The young Padmasambhava, unwilling to rule, danced on the palace roof with a trident and a vajra and let them fall, killing the wife and son of a minister. The ministers demanded his banishment, and he left the kingdom to meditate in the charnel grounds, beginning his life as a wandering yogin.|padmathangyig|Padma Thang Yig, chapters on the departure from Oḍḍiyāna
+ti-gampopa|Milarepa meets Gampopa|Gampopa, a physician who had become a monk after his wife's death, heard beggars speak of Milarepa and was so moved that he set out to find him. Milarepa foretold his coming to his disciples, received him, and taught him the inner heat and Mahāmudrā, and Gampopa became the heir who spread his teaching.|milagurbum|Hundred Thousand Songs of Milarepa, the meeting with Gampopa
+ti-tseringma|The five sisters of long life|While Milarepa meditated near Chuwar, the five Tseringma goddesses attacked him with armies of demons and terrifying visions. When he remained unshaken they became his disciples, made offerings, and promised to protect the dharma; they are still worshipped as guardian goddesses of the Himalayas.|milagurbum|Hundred Thousand Songs of Milarepa, the songs of the Tseringma sisters
+ti-milarelics|The ḍākinīs take Milarepa's relics|When Milarepa died his disciples quarrelled over the body and the relics they hoped to find in the ashes. But the ḍākinīs carried the relics away to their own realm, leaving the disciples only the teaching itself, which was the true relic of their master.|milarepanamthar|Tsangnyön Heruka, The Life of Milarepa, final chapter
+ti-taravow|The princess who vowed to remain a woman|Ages ago a devout princess named Moon of Wisdom made vast offerings to the Buddha of her time. The monks told her to pray to be reborn as a man so that she could become enlightened, but she replied that there is no man or woman in truth and vowed to work for beings in a woman's body until the world is empty, and so she became the goddess Tārā.|taranathatara|Tāranātha, The Origin of the Tārā Tantra (1604), ch. 1
+ti-nagarjuna|Nāgārjuna fetches the Perfection of Wisdom|Two youths who came to hear Nāgārjuna teach were nāgas, serpent spirits, in human form. They invited him to their realm under the waters, and he brought back the Perfection of Wisdom in a hundred thousand lines, which had been kept there since the Buddha's time.|bustonchos|Bu-ston, History of Buddhism (1322), on Nāgārjuna
+#amazigh
+az-sertorius|Sertorius opens the tomb of Antaeus|At Tingis (Tangier) the people said that the great mound outside the city was the tomb of the giant Antaeus. The Roman general Sertorius had it dug open, found a body sixty cubits long, made sacrifices and closed the tomb again; the locals added that Antaeus' widow Tinge bore Heracles a son, Sophax, who founded the city and named it after her.|plutsertorius|Plutarch, Sertorius 9
+az-orahan|Orahan and Hirguan of La Gomera|The people of La Gomera said that a great god called Orahan lived in the sky. Against him stood Hirguan, a hairy demon who appeared to them and did them harm.|abreugalindo|Abreu Galindo, History of the Conquest of the Seven Canary Islands, book 1, on La Gomera
+az-tibiabin|The prophetesses of Fuerteventura|On Fuerteventura a wise woman named Tibiabin and her daughter Tamonante were honoured as seers and peacemakers between the island's two kingdoms. Tibiabin foretold that strangers would come across the sea and that the islanders should not resist them.|abreugalindo|Abreu Galindo, History of the Conquest of the Seven Canary Islands, book 1, on Fuerteventura
+az-ico|Ico and the ordeal of smoke|Ico of Lanzarote was said to be the daughter of a shipwrecked European, so when her son was to become king the nobles doubted that she was of noble blood. She was shut in a hut filled with smoke, on the belief that a true noble would survive; an old woman secretly gave her a wet sponge to breathe through, she came out alive, and her son Guadarfía ruled.|abreugalindo|Abreu Galindo, History of the Conquest of the Seven Canary Islands, book 1, on Lanzarote
+az-andamana|Andamana of Gáldar|In Gran Canaria a wise woman named Andamana won such respect that people brought their quarrels to her. She married the warrior Gumidafe, and together they conquered the island's chiefs and made Gáldar the seat of a single kingdom.|abreugalindo|Abreu Galindo, History of the Conquest of the Seven Canary Islands, book 2, on Gran Canaria
+az-madghis|Madghis and Burnus, the two fathers of the Berbers|Berber genealogists said that all their peoples descended from two brothers. The Butr came from Madghis, called al-Abtar, and the Baranis from Burnus, and every tribe of North Africa traced its line to one or the other.|ibnkhaldun|Ibn Khaldun, Kitāb al-ʿIbar, history of the Berbers
+az-fezdiviners|The women of Fez who speak with spirits|In Fez there were women diviners who claimed friendship with spirits of different kinds, red, white and black. When someone fell ill they perfumed themselves, fell into a trance and spoke in the spirit's voice, telling the patient what offering the spirit wanted.|leoafricanus|Leo Africanus, Description of Africa (1526), book 3, on Fez
+az-medusasnakes|The snakes of Libya from Medusa's blood|As Perseus flew over the Libyan desert carrying the head of Medusa, drops of her blood fell on the sand. Each drop became a serpent, which is why Libya swarms with deadly snakes.|metamorphoses,lucanpharsalia|Ovid, Metamorphoses 4.614–620; Lucan, Pharsalia 9.619–699
+az-psyllitest|The Psylli test their children with snakes|The Psylli of Libya were believed to be immune to snakebite and able to heal it by sucking the wound. To prove a newborn child was truly theirs, they laid it among snakes: if the snakes did not harm it, the child was legitimate.|lucanpharsalia,plinynh|Lucan, Pharsalia 9.890–937; Pliny, Natural History 7.14
+#armenian
+am-payapis|Aram defeats Payapis Kaghia|After defeating his enemies in the east, the patriarch Aram marched west against Payapis Kaghia, a giant who held the lands toward Cappadocia. Aram drove him off to an island of the sea and left one of his own men to rule the country, which was then called First Armenia.|khorenatsi|Movses Khorenatsi, History 1.14
+am-nyukar|Nyukar Mades nailed to the tower|When the Medes under Nyukar Mades invaded Armenia, Aram defeated and captured their leader. He took him to Armavir and had an iron spike driven through his forehead into the wall of the tower, as a warning to all invaders.|khorenatsi|Movses Khorenatsi, History 1.13
+am-marabas|Mar Abas Catina and the book at Nineveh|King Vagharshak wanted to know who had ruled Armenia before him, and sent the learned Syrian Mar Abas Catina to the royal archive at Nineveh. There he found an old book translated from Chaldean into Greek, from which he copied the history of Armenia from Hayk onward, and Khorenatsi says he based his own history on it.|khorenatsi|Movses Khorenatsi, History 1.8–9
+am-changeling|The child stolen by the dragon-folk|The old women of Goghtn said that the descendants of Azhdahak, the dragon-people, stole the infant Artavazd and put a demon in his place. This, they claimed, was why the king grew up so violent and was cursed by his father.|khorenatsi|Movses Khorenatsi, History 2.61
+am-templesfall|Gregory overthrows the temples|After King Trdat's conversion, Gregory and the king went through Armenia destroying the temples of the old gods: Anahit at Erez, Aramazd at Ani, Nane at Til, Mihr at Bagayarich and others. At several places the demons fought back in the form of armed men, but they were driven off and churches were built where the temples had stood.|agathangelos|Agathangelos, History 778–815
+am-drastamat|Drastamat in the Fortress of Oblivion|King Arshak, betrayed and imprisoned by the Persians in the Fortress of Oblivion, was visited by his loyal eunuch Drastamat, who was allowed one day to honour him. At the feast Drastamat set the king in royal state; Arshak, remembering his lost kingdom, killed himself with a fruit knife, and Drastamat took the knife and followed him.|buzand|Pʻawstos Buzand, Epic Histories 5.7
+#scythian
+sc-idanthyrsus|Idanthyrsus answers Darius|When Darius invaded Scythia and the Scythians kept retreating, he sent to their king Idanthyrsus demanding that he fight or submit. Idanthyrsus replied that the Scythians had no cities or fields to defend; let Darius find their fathers' tombs and he would see whether they would fight, and as for masters, they recognised only Zeus and Hestia, queen of the Scythians.|herodotus4|Herodotus 4.126–127
+sc-sauromatianmaidens|The Sauromatian maidens who must kill an enemy|Among the Sauromatians, descendants of the Amazons, the women rode, shot and fought beside the men. No girl might marry until she had killed an enemy; the Hippocratic writer adds that it took three, and that their mothers seared the right breast in childhood to give strength to the right arm.|hippocratesairs,herodotus4|Airs, Waters, Places 17; Herodotus 4.117
+sc-tauri|The Tauri and their Maiden|The Tauri of the Crimea sacrificed shipwrecked sailors and captured Greeks to a goddess they called the Maiden, striking them on the head and setting the heads on stakes. They themselves said the Maiden was Iphigenia, the daughter of Agamemnon.|herodotus4|Herodotus 4.103
+sc-cyaxares|The Scythian hunters' revenge|A band of Scythians serving the Median king Cyaxares came back one day from hunting empty-handed and were insulted by him. In revenge they killed one of the boys he had given them to train, served him to the king as game, and fled to Lydia, which started the war between the Medes and the Lydians.|herodotus1|Herodotus 1.73–74
+#australian
+au-muramura|The Mura-mura shape the first people|The Dieri of Lake Eyre said that the ancestral Mura-mura made the first people from small black lizards. They divided the lizards' feet into toes and fingers, gave them noses, eyes and mouths, and made them stand upright, so that they walked as people.|howittnative|Howitt, The Native Tribes of South-East Australia (1904), on the Dieri Mura-mura
+au-boruntuk|Borun the pelican and Tuk the musk duck|The first Kurnai ancestor, Borun the pelican, came down into Gippsland carrying his bark canoe on his head. He was lonely, until he heard a tapping and found Tuk the musk duck woman; she became his wife, and from them came the Kurnai people.|howittnative|Howitt, The Native Tribes of South-East Australia (1904), on the Kurnai
+au-lungkata|Lungkata steals the emu|Two Bell-bird brothers wounded an emu, which ran to the camp of Lungkata, the blue-tongue lizard man, who killed and ate it and lied about it. The brothers set fire to his shelter and he died in the flames; the burnt rock at the base of Uluru is his body.|mountfordayers|Mountford, Ayers Rock (1965)
+au-moinee|Moinee and Dromerdene fight in the sky|Two powerful beings, Moinee and Dromerdene, fought in the sky. Moinee was beaten and fell to earth in the south-west of Tasmania, where he became a great standing stone, while Dromerdene remained in the sky as a star.|plomleyfriendly|Plomley, Friendly Mission (1966), Robinson's notes from Woorrady
+au-parlevar|The first man's tail|Moinee made the first man, Parlevar, but gave him a tail like a kangaroo's and knees that would not bend, so that he could not lie down. Dromerdene came down from the sky, cut off the tail, rubbed the wound with grease and gave him knees, and from then on people could sit and rest.|plomleyfriendly|Plomley, Friendly Mission (1966), Robinson's notes from Woorrady
+#turkic
+tu-manasdeath|The great campaign and death of Manas|Manas led the Kirghiz on a great campaign against Beijing and defeated the armies of the Chinese khan. But on the way home his enemy Konurbai struck him with a poisoned spear while he was at morning prayer, and Manas died of the wound; his widow Kanykei built him a tomb and hid it from his enemies.|manas|Epic of Manas, the Great Campaign (Sagymbai Orozbakov version)
+tu-fortunestone|The stone of fortune carried off to China|The Uyghurs kept a great stone on a mountain that brought them good fortune. A Chinese emperor, by a marriage alliance, persuaded them to give it up and had it broken and carried away; after that the birds and beasts cried out 'göch, göch', 'move on, move on', misfortune fell on the land, and the Uyghurs left their homeland.|juvaini|Juvaynī, History of the World-Conqueror, on the Uyghurs (trans. Boyle, ch. 7)
+tu-kipchak|Kipchak, the child born in a hollow tree|During one of Oghuz Khan's wars a pregnant woman whose husband had been killed took shelter in a hollow tree and gave birth there. Oghuz adopted the boy and named him Kipchak, 'hollow tree', and he became the father of the Kipchak people.|rashid,abulghaziturk|Rashid al-Din, Compendium of Chronicles, history of the Oghuz; Abu al-Ghazi, Shajara-i Turk
+tu-qangli|The first carts of the Qangli|When Oghuz returned from a campaign with great booty, there were not enough beasts to carry it. One of his men invented a cart, and the creaking 'qang qang' of its wheels gave the name Qangli to him and to his descendants.|rashid,abulghaziturk|Rashid al-Din, Compendium of Chronicles, history of the Oghuz; Abu al-Ghazi, Shajara-i Turk
+tu-qarluq|The Qarluq left in the snow|On the way back from a campaign some families were cut off by a great snowfall and stayed behind. Oghuz called them Qarluq, 'those of the snow', and the Qarluq people trace their name to them.|rashid|Rashid al-Din, Compendium of Chronicles, history of the Oghuz
+tu-bloodclot|Temüjin born clutching a blood clot|When Hö'elün gave birth to Temüjin by the Onon river, the baby was born holding in his right hand a clot of blood the size of a knucklebone. It was taken as a sign of the warrior and conqueror he would become.|secrethistory|Secret History of the Mongols §59
+tu-hunsdoe|The doe that led the Huns across the marsh|Hun hunters chasing game on the shore of the Maeotic marsh saw a doe step into the water. They followed it as it walked and stopped, and so found a ford to the other side, which they had thought was sea; seeing the rich land of Scythia, they went back for their people and invaded.|jordanes|Jordanes, Getica 24.123–125
+tu-bashkircranes|The Bashkirs who worship the crane|Ibn Fadlan was told that one Bashkir clan worshipped cranes. Once, when they were losing a battle, a flock of cranes cried out behind their enemies, who took fright and fled; the Bashkirs said that the cranes were their lord who had saved them.|ibnfadlan|Ibn Faḍlān, Risāla (921–922), on the Bashkirs
+tu-goggiant|The giant from the land of Gog|At the court of the Volga Bulghar king, Ibn Fadlan heard of a giant man who had come down the river from the land of Gog and Magog. The people had kept him until he died, and Ibn Fadlan says he was shown his enormous bones.|ibnfadlan|Ibn Faḍlān, Risāla (921–922), on the Bulghars
+#southamerican
+sam-karusakaibe|Karusakaibë turns the villagers into wild pigs|The Mundurucú creator Karusakaibë went with his son to a village where the people refused them meat and mocked them. In anger he surrounded the village with a wall of feathers, blew tobacco smoke over the people, and they became wild pigs, the herds that the Mundurucú hunt today.|murphymundurucu|Murphy, Mundurucú Religion (1958)
+sam-kuarup|Mavutsinim and the first Kuarup|The creator Mavutsinim wanted to bring the dead back to life. He cut logs of kuarup wood, painted and adorned them and set singers to sing over them, and the logs began to move and turn into people; but because someone broke his rule and watched, the transformation stopped, the dead could not return, and the Kuarup feast is held for them instead.|villasboasxingu|Villas Boas, Xingu: The Indians, Their Myths (1970)
+sam-kuat|Kuat and Iaê win the daylight|In the beginning the birds owned the light and the people lived in darkness. The brothers Kuat, the sun, and Iaê, the moon, hid inside a rotting animal carcass; when the king of the vultures came down to feed, Kuat seized him by the leg and would not let him go until he agreed to share the day.|villasboasxingu|Villas Boas, Xingu: The Indians, Their Myths (1970)
+sam-odosha|Odosha born from Wanadi's placenta|When the sky god Wanadi sent a part of himself down to earth to be born, the placenta was buried in the ground. It rotted, and from it came Odosha, Wanadi's jealous enemy, who brought sickness, death and quarrelling into the world.|civrieuxwatunna|Civrieux, Watunna (1970), the first Wanadi
+sam-xapiri|The xapiri dance on their mirrors|The Yanomami shaman Davi Kopenawa explains that the spirits called xapiri are tiny, shining beings who come down from the mountains dancing on huge mirrors. Shamans who drink the yãkoana powder see them and call them into their spirit houses, where the xapiri fight sickness and hold up the sky.|fallingsky|Kopenawa and Albert, The Falling Sky (2013), part 1
+#afrodiaspora
+ad-butter|Brer Rabbit nibbles up the butter|The animals put their butter together in a spring to keep it cool while they worked. Brer Rabbit kept slipping off to eat it, then smeared butter on the sleeping Brer Possum's mouth; to prove his innocence Possum had to jump a brush-heap fire, and he fell in and was burned.|uncleremus|Harris, Uncle Remus: His Songs and His Sayings (1880), 'Mr. Rabbit Nibbles Up the Butter'
+ad-goober|Brer Rabbit and Brer Bear in the goober patch|Brer Rabbit was caught in a snare that Brer Fox had set in his peanut patch and left dangling in the air. When Brer Bear came by, Rabbit told him he was being paid a dollar a minute to keep crows away, and Bear eagerly took his place, so that Fox found Bear in the snare.|uncleremus|Harris, Uncle Remus: His Songs and His Sayings (1880), 'Mr. Rabbit and Mr. Bear'
+ad-catwashes|Why the cat washes after eating|Sis Cat caught a rat and was about to eat it when the rat reproached her for not washing her face first, as ladies should. While she washed, the rat ran away, and ever since cats eat first and wash their faces afterwards.|hurstonmules|Hurston, Mules and Men (1935), the closing tale
+ad-lanu|Lanu runs into the forest|The Saramaka remember that one of the first to escape the Dutch plantations was Lanu, whose wife had been whipped to death. Driven half mad with grief, he ran into the forest, where a forest spirit took possession of him and guided him, and others followed to found the free Saramaka clans.|pricefirsttime|Price, First-Time (1983), on the Matjau clan
+ad-moonpond|The moon in the mill-pond|Brer Rabbit persuaded the other animals that the moon had fallen into the mill-pond and that whoever fished it out would find a pot of gold. Brer Fox, Brer Wolf and Brer Bear waded in with the seine, stumbled into the deep water and came out soaked, while Rabbit laughed at them.|harrisnights|Harris, Nights with Uncle Remus (1883)
+ad-alligator|Why Brer Alligator's back is rough|Brer Alligator once had a smooth, shining back and had never seen trouble. Brer Rabbit promised to show him what trouble was, got him to lie in the dry broom-grass and set it on fire all around him; Alligator escaped into the water, but his back was scorched rough and ridged, and it has stayed that way.|harrisnights|Harris, Nights with Uncle Remus (1883)
+#andean
+an-chuquillanto|Chuquillanto and the shepherd Acoytapra|Chuquillanto, one of the chosen women who served the Sun, met the young llama herder Acoytapra playing his flute in the hills, and both fell sick with love. His mother, a sorceress, hid him inside her magic staff and carried him into the house of the chosen women, where the lovers met in secret; when they fled together into the mountains they were turned to stone, and two rocky peaks above the valley are said to be them.|murua|Martín de Murúa, Historia general del Piru, the tale of the shepherd Acoytapra and the ñusta Chuquillanto
+an-illapa|Thunder and the river in the sky|The Incas pictured Thunder, Illapa, as a man in the sky in shining clothes, holding a sling and a club; the crack of his sling is the thunder and the stone it throws is the lightning. He draws water from the great river of the sky, the Milky Way, and pours it down on the earth as rain, hail and snow.|cobo|Bernabé Cobo, Historia del Nuevo Mundo, book 13 (the gods of the Incas: Thunder)
+an-taycanamo|Taycanamo comes to found Chimor|The kings of Chimor on the north coast of Peru said their founder Taycanamo came over the sea on a raft of logs, sent by a great lord from a distant land to rule the valley. He lived at first in a simple hut and learned the language of the coast, and his son Guacricaur and grandson Ñançenpinco began the conquests that made Chimor the greatest kingdom of the coast before the Incas.|anonimotrujillo|Anonymous History of Trujillo (1604), the kings of Chimor
+an-choquecasa|Don Cristóbal Choquecasa defies Llocllayhuancupa|Cristóbal Choquecasa, son of a local lord and a baptised Christian, passed at night by the shrine of the huaca Llocllayhuancupa and saw it shining; terrified, he called on the Virgin Mary. Afterwards the huaca summoned him in a dream, but he refused to worship it, told his people that it was the devil, and the compiler of the manuscript presents him as the model of a faithful convert.|huarochiri|Huarochirí Manuscript, chs. 20–21
+an-atahualpabook|Atahualpa and the book that did not speak|At Cajamarca the friar Vicente de Valverde told the Inca Atahualpa that the word of God was written in his book. In the Andean telling Atahualpa held the book to his ear, heard nothing and threw it to the ground, and the Spaniards took this as the signal to attack and seize him.|guamanpoma|Guaman Poma de Ayala, Nueva corónica y buen gobierno (1615), the encounter at Cajamarca
+an-eagleomen|The eagle that fell in the square of Cuzco|In the last years of Huayna Capac, during a great festival of the Sun, an eagle chased by hawks fell into the main square of Cuzco. It was sick and its feathers fell out, and the soothsayers read it, together with earthquakes and rings round the moon, as a sign that the empire of the Incas would end.|garcilaso|Garcilaso de la Vega, Comentarios reales de los Incas, part 1, book 9
+an-tiredstone|The tired stone|A huge block was being hauled to the fortress of Sacsayhuaman when it slipped and crushed many of the workers, and it was left lying on the road. The Indians called it 'the tired stone' and said it had grown weary and wept blood because it could not reach the fortress.|garcilaso|Garcilaso de la Vega, Comentarios reales de los Incas, part 1, book 7, ch. 29
+an-ceques|The lines of shrines round Cuzco|From the Temple of the Sun in Cuzco imaginary lines called ceques ran out in every direction, and along them lay more than three hundred huacas: springs, stones, hills, caves and the places where gods or kings had rested. Each line was in the care of a kin group of the city, who made offerings at its shrines in turn through the year.|cobo|Bernabé Cobo, Historia del Nuevo Mundo, book 13, chs. 13–16 (the shrines of Cuzco)
+#arabian
+ar-hunayn|Ḥunayn's shoes|A Bedouin haggled for a long time with Ḥunayn, a cobbler of al-Ḥīra, and left without buying. Ḥunayn ran ahead and dropped one shoe on the road and the other further on; the Bedouin passed the first, found the second, left his camel to go back for its pair, and Ḥunayn drove the camel away, so that the man came home with nothing but the shoes, as the proverb says of anyone who returns empty-handed.|maydani|al-Maydānī, Majmaʿ al-amthāl, the proverb 'He came back with Ḥunayn's shoes'
+ar-kusai|The regret of al-Kusaʿī|A hunter of the tribe of Kusaʿ made a fine bow and went out at night to shoot wild asses. Each time he shot he heard his arrow strike the rock and thought he had missed, so in anger he broke his bow; in the morning he found five asses dead, for each arrow had passed clean through, and he bit off his thumb in grief, giving the proverb 'more regretful than al-Kusaʿī'.|maydani|al-Maydānī, Majmaʿ al-amthāl, the proverb 'More regretful than al-Kusaʿī'
+ar-khurafa|Khurāfa's tale|Khurāfa, a man of the tribe of ʿUdhra, was carried off by the jinn and lived among them for a time. When he came back he told such marvels of what he had seen that no one believed him, and 'a tale of Khurāfa' became the Arabic name for any wondrous story that cannot be true.|maydani|al-Maydānī, Majmaʿ al-amthāl, the saying 'Ḥadīth Khurāfa'
+ar-dahis|The race of Dāḥis and al-Ghabrāʾ|Qays ibn Zuhayr of ʿAbs and Ḥudhayfa ibn Badr of Dhubyān wagered on a race between Qays's stallion Dāḥis and the mare al-Ghabrāʾ. Men of Dhubyān hidden on the course drove Dāḥis back as he was winning, and the quarrel brought killing after killing and a war of forty years between the related tribes, until two chiefs of Dhubyān paid the blood-money, a deed the poet Zuhayr praised in his ode.|aghani,muallaqat|Abū al-Faraj al-Iṣfahānī, Kitāb al-Aghānī (the War of Dāḥis and al-Ghabrāʾ); Zuhayr, Muʿallaqa
+ar-dhuqar|The armour of al-Nuʿmān and the day of Dhū Qār|The Persian king Khusraw II had the Arab king al-Nuʿmān of al-Ḥīra put to death. Al-Nuʿmān had left his family and his armour in the keeping of Hāniʾ of the tribe of Shaybān, who would not give them up; the Persian army and its Arab allies marched against the Bakr tribes and were defeated at Dhū Qār, remembered as the first day the Arabs won against Persia.|tabarihistory|al-Ṭabarī, History, the reign of Khusraw II (the battle of Dhū Qār)
+ar-evilday|The king's day of ill fortune|A king of al-Ḥīra, grieving for two companions he had killed while drunk, built two towers over their graves and set apart a day of good fortune and a day of ill fortune each year: whoever first met him on the evil day was killed and his blood smeared on the towers. The poet ʿAbīd ibn al-Abraṣ came before him on such a day and was put to death; later a man of Ṭayyiʾ who was allowed to go home to settle his affairs came back to die as he had promised, and the king, moved by his faithfulness, ended the custom.|aghani|Kitāb al-Aghānī (the account of ʿAbīd ibn al-Abraṣ and al-Gharīyān)
+ar-bilqisjinn|Bilqīs, daughter of a jinn mother|The father of Bilqīs, a king of Yemen, married a princess of the jinn, and Bilqīs was their daughter. A tyrant king who took the daughters of the nobles demanded her; she married him, made him drunk on the wedding night, cut off his head and hung it at the palace gate, and the people made her their queen.|thalabiqisas|al-Thaʿlabī, ʿArāʾis al-majālis, the story of Bilqīs
+#finnish
+fi-island|Lemminkäinen on the Island|Fleeing vengeance after killing the master of Pohjola, Lemminkäinen sailed to a distant island, where the women welcomed him and he lived with them for three summers. When the island's men grew jealous and plotted to kill him, he escaped in his boat while the women wept on the shore.|kalevala|Kalevala, poem 29
+fi-frost|Lemminkäinen and the Frost|When Lemminkäinen and his comrade Tiera sailed north to attack Pohjola, Louhi sent the Frost to freeze their boat fast in the sea. Lemminkäinen chanted the Frost's shameful origin and threatened to drive him into the fire, and the Frost begged for mercy and let them walk home over the ice.|kalevala|Kalevala, poem 30
+fi-fireborn|The fire swallowed by the fish|After Louhi hid the sun and moon, Ukko struck fire to make a new sun, but the spark fell from the sky, burned through houses and plunged into Lake Alue. A whitefish swallowed it, a trout swallowed the whitefish and a pike the trout; Väinämöinen and Ilmarinen caught the pike with a net of flax and took the fire from its belly, though it burned Ilmarinen before it was tamed.|kalevala|Kalevala, poems 47–48
+fi-vanemuine|Vanemuine's song|The god of song Vanemuine came down on the hill at Tartu and sang, and every creature came to listen and learned a part: the forest its rustling, the river its murmur, the birds their melodies and the wind its howling. The fish only stuck their heads out of the water and learned nothing, which is why they are dumb, but humans understood the whole song.|faehlmann|F. R. Faehlmann, Estnische Sagen, 'Vanemuine's song'
+fi-koit|Koit and Hämarik|Hämarik, the dusk, receives the sun from the Old Father each evening and puts it to rest, and Koit, the dawn, lights it again each morning. The two fell in love, but when the Old Father offered to marry them they chose to stay bride and groom for ever; once a year, in the shortest nights of midsummer, they meet and their lips touch as the sun passes from her hand to his.|faehlmann|F. R. Faehlmann, Estnische Sagen, 'Koit and Hämarik'
+fi-jurate|Jūratė and Kastytis|Jūratė, goddess of the Baltic Sea, lived in an amber palace beneath the waves and fell in love with the fisherman Kastytis. The thunder god Perkūnas, angry that an immortal loved a mortal, shattered the palace with lightning and killed Kastytis, and the pieces of amber that wash up on the shore are the fragments of her palace.|jucewicz|L. A. Jucevičius, Wspomnienia Żmudzi (1842)
+#korean
+ko-gangnim|Gangnim captures the King of the Dead|Three princes murdered by a greedy woman were reborn as her sons and all died on the same day; she pestered the magistrate until he sent his officer Gangnim to bring Yeomra, the King of the Dead, to judge the case. Helped by the kitchen goddess and the gate gods, Gangnim seized Yeomra, who revived the three sons and punished the murderess, and then took Gangnim as his messenger, the Chasa who fetches the souls of the dead.|jejubonpuri|Jeju Chasa bon-puri
+ko-samseung|The two goddesses of childbirth|The daughter of the Dragon King of the East Sea was sent to be goddess of childbirth but did not know how to deliver children, so mothers and babies died. The Jade Emperor sent the daughter of Myeongjin-guk instead, and when the two quarrelled he made them grow flowers: the Dragon King's daughter's flower withered, so the other became Samseung halmang, the goddess who gives children, and the Dragon King's daughter became the goddess who takes the souls of dead infants.|jejubonpuri|Jeju Samseung halmang bon-puri
+ko-hallakkungi|Hallakkungi and the flowers of life|Hallakkungi's father went to tend the flower garden of the western heaven, and his pregnant mother, left behind, was sold as a slave to the rich man Jain-jangja, who later killed her. Grown up, the boy found his father in the garden, brought back the flowers that restore bones, flesh and breath and revived his mother, and with the flower of destruction wiped out Jain-jangja's household; he became the keeper of the garden.|jejubonpuri|Jeju Igong bon-puri
+ko-munjeon|The gods of the house|Namseonbi went away to trade and was ruined by the wicked daughter of Noiljedae, who drowned his wife when she came looking for him and then plotted to kill his seven sons. The youngest son unmasked her, she fled to the privy and died there to become its goddess, the mother was brought back to life with flowers to become the kitchen goddess, and the sons became the gods of the house, the youngest the god of the gate.|jejubonpuri|Jeju Munjeon bon-puri
+ko-comet|The song that drove away the comet|Three young knights of Silla were about to set out for the Diamond Mountains when a comet invaded the Heart constellation, and they feared to go. The monk Yungcheon made a song about it; the comet vanished and the Japanese troops who threatened the coast went home, and the king rewarded the knights.|samgukyusa|Samguk yusa, book 5 (Yungcheon's Comet Song)
+ko-baekwol|The two monks of Mount Baekwol|Two friends, Nohil Budeuk and Daldal Bakbak, lived as hermits on Mount Baekwol. One night a beautiful woman asked to stay; one turned her away, the other let her in and, when she went into labour, helped her bathe in a tub, whose water turned to gold; she was the bodhisattva Avalokiteśvara, and both men became Buddhas.|samgukyusa|Samguk yusa, book 3 (the two saints of Nam-Baekwol)
+#southeastasian
+sea-fishdemon|Lạc Long Quân kills the fish demon|A monstrous fish lived in the eastern sea off Vietnam, swallowing people and boats. Lạc Long Quân built a boat, heated a great iron block red-hot and threw it into the monster's open mouth, then cut the monster to pieces.|linhnam|Lĩnh Nam chích quái, 'The fish demon'
+sea-mannuong|Man Nương and the Buddhas of rain|Man Nương, a girl serving the monk Khâu Đà La, conceived when he stepped over her as she slept, and the child she bore was placed inside a hollow tree. The tree later fell into the river, was carved into four statues, the Buddhas of Clouds, Rain, Thunder and Lightning, and the people of the Dâu region prayed to them for rain.|linhnam|Lĩnh Nam chích quái (expanded recension), 'Man Nương'
+sea-mahameru|The gods carry Mahameru to Java|When Java was first peopled the island floated and rocked on the sea. Bhaṭāra Guru ordered the gods to bring the summit of the cosmic mountain Mahameru from India to pin it down; as they carried it pieces broke off and became the mountains of Java, and the summit itself became Mount Semeru.|tantupanggelaran|Tantu Panggelaran, the moving of Mahameru
+sea-kumanthong|Khun Phaen makes his spirit son|The soldier-magician Khun Phaen, betrayed by the family of his wife Buakhli, took their unborn son from her body and with spells turned him into Kuman Thong, the golden boy spirit. The spirit-son went ahead of him invisibly, spied out danger and warned him, and Thai amulets of Kuman Thong still recall the tale.|khunchang|Khun Chang Khun Phaen, the making of Kuman Thong
+sea-skystorm|Khun Phaen's sword and horse|To fight his enemies Khun Phaen forged the magic sword Skystorm from metals of many kinds, smelted with spells at an auspicious hour, so that it could fly from his hand and terrify a whole army. He also bought the horse Color of Mist, a foal of magical birth, which he trained with spells.|khunchang|Khun Chang Khun Phaen, the forging of Skystorm
+sea-makiling|Mariang Makiling|Mount Makiling in Laguna was the home of Maria, a beautiful spirit who appeared to the poor at the foot of the mountain, lent them what they needed and gave gifts of ginger or leaves that turned to gold. After a young man she loved deceived her and married a mortal, and the people began to take her gifts without thanks, she withdrew and was seen no more, though the mountain's mist is still said to be her.|rizalmakiling|José Rizal, 'Mariang Makiling', La Solidaridad, 31 December 1890
+#polynesian
+po-tekanawa|Te Kanawa and the fairies|Te Kanawa, a chief of Waikato, slept one night on the hill Pukemore and woke to find himself surrounded by the patupaiarehe, the fair-skinned fairy people of the hills. In terror he took off his greenstone ornaments and offered them; the fairies took only their shadows and left the jewels, and at dawn they were gone.|grey|George Grey, Polynesian Mythology (1855), 'Te Kanawa's adventure with a troop of fairies'
+po-inatinirau|Ina rides the fishes to Tinirau|Ina of Mangaia set out across the sea to marry Tinirau, lord of the fishes, riding on the backs of fishes one after another, each of which tipped her off. At last a shark carried her; hungry, she cracked a coconut on its head, raising the lump that sharks still have, and so reached Tinirau's island.|gillmangaia|W. W. Gill, Myths and Songs from the South Pacific (1876), the story of Ina and Tinirau
+po-ngaru|Ngaru and the sky demon's basket|The demon Amai-te-rangi let down a great basket from the sky to catch people and eat them. The hero Ngaru let himself be hauled up in it and by cunning overcame the demon and came safely back to earth.|gillmangaia|W. W. Gill, Myths and Songs from the South Pacific (1876), the story of Ngaru
+po-uoke|Uoke's lever|The god Uoke went about the ocean with a giant lever, prising up whole lands and tipping them into the sea. When he came to Rapa Nui his lever broke on the rocks, so the island was spared, though it was left small.|metrauxeaster|Alfred Métraux, Ethnology of Easter Island (1940), the legend of Uoke
+po-nanaue|Nanaue the shark-man|In Waipiʻo a woman married a stranger who was really Kamohoaliʻi, the king of sharks, and bore a son, Nanaue, with a shark's mouth on his back, hidden under a cape. Fed on meat against his father's warning, he grew up to change into a shark and devour bathers; exposed, he fled from island to island until he was caught on Molokaʻi and burned.|thrum|Thomas G. Thrum, Hawaiian Folk Tales (1907), 'Nanaue the Shark Man'
+po-kahalaopuna|Kahalaopuna of Mānoa|Kahalaopuna of Mānoa was so beautiful that a rainbow always shone where she was. Her betrothed Kauhi, made jealous by lies, killed her again and again, but each time her guardian owl and spirits brought her back; at last a young chief rescued her spirit and restored her, and Kauhi was punished for his crimes.|thrum|Thomas G. Thrum, Hawaiian Folk Tales (1907), 'Kahalaopuna, Princess of Manoa'
+po-moaiwalk|The statues that walked|The islanders of Rapa Nui told visitors that the great stone statues had not been dragged from the quarry but walked to their platforms, moved by the mana of the chiefs or the priests. One story says a woman cook who was refused her share of a lobster commanded them to fall, and that is why they lie face down.|routledgeeaster|Katherine Routledge, The Mystery of Easter Island (1919)
+#african
+af-kammapa|Litaolane and the monster Kammapa|A huge monster, Kammapa, swallowed every living being until only one woman was left, hidden in a hut. She gave birth to a son who grew to manhood at once and was named Litaolane; he went out with a knife, let the monster swallow him, cut his way out from inside and freed all the people, who at first honoured him and then, fearing him, tried to kill him.|casalis|Eugène Casalis, Les Bassoutos (1859), the tale of Litaolane
+af-tsuigoab|Tsui-ǁGoab fights Gaunab|The good god Tsui-ǁGoab fought the evil Gaunab, who had killed many people. In each round Tsui-ǁGoab was beaten, but after each fight he grew stronger, and at last he killed Gaunab with a blow behind the ear; as he died Gaunab struck Tsui-ǁGoab on the knee, and the Khoikhoi called him 'wounded knee'.|hahntsuni|Theophilus Hahn, Tsuni-ǁGoam (1881)
+af-heitsieibib|Heitsi-Eibib, who died many times|Heitsi-Eibib, the great hunter and wonder-worker of the Khoikhoi, was said to have been born of a cow, or of a girl who ate a magic grass. He died and came back to life many times, and the heaps of stones along the roads of Namaqualand are his graves, to which travellers add a stone or a branch for luck.|hahntsuni|Theophilus Hahn, Tsuni-ǁGoam (1881)
+af-kaidara|The three companions in the land of Kaïdara|Hammadi, Hamtoudo and Demboubi went down into the underground land of the god Kaïdara and passed a series of strange signs, among them a chameleon that kept changing its colours and a scorpion. Kaïdara gave each of them gold; the two who used it for power and pleasure came to grief, but Hammadi spent his to learn the meaning of what they had seen and became a wise king.|kaidara|Amadou Hampâté Bâ, Kaïdara (1969)
+af-hartebeest|The Mantis as a dead hartebeest|The Mantis lay down and turned himself into a dead hartebeest. Some girls found it, cut it up and carried the pieces away, but the pieces began to talk and join themselves together, and the head called to the others; the girls fled in terror as the Mantis put himself together and ran after them.|bleeklloyd|W. H. I. Bleek and L. C. Lloyd, Specimens of Bushman Folklore (1911), 'The Mantis assumes the form of a hartebeest'
+#slavic
+sl-kitezh|The invisible city of Kitezh|When Batu's Mongol army came against the Russian lands, it reached the town of Great Kitezh by the lake Svetloyar. God hid the city from the invaders, who saw only the lake and the forest, and the righteous may still hear its church bells under the water and see its lights on summer nights.|kitezh|The Kitezh Chronicle
+sl-bruncvik|Bruncvík and the lion|Bruncvík, prince of Bohemia, sailed in search of glory and on the island of magnetic rocks helped a lion that was fighting a seven-headed dragon. He won a sword that cut off heads by itself, the lion followed him faithfully home, and the lion was placed on the arms of Bohemia; his sword is said to be walled up in the Charles Bridge in Prague, ready for the hour of need.|bruncvik|Old Czech romance of Bruncvík
+sl-bascelik|Baš Čelik|A dying king told his sons to give their three sisters to the first who asked for them, and they were taken by the kings of dragons, falcons and eagles. The youngest prince later gave water to the chained giant Baš Čelik, 'Steel Head', who broke free and carried off the prince's wife; with his brothers-in-law's help the prince found that Baš Čelik's strength was hidden in a bird inside a fox, killed the bird and won his wife back.|vukpripovijetke|Vuk Karadžić, Srpske narodne pripovijetke (1853), 'Baš Čelik'
+sl-marinka|Dobrynya and the sorceress Marinka|Dobrynya Nikitich shot at the doves billing at the window of Marinka, a sorceress of Kiev, and broke her window. In revenge she turned him into an aurochs and sent him to the open fields, until his mother forced her to give him back his human shape.|byliny|Russian byliny, 'Dobrynya and Marinka'
+sl-sukhman|Sukhman's blood becomes a river|Sent by Prince Vladimir to bring back a white swan, the bogatyr Sukhman found a Tatar army building bridges over the river Nepra and destroyed it alone, coming home wounded without the swan. Vladimir called him a liar and threw him into a dungeon; when Dobrynya confirmed his story, Sukhman tore the dressings from his wounds and bled to death, and from his blood flowed the river Sukhman.|byliny|Russian byliny, 'Sukhman'
+sl-uros|Marko judges the heir of Tsar Dušan|After Tsar Dušan died his three nobles Vukašin, Uglješa and Gojko each claimed the throne against the boy Uroš, and they called Prince Marko to decide. Marko would not lie and said the empire belonged to Uroš; his father Vukašin cursed him and tried to stab him, but Uroš blessed him, and the curse and blessing both came true.|vukkaradzic|Vuk Karadžić, Srpske narodne pjesme vol. 2, 'Uroš i Mrnjavčevići'
+sl-bridle|The boy with the bridle|When the Pechenegs besieged Kiev while Svyatoslav was away, a youth slipped out carrying a bridle and walked through their camp asking if anyone had seen his horse. At the river he threw off his clothes and swam across to the Russian troops on the far bank, who came to the city's rescue.|primarychronicle|Russian Primary Chronicle, year 968
+sl-tyr|Tyr fights in Neklan's armour|When the Lučané marched against the Czechs, their prince Neklan was too afraid to fight and hid. The warrior Tyr put on the prince's armour so that the army would think its leader was with it, fought bravely and was killed, but the Czechs won and the enemy leader Vlastislav fell.|cosmas|Cosmas of Prague, Chronica Boemorum 1.10–12
+#nativeamerican
+na-greatrace|The great race of the buffalo and the people|Long ago the buffalo ate people, and it was agreed that a race would decide who should eat whom. The buffalo ran with their swiftest cow, and the people had the birds run for them; the magpie kept on when the others tired and won, and from then on the people hunted the buffalo.|cheyennecampfires|George Bird Grinnell, By Cheyenne Campfires (1926), 'The Great Race'
+na-duktootl|Duk-toothl, the strong man|A young man whom everyone mocked as weak trained in secret at night, bathing in icy water and pulling up trees, and the spirit of Strength helped him. When the men went to hunt the sea lions on a dangerous rock, he leapt ashore and tore a great sea lion in two, and those who had mocked him were put to shame.|swantontlingit|John R. Swanton, Tlingit Myths and Texts (1909), 'The Strong Man'
+na-sunmoon|The sister who became the sun|A girl was visited every night in the dark by a lover she could not see, so she blackened her hand with soot and marked his face. When she found the mark on her brother she fled with a burning torch and he chased her with a dimmer one, and they rose into the sky as the sun and the moon; the dark marks on the moon are still there.|boascentral|Franz Boas, The Central Eskimo (1888), the origin of the sun and moon
+na-rattlesnake|The rattlesnake's vengeance|A man killed a young rattlesnake, and the rattlesnakes' chief demanded his wife's life in return, so a snake bit her as she went to the spring and she died. Then the rattlesnake chief taught the man a song and told him that if he sang it the snakes would not harm him, and the Cherokee kept that peace with the rattlesnakes.|cherokee|James Mooney, Myths of the Cherokee (1900), 'The Rattlesnake's Vengeance'
+na-tobacco|How they brought back the tobacco|In the beginning there was only one tobacco plant, and the Dagûlkû geese stole it and carried it far to the south. The animals tried one after another to fetch it back and failed, until the hummingbird darted past the guards and brought back the top of the plant with its seeds.|cherokee|James Mooney, Myths of the Cherokee (1900), 'How they brought back the Tobacco'
+na-beaver|The beaver medicine|A poor young man named Api-kunni was left behind and lived through a whole winter in the lodge of the beavers. The chief beaver taught him their songs, dances and sacred things; he returned to his people with the beaver medicine bundle, the oldest of the Blackfoot sacred bundles.|blackfootlodge|George Bird Grinnell, Blackfoot Lodge Tales (1892), 'The Beaver Medicine'
+na-shingebiss|Shingebiss and the North Wind|When the North Wind froze the lakes and drove all the birds south, the little diver duck Shingebiss stayed, fishing through holes in the ice and singing beside his little fire. The North Wind came to his lodge to freeze him, but the duck stirred the fire and sang until the Wind began to melt and fled, admitting it could not overcome him.|algic|Henry R. Schoolcraft, Algic Researches (1839), 'Shingebiss'
+#gnostic
+gn-exegesis|The soul who left her Father's house|The soul was a virgin in her Father's house, female in nature, but when she fell into a body she was taken by many lovers who used and abandoned her. When she wept and repented, the Father turned her womb inward and cleansed her, and he sent her brother, the firstborn, as her bridegroom, to bring her back to her heavenly home.|exegesissoul|Exegesis on the Soul (Nag Hammadi Codex II,6)
+gn-philipadam|Adam and Eve separated|While Eve was still inside Adam there was no death; death began when she was separated from him. Christ came to repair that separation and unite them again, and those who are joined in the bridal chamber will never be parted.|gospelphilip|Gospel of Philip (Nag Hammadi Codex II,3), 68 and 70
+gn-harran|The Nasoraeans go to the Median hills|The Mandaean scroll tells that the Nasoraeans, persecuted in Jerusalem, left the city under the protection of King Ardban and settled in the 'inner Harran' and the Median hills. Afterwards Jerusalem was destroyed for its sins, and the community's priests moved on into Babylonia.|harangawaita|Haran Gawaita
+gn-ophite|The Ophite diagram|Celsus described, and Origen copied, a chart used by the Ophite Gnostics: circles within circles with the Leviathan, the seven ruling archons with animal faces, and a barrier of fire. The soul rising after death had to speak a password to each archon in turn to pass its gate on the way to the Father.|contracelsum|Origen, Against Celsus 6.24–38
+gn-abrasax|Abrasax and the 365 heavens|Basilides taught that from the unbegotten Father came Mind, Word, Prudence, Wisdom and Power, and from these angels who made a heaven, and from them others, until there were 365 heavens, ruled by Abrasax, whose letters add up to 365. The angels of the lowest heaven made the world, and their chief was the God of the Jews; Mind, the Father's firstborn, came to free those who believe from their power.|irenaeus|Irenaeus, Against Heresies 1.24.3–7
+#pseudepigrapha
+ps-ladder|Jacob's ladder of twelve steps|At Bethel Jacob saw a ladder with twelve steps reaching to heaven, and on each step a human face, the faces of kings, with God at the top. The angel Sariel explained that the steps were the ages and the kingdoms that would oppress his descendants, and that God would free them at the end.|ladderjacob|Ladder of Jacob 1–5
+ps-israelangel|Jacob, the angel Israel|Jacob reveals that he is the archangel Israel, 'firstborn of every living thing', who came down to earth and dwelt among men under the name Jacob. When the angel Uriel came out and wrestled with him, claiming to be higher, Jacob told him that he, Israel, was the first minister before the face of God.|prayerjoseph|Prayer of Joseph, fragment A (Origen, Commentary on John 2.31)
+ps-siloam|Isaiah's prayer brings the water of Siloam|Before his death the prophet Isaiah prayed for water for the people, and God sent the spring of Siloam, whose name means 'sent'. In later sieges the water flowed for the people of Jerusalem but failed when foreigners came to it.|livesprophets|Lives of the Prophets 1 (Isaiah)
+ps-ezekielriver|Ezekiel parts the river Chebar|When the Chaldeans came to kill the exiles by the river Chebar, Ezekiel made the waters part so that the people crossed on dry ground, and their pursuers were drowned. He also fed the starving with fish that came of their own accord.|livesprophets|Lives of the Prophets 3 (Ezekiel)
+ps-elephants|The drunken elephants of Ptolemy|King Ptolemy IV, enraged that he had been struck down when he tried to enter the Temple at Jerusalem, gathered the Jews of Egypt in the hippodrome to be trampled by five hundred elephants maddened with wine and incense. When the old priest Eleazar prayed, two angels appeared, the elephants turned on the king's own soldiers, and the king freed the Jews and gave them a feast.|threemacc|3 Maccabees 5–6
+#norse
+no-thorredbeard|The red-bearded stranger on Óláfr's ship|As King Óláfr Tryggvason sailed along the coast of Norway, a big red-bearded man hailed the ship and was taken aboard. He told the crew how long ago he had rid the land of the giantesses who were killing its people, so that the people called on him in need; then he leapt overboard and vanished, and the king knew it had been Thor.|oddrolaf|Oddr Snorrason, Saga of Óláfr Tryggvason, the episode of the red-bearded man
+no-steinunn|Steinunn tells Thangbrand that Thor wrecked his ship|The missionary Thangbrand, sent to convert Iceland, was met by the poet Steinunn, who preached the old faith to him. She asked whether he had heard that Thor had challenged Christ to a duel and Christ had not dared to fight, and she recited verses claiming that Thor had smashed Thangbrand's ship on the rocks.|njala,kristnisaga|Njáls saga ch. 102
+no-berserkroad|The berserks' road through the lava|The chieftain Styrr promised his daughter to the berserk Halli if he and his brother would cut a road through the lava field and build a boundary wall, a task they finished with uncanny speed. Then Styrr shut them in a new bath-house, poured scalding water on them and killed them as they broke out, and they were buried beside the road, which is still called the Berserks' Path.|eyrbyggja|Eyrbyggja saga chs. 25–28
+no-thorhallwhale|Þórhallr's whale|In the new lands west of Greenland the settlers ran short of food, and Þórhallr the Hunter, who kept to the old faith, went off alone and came back saying he had made a poem to Thor. A whale was stranded and they ate it, but they all fell ill; when they learned of his prayer they threw the meat into the sea and prayed to God, and the weather improved.|eiriksrauda|Eiríks saga rauða ch. 8
+#egypt
+eg-vulturecat|The vulture and the cat|A vulture nesting in a tree and a cat with kittens at its foot swore an oath by the sun god not to harm each other's young. When the vulture's brood seized one of the kittens, the cat called on Ra, the guardian of oaths; soon the vulture carried meat with a burning coal from an altar into its nest, the nest caught fire and its chicks fell to the ground in front of the cat.|eyeofsun|Myth of the Eye of the Sun (Leiden Demotic Papyrus I 384), the fable of the vulture and the cat
+eg-asychis|Asychis' pyramid of brick|King Asychis, the Egyptian priests told Herodotus, made a law that a man could borrow by pledging his father's mummy. To outdo the kings before him he built a pyramid of brick with an inscription saying it was made from mud drawn up on poles from the bottom of a lake, and that it surpassed the stone pyramids as Zeus surpasses the other gods.|herodotus2|Herodotus 2.136
+eg-anysis|The blind king in the marshes|When the Ethiopian Sabacos invaded Egypt, the blind king Anysis fled to the marshes and hid for fifty years on an island he built of ash and earth, which Egyptians brought him secretly with his food. When Sabacos left Egypt Anysis came back to rule, and his island, called Elbo, could not be found again for centuries.|herodotus2|Herodotus 2.137 and 2.140
+eg-typhonass|Typhon flees on an ass|Plutarch reports a story that after the battle with Horus, Typhon (Seth) fled for seven days on an ass and, once safe, fathered two sons, Hierosolymus and Judaeus. Plutarch says plainly that those who tell this are dragging Jewish history into the myth.|plutarchisis|Plutarch, On Isis and Osiris 31
+eg-onuris|Onuris complains to Nectanebo|King Nectanebo dreamt that Isis sat on a papyrus boat surrounded by the gods, and the god Onuris complained that his temple at Sebennytos was unfinished. The king set the sculptor Petesis to finish the inscriptions, but Petesis got drunk and went after a girl instead, and the papyrus breaks off; the story was read as a sign that Egypt's last native king had failed the gods.|nectanebodream|The Dream of Nectanebo (UPZ I 81)
+eg-nectaneboammon|Nectanebo, father of Alexander|When the last pharaoh Nectanebo saw by his magic that Egypt would fall to the Persians, he fled in disguise to Macedonia. There he cast horoscopes for Queen Olympias and visited her at night in the shape of the god Ammon, so that Alexander the Great was secretly the son of an Egyptian king; years later Alexander pushed him into a pit and he died revealing the secret.|alexanderromance|Alexander Romance 1.1–14
+#mesopotamia
+me-enlilbani|The gardener on the throne|King Erra-imitti of Isin, to avert an evil omen, set the gardener Enlil-bani on his throne as a substitute king and put the royal crown on his head. Erra-imitti then died in his palace while sipping hot broth, and the gardener refused to give up the throne and reigned as king.|earlykings|Chronicle of Early Kings (ABC 20)
+me-nabonidusdream|Marduk appears to Nabonidus|At the start of his reign Nabonidus saw Marduk and the moon god Sin in a dream, and Marduk ordered him to rebuild Sin's temple at Harran. When the king objected that the Medes held the city, Marduk told him that in the third year Cyrus, his young servant, would scatter them, and so it happened.|nabonidussippar|Sippar Cylinder of Nabonidus, column 1
+me-sacaea|The Sacaea, when servants rule|Berossus wrote that every year in Babylon there was a five-day festival called Sacaea, when masters obeyed their servants. One of the household was dressed in a robe like the king's and led about the house as its ruler, called the zoganes.|berossus|Berossus, Babyloniaca book 1, quoted by Athenaeus 14.639c
+me-mardukreturn|Nebuchadnezzar brings Marduk home from Elam|Marduk's statue had been carried off to Elam. King Nebuchadnezzar I marched against Elam in the burning heat of summer, when the axes glowed like fire and the horses faltered, defeated the Elamite king at the river Ulaya and brought Marduk back to Babylon in triumph.|shittimarduk|Kudurru of Šitti-Marduk (BM 90858)
+me-semiramisindia|Semiramis' false elephants|To fight King Stabrobates of India, who had great numbers of elephants, Semiramis had the hides of black oxen sewn into elephant shapes and fitted over camels. At first the Indians' horses shied, but the real elephants broke her army; she was wounded by the Indian king's arrow and fled home with a third of her troops.|diodorus|Diodorus Siculus 2.16–19 (after Ctesias)
+me-bactra|Semiramis takes the citadel of Bactra|Semiramis was the wife of Onnes, an officer of King Ninus, when Ninus besieged Bactra. She designed a dress that hid whether the wearer was man or woman, climbed the cliffs with a band of soldiers and took the citadel; Ninus wanted her for himself, and when Onnes refused to give her up he hanged himself.|diodorus|Diodorus Siculus 2.5–6 (after Ctesias)
+#canaan
+ca-purple|Heracles' dog finds the purple|On the shore of Tyre Heracles' dog bit into a murex shell and its mouth was stained a brilliant purple. The nymph Tyros, whom Heracles loved, asked him for a robe of that colour, and so the Tyrians discovered the purple dye that made their city famous.|pollux|Julius Pollux, Onomasticon 1.45–49
+ca-emesastone|The black stone of Emesa|At Emesa in Syria the sun god Elagabal was worshipped as a great black stone, round below and pointed above, which the people said had fallen from heaven. The young priest who became emperor carried it to Rome, built it a temple and even 'married' it to the goddess Urania brought from Carthage.|herodian|Herodian 5.3.4–5 and 5.6.3–5
+ca-eshmun|Eshmun and Astronoe|Eshmun, a beautiful young hunter of Beirut, was loved by the goddess Astronoe, the mother of the gods. When she pursued him he maimed himself with an axe to escape her; grieving, she revived him with life-giving warmth and made him a god, whom the Phoenicians call Eshmun and the Greeks Asclepius.|vitaisidori|Damascius, Life of Isidore (in Photius, Bibliotheca, codex 242)
+ca-movingstatue|The statue that moved by itself|In the temple of the Syrian goddess at Hierapolis a bearded, clothed statue of Apollo gave oracles by moving on its own: when it wished to speak it stirred on its throne, the priests lifted it and it drove them where it chose. Lucian says he once saw it leave the priests and rise up into the air.|deasyria|Lucian, On the Syrian Goddess 36–37
+#hittite
+hi-hattusilieuphrates|Hattusili crosses the Euphrates like Sargon|King Hattusili I boasted that he crossed the Euphrates on foot with his army, a deed no one had done since Sargon of Akkad. But where Sargon had spared the city of Hahhum, Hattusili burned it, sent its smoke up to the gods and harnessed its king to a cart.|hattusiliannals|Annals of Hattusili I (CTH 4)
+#greek
+gr-codrus|Codrus dies for Athens|When the Dorians invaded Attica, the oracle told them they would take Athens if they did not kill its king. King Codrus put on rags, went out to the enemy lines as a woodcutter, picked a quarrel and was killed; when the Dorians learned whom they had slain they gave up the war.|leocrates|Lycurgus, Against Leocrates 84–87
+gr-epimenides|Epimenides sleeps fifty-seven years|The Cretan Epimenides, sent by his father to look for a sheep, lay down in a cave at noon and slept for fifty-seven years. When he woke he looked for the sheep, found everything changed and his younger brother an old man, and afterwards he was honoured as a seer who purified Athens of a plague.|diogeneslaertius|Diogenes Laertius 1.109–115
+gr-empedocles|Empedocles and the crater of Etna|One story told that the philosopher Empedocles, wanting people to believe he had become a god, leapt into the crater of Etna. The volcano threw back one of his bronze sandals and gave him away; Diogenes, who records several other accounts of his death, also notes the critics who denied the tale.|diogeneslaertius|Diogenes Laertius 8.67–72
+gr-sagestripod|The golden tripod of the Seven Sages|Ionian fishermen hauled up a golden tripod in their net, and the Delphic oracle said it must go to the wisest. It was given to Thales, who sent it to another sage, and it passed round all the Seven Sages until it came back to Thales, who dedicated it to Apollo.|diogeneslaertius|Diogenes Laertius 1.27–33
+gr-ringgyges|The ring of Gyges|A shepherd, the ancestor of Gyges the Lydian, who served the king of Lydia, found a chasm opened by an earthquake, and in it a bronze horse containing a giant corpse with a gold ring. Turning the ring made him invisible, so he went to the palace, seduced the queen, killed the king and took the throne; Glaucon tells the story to ask whether anyone would stay just if he could never be seen.|platorepublic|Plato, Republic 2.359c–360b
+gr-metals|The Phoenician tale of the metals|Socrates proposes that the citizens be told a 'noble lie': they were all formed and raised inside the earth, their mother, and so are brothers. But the god mixed gold into those fit to rule, silver into the guardians and iron and bronze into farmers and craftsmen, and an oracle says the city will fall when it is guarded by iron or bronze.|platorepublic|Plato, Republic 3.414b–415d
+gr-lycurguslaws|Delphi greets Lycurgus|When the Spartan Lycurgus entered the shrine at Delphi, the Pythia greeted him, saying she was in doubt whether to call him a god or a man, but thought him rather a god. Some said she also gave him the laws of Sparta, though the Spartans themselves said he brought them from Crete.|herodotus1|Herodotus 1.65
+gr-othryades|The battle of the three hundred champions|Sparta and Argos agreed to settle their quarrel over Thyrea by a fight of three hundred picked men on each side. At nightfall only two Argives and one Spartan, Othryades, were left alive; the Argives ran home to report victory, but Othryades stayed, stripped the dead and set up a trophy, and both sides claimed the win, so a full battle followed which Sparta won.|herodotus1|Herodotus 1.82
+#chinese
+ch-dongfeng|Dong Feng's apricot grove|The physician Dong Feng lived on Mount Lu and took no money from the sick; instead he asked each person he cured to plant apricot trees, five for a grave illness and one for a slight one. In a few years a forest of more than a hundred thousand trees grew up, and he traded its apricots for grain to feed the poor, while tigers guarded the grove against thieves.|shenxian|Ge Hong, Shenxian zhuan, life of Dong Feng
+ch-zhaosheng|Zhang Daoling tests Zhao Sheng|The Celestial Master Zhang Daoling put his disciple Zhao Sheng through seven trials of patience, chastity and courage before teaching him. In the last, he led his followers to a peach tree growing from a cliff above an abyss, and only Zhao Sheng dared to leap down to it and gather the peaches, proving that he was ready for the secret teaching.|shenxian|Ge Hong, Shenxian zhuan, life of Zhang Daoling
+ch-maonu|Maonü, the hairy woman of Mount Hua|Hunters on Mount Hua saw a woman whose body was covered in hair, who leapt over ravines as if flying. She said she had been a palace lady of the First Emperor of Qin and fled to the mountains when the dynasty fell; an old man taught her to eat pine needles, so that she never again felt hunger or cold, and she had lived there for more than a century and a half.|liexian|Liexian zhuan, life of Maonü
+ch-heartswap|Bian Que exchanges two men's hearts|Two men, Gong Hu of Lu and Qi Ying of Zhao, came to the physician Bian Que; one had a strong will but weak spirit, the other the reverse. Bian Que gave them a drugged wine, opened their chests and exchanged their hearts, and when they woke each went home to the other's house, so that the two wives quarrelled until Bian Que explained what he had done.|liezi|Liezi, chapter 5 (Tang wen)
+ch-deerdream|The woodcutter of Zheng and the hidden deer|A woodcutter of Zheng killed a deer and hid it in a ditch under leaves, but forgot the place and decided he had only dreamt it. A passer-by who heard him muttering found the deer and took it home, and the dispute that followed, over who had dreamt and who had not, was taken to a judge, who divided the deer between them.|liezi|Liezi, chapter 3 (King Mu of Zhou)
+ch-autumnfloods|The River Lord meets the god of the North Sea|In the autumn floods the Lord of the Yellow River swelled until he could not tell an ox from a horse on the far bank, and he thought all the beauty of the world was his. Going east he came to the North Sea and saw no end to it, and he sighed before Ruo, god of the sea, who taught him how small any single thing is within heaven and earth.|zhuangzi|Zhuangzi, chapter 17 (Autumn Floods)
+ch-dijiang|Dijiang, the god without a face|On Mount Tian in the west lives a god shaped like a yellow sack, red as cinnabar fire, with six legs and four wings. It is a formless blur with no face or eyes, yet it understands singing and dancing, and its name is Dijiang.|shanhaijing|Shanhaijing, Classic of the Western Mountains, Mount Tian
+ch-jinteng|The metal-bound coffer|When King Wu of Zhou fell ill after the conquest of Shang, his brother the Duke of Zhou prayed to their royal ancestors to take his own life instead, and the written prayer was locked in a coffer bound with metal; the king recovered. Years later, when the Duke was under suspicion, a great storm flattened the harvest, and young King Cheng opened the coffer, read the prayer and wept, whereupon the wind turned back and the grain stood up again.|shujing|Book of Documents, 'The Metal-Bound Coffer' (Jin teng)
+ch-foxscholar|The fox scholar who visited Zhang Hua|A spotted fox that had lived a thousand years before a royal tomb of Yan turned itself into a brilliant young scholar and went to debate with the minister Zhang Hua, who could not answer him. Suspecting a spirit, Zhang Hua had the ancient grave-pillar of the tomb cut down and burned, and in its light the scholar was revealed as a fox.|soushenji|Gan Bao, Soushen ji, book 18
+ch-lijingrain|Li Jing rides with the rain|Lost while hunting, the young Li Jing sheltered at a great house whose mistress was the mother of dragons; with her sons away, she asked him to ride out on a horse and let one drop fall from a bottle at each place, which would make rain. Grateful to the village that had fed him, he poured twenty drops on it instead, and the land was flooded, for which the dragon mother was punished by heaven.|taipingguangji|Taiping guangji, the tale 'Li Jing' (from the Xu Xuanguai lu)
+ch-peihang|Pei Hang and Yunying at the Blue Bridge|The scholar Pei Hang, thirsty at the Blue Bridge, was given water by an old woman's granddaughter Yunying and asked to marry her. He was told he must first find a jade mortar and pestle and grind the elixir for a hundred days, and when he had done so, with a jade hare helping at night, the two became immortals.|taipingguangji|Taiping guangji, the tale 'Pei Hang' (from Pei Xing's Chuanqi)
+#japanese
+ja-iwanohime|Iwanohime throws the oak leaves into the sea|Empress Iwanohime, famous for her jealousy, went to Kii to gather oak leaves for a palace feast. On the way back she heard that Emperor Nintoku had taken the lady Yatanowaki, threw all the leaves into the sea, and sailed past the palace up the river to Yamashiro, refusing to come home.|kojiki|Kojiki, book 3 (Emperor Nintoku)
+ja-dragonfly|The dragonfly and the land of Akizu|While Emperor Yūryaku was hunting at Yoshino, a horsefly bit his arm, and at once a dragonfly flew down and carried the horsefly off. He made a song in praise of the dragonfly, and from then on the land was called Akizushima, the island of the dragonfly.|kojiki,nihonshoki|Kojiki, book 3 (Emperor Yūryaku)
+ja-tokoyoworm|The god of Tokoyo who was a caterpillar|In the year 644 a man named Ōfube no Ōshi, near the Fuji river in the east, urged people to worship a green caterpillar as the god of Tokoyo, promising wealth and youth to all who did. People threw away their goods and danced in the roads, until Hata no Kawakatsu struck the preacher down, and a song praised him for punishing the god of Tokoyo.|nihonshoki|Nihon Shoki, book 24 (Empress Kōgyoku, 3rd year)
+ja-iwahiboko|Iwa no Ōkami and Ame-no-hiboko contend for Harima|When Ame-no-hiboko came over the sea from Korea and asked the great god Iwa for land, he was offered only the sea, so he stirred the waves with his sword and settled on them. The two gods then raced and contended for the valleys and rivers of Harima, and many place-names there were explained by their contest.|harimafudoki|Harima Fudoki, entries on the land-contest of Iwa no Ōkami and Ame-no-hiboko
+ja-yoshifuji|Kaya no Yoshifuji, husband of a fox|Kaya no Yoshifuji of Bitchū was led away by a beautiful woman and lived, as he believed, for years as her husband and the father of a son. His family, searching, prayed to Kannon, and a man with a staff appeared at the place where he was; the foxes fled, and Yoshifuji crawled out from beneath the storehouse, where only days had passed.|konjaku|Konjaku monogatari shū, book 16 (the tale of Kaya no Yoshifuji)
+ja-utage|The oni at the pine grove of the banquet|One moonlit night three young women walked past the pine grove near the Butokuden in the palace grounds, and a handsome man beneath the trees drew one of them aside to talk. When her friends went to look for her they found only her hands and feet, and people said an oni had taken human form and eaten her.|konjaku|Konjaku monogatari shū, book 27 (tales of oni)
+ja-tsunamighost|The wife who came back after the tsunami|A year after the great tsunami, Fukuji Kiyoshi, who had lost his wife and child in it, saw two figures coming through the mist on the beach at night: his wife and a man from the village who had also drowned, whom she had loved before her marriage. She told him she was now married to that man, and when he looked again they were gone.|tono|Yanagita Kunio, Tōno monogatari (1910), tale 99
+ja-aoyagi|Aoyagi, the willow wife|The young samurai Tomotada married Aoyagi, a girl he met in a mountain cottage, and they lived happily for years. One day she cried out in pain and died, telling him that her life was the life of a willow tree, and when he went to her old home he found only three willow stumps, one of them newly cut down.|hearnkwaidan|Lafcadio Hearn, Kwaidan (1904), 'The Story of Aoyagi'
+ja-akinosuke|The dream of Akinosuke|Akinosuke dozed under a great cedar and dreamt he was summoned to the kingdom of Tokoyo, married the king's daughter and governed an island for many years until she died. He woke to find that only moments had passed; his friends had seen a yellow butterfly carried off by an ant, and when they dug at the roots of the cedar they found an ant kingdom laid out just as in his dream.|hearnkwaidan|Lafcadio Hearn, Kwaidan (1904), 'The Dream of Akinosuke'
+#indian
+in-vrkasura|Vṛka and the boon of the burning hand|The demon Vṛka cut his own flesh in sacrifice until Śiva granted him the power to kill anyone by touching their head, and he at once tried it on Śiva, who fled. Viṣṇu came to him as a young brahmin student, said the boon was surely false, and persuaded Vṛka to test it on his own head, so that he fell dead.|bhagavata|Bhāgavata Purāṇa 10.88
+in-citraketu|Citraketu is cursed to become Vṛtra|King Citraketu's only son was poisoned by his jealous queens, and the sages showed him that the boy's soul felt no bond with him, so he turned to devotion and became a lord of the Vidyādharas. Flying past Śiva's assembly, he laughed to see the god embracing Pārvatī in public, and she cursed him to be reborn as a demon: he became Vṛtra, the great enemy of Indra.|bhagavata|Bhāgavata Purāṇa 6.14–17
+in-vatapi|Agastya digests Vātāpi|The demon Ilvala used to cook his brother Vātāpi as a ram, feed him to brahmin guests and then call him back, so that Vātāpi burst out of their bellies and killed them. When Agastya came seeking wealth for his wife Lopāmudrā, he ate the meal and digested Vātāpi completely, and when Ilvala called his brother nothing came forth, so the terrified demon gave the sage what he asked.|epics|Mahābhārata 3.94–97
+in-yavakrita|Yavakrīta tries to learn the Veda without a teacher|Jealous of a rival's learning, Yavakrīta performed terrible austerities to make Indra grant him knowledge of the Vedas without study. Indra came as an old man throwing handfuls of sand into the Ganges to build a dam, and when Yavakrīta laughed at the folly, Indra showed him that his own plan was just as foolish; later his arrogance brought about his death.|epics|Mahābhārata 3.135–139
+in-kabandha|Kabandha, the headless giant|Searching for Sītā, Rāma and Lakṣmaṇa were seized by Kabandha, a monster with no head, a mouth in his belly and arms many miles long. They cut off his arms, and as he died he asked to be burned; from the pyre rose a shining celestial being who told them to seek the monkey Sugrīva and the ascetic woman Śabarī.|epics|Rāmāyaṇa, Araṇyakāṇḍa (book 3), the Kabandha episode
+in-putraka|Putraka and the founding of Pāṭaliputra|Prince Putraka, fleeing from treacherous kin, found two brothers quarrelling over a magic bowl, staff and pair of shoes. He told them to race for the prize, put on the shoes and flew away with all three, and after winning the princess Pāṭalī he used the staff to raise the city of Pāṭaliputra.|kathasaritsagara|Somadeva, Kathāsaritsāgara 1.3
+in-lionmakers|The brahmins who brought a lion to life|Four brahmin friends set out to make their fortune: three were learned and one had only good sense. Finding the bones of a lion, the scholars proudly put it back together, gave it skin and flesh and breathed life into it, while the sensible one climbed a tree; the lion woke and ate the three scholars.|panchatantra|Pañcatantra, book 5
+in-mahajanaka|Prince Mahājanaka swims the ocean|The Bodhisatta as Prince Mahājanaka sailed to seek his fortune, and when his ship sank he swam for seven days without despair until the sea goddess Maṇimekhalā carried him to safety. He became king of Mithilā, but later, seeing a mango tree stripped of its fruit, renounced his kingdom for the life of an ascetic.|jatakas|Jātaka 539 (Mahājanaka Jātaka)
+in-siruttondar|Siruttondar's sacrifice|Siruttondar, a general who became a devotee of Śiva, never ate until he had fed one of the god's servants. Śiva came as a fearsome ascetic and demanded a curry made from the only son of the house, cooked by the parents themselves; they obeyed, and when the guest told them to call their son to eat, the boy came running home alive.|periyapuranam|Cēkkiḻār, Periya Purāṇam, life of Siruttoṇṭar
+in-pandukabhaya|Paṇḍukābhaya and the yakkhinī mare|It was foretold that the son of Princess Cittā would kill his uncles, so he was hidden at birth and grew up in secret. He tamed a yakkhinī named Cetiyā who roamed as a mare with a red mark, and riding her into battle he defeated his uncles and founded Anurādhapura as his capital.|mahavamsa|Mahāvaṃsa, chapters 9–10
+#celtic
+ce-ruadan|Ruadán and the first keening in Ireland|Ruadán, son of Bres and of Brig, daughter of the Dagda, was sent by the Fomoiri to kill the smith Goibniu. He snatched a spear from the forge and wounded the smith, but Goibniu drew it out and killed him with it, and Brig came and keened for her son, the first keening and wailing heard in Ireland.|moytura|Cath Maige Tuired, the Ruadán episode
+ce-caladbolg|Fergus cuts the tops off the hills|In the last battle of the Táin, Fergus raised his sword Caladbolg to strike Conchobar, but Cormac Cond Longas stopped him. Turning his fury aside, Fergus struck the hills instead and cut the tops off three of them, which are still pointed out in Meath.|tain|Táin Bó Cúailnge, the final battle
+ce-tuag|Tuag and the wave|Tuag was a maiden reared at Tara, and Manannán sent the druid Fer Fí in the shape of a woman to bring her to him. The druid laid her asleep on the shore while he went to prepare, but a great wave came up and drowned her, and the estuary where she died was called Tuag Inbir.|dindshenchas|Dindshenchas, the poem on Tuag Inbir
+ce-teyrnon|Teyrnon finds the child|Every May Eve the mare of Teyrnon, lord of Gwent Is Coed, foaled, and every time the foal vanished. One year he kept watch, and when a great claw reached through the window to seize the foal he cut off the arm, and at the door he found a baby boy wrapped in silk, whom he raised and later returned to Pwyll and Rhiannon as their lost son Pryderi.|mabinogi|Four Branches of the Mabinogi, first branch (Pwyll)
+ce-benlli|Germanus and the tyrant Benlli|Saint Germanus came to the fortress of the tyrant Benlli and was refused entry, but a poor servant named Cadell gave him shelter and killed his only calf to feed him; in the morning the calf was alive again. When Benlli still refused, fire fell from heaven and burned the citadel with all who were in it, and Cadell was made king in his place.|historiabrittonum|Historia Brittonum §§32–35
+ce-ferrex|Ferrex and Porrex|King Gorboduc's two sons, Ferrex and Porrex, quarrelled over the succession, and Porrex killed his brother. Their mother Judon, who loved the dead son more, went into Porrex's chamber as he slept and with her maids cut him to pieces, and Britain fell into civil war under five kings.|geoffrey|Geoffrey of Monmouth, History of the Kings of Britain 2.16
+ce-morvidus|Morvidus and the sea monster|Morvidus was a brave but monstrously cruel king of Britain. When a beast came out of the Irish Sea and began devouring the people of the coast, he went out alone to fight it, and after he had used up all his weapons the monster swallowed him whole.|geoffrey|Geoffrey of Monmouth, History of the Kings of Britain 3.15
+ce-islandliving|The island where no one could die|Gerald of Wales heard of a lake in the north of Munster with two islands, and on the smaller one no one could ever die. The very old and the dying who were carried there lingered in suffering, longing for death, until they were taken back to the mainland, where at last they could die.|geraldtopographia|Gerald of Wales, Topography of Ireland, distinction 2
+#roman
+ro-fortunaservius|Fortuna's veiled statue|The goddess Fortuna loved King Servius Tullius and came to him at night through a little window, which gave its name to the Porta Fenestella. After he was murdered, her statue in his temple was kept veiled in togas, and Ovid offers the story that the goddess could not bear to look upon his death.|fasti|Ovid, Fasti 6.569–636
+ro-caeculus|Caeculus, born from the hearth|Among the Italian allies of Turnus was Caeculus, founder of Praeneste, a son of Vulcan who had been found as a baby beside a hearth fire. He led a band of country warriors who went into battle with one foot bare.|aeneid|Virgil, Aeneid 7.678–690
+ro-fordicidia|Numa and the sacrifice of pregnant cows|In a time of barren fields and miscarrying herds, King Numa slept on the fleeces of sacrificed sheep in a grove of Faunus, and the god spoke a riddle: with the death of a cow, two lives must be given. Egeria explained that a pregnant cow was meant, and so began the Fordicidia, the April sacrifice of cows in calf to Earth.|fasti|Ovid, Fasti 4.629–672
+ro-phantomaeneas|Juno's phantom Aeneas|To save Turnus from death, Juno made a phantom of Aeneas out of mist and sent it to taunt him on the battlefield. Turnus chased it onto a ship, Juno cut the mooring rope, and he was carried out to sea, ashamed and wishing to kill himself, while the battle went on without him.|aeneid|Virgil, Aeneid 10.633–688
+ro-versacrum|The sacred spring|In times of great danger the ancient Italians vowed to the gods all that was born in a coming spring. The children born that year were dedicated and, when grown, sent out of the land to found new homes, which is how Dionysius explains the migrations of the Aborigines and other peoples of early Italy.|dionhal|Dionysius of Halicarnassus, Roman Antiquities 1.16
+ro-numabooks|The books found in Numa's tomb|In 181 BCE a scribe digging on his land on the Janiculum found two stone chests, one said to be the coffin of King Numa, the other holding books that looked newly written. The praetor judged that they would undermine religion, and the Senate ordered them burned in public.|plinynh|Pliny the Elder, Natural History 13.84–87
+#persian
+pe-hamavaran|Kay Kavus in Hamavaran|King Kay Kavus married Sudabeh, daughter of the king of Hamavaran, and her father invited him to a feast and then threw him into a mountain prison. Sudabeh chose to share her husband's captivity, and Rostam marched with an army, defeated Hamavaran and its allies and brought the king home.|shahnameh|Ferdowsi, Shahnameh, reign of Kay Kavus (the war of Hamavaran)
+pe-twelverokh|The battle of the twelve champions|When the armies of Iran and Turan faced each other in a long stalemate, the two commanders, Goudarz and Piran, agreed that the war be settled by single combats. Twelve pairs of heroes fought, every Iranian champion won, and at the end the old Goudarz killed Piran, the noblest of Afrasiyab's men.|shahnameh|Ferdowsi, Shahnameh, reign of Kay Khosrow (the Twelve Combats)
+pe-lonbak|Bahram Gur, Lonbak and Baraham|Disguised as a traveller, King Bahram Gur was turned away by the miser Baraham but welcomed by Lonbak the water-carrier, who sold his water-skin to feast his guest. The king took Baraham's hoarded wealth and gave it to the generous poor man.|shahnameh|Ferdowsi, Shahnameh, reign of Bahram Gur
+pe-shoemaker|Anushirvan and the shoemaker's son|When King Anushirvan needed money for his war with Rum, a rich shoemaker offered to lend all of it, asking only that his son be allowed to train as a royal scribe. The king refused and sent the money back, saying that if a merchant's son became a scribe the order of the classes would be overturned.|shahnameh|Ferdowsi, Shahnameh, reign of Anushirvan (Kasra)
+pe-givkhosrow|Giv searches seven years for Kay Khosrow|The hero Goudarz dreamt that the young Kay Khosrow, son of the murdered Siyavash, was alive in Turan, and his son Giv went to look for him alone. For seven years Giv wandered, until he found the youth by a spring, and with his mother Farangis they fled, Kay Khosrow riding his father's horse across the river Jeyhun without a boat.|shahnameh|Ferdowsi, Shahnameh, reign of Kay Kavus (the search for Kay Khosrow)
+pe-shapurhide|Shapur sewn into an ass's skin|King Shapur went into the land of Rum disguised as a merchant to spy, but he was recognized, sewn into the raw hide of an ass and imprisoned. A slave girl of Iranian birth softened the hide with warm milk, freed him and fled with him back to Iran, where he gathered an army and took his revenge.|shahnameh|Ferdowsi, Shahnameh, reign of Shapur II
+pe-kayd|Kayd of Hind and his four wonders|Kayd, a king of India, was troubled by ten dreams, and the sage Mehran told him they foretold the coming of Iskandar. To avoid war Kayd sent the conqueror his four wonders: his daughter, a philosopher, a physician and a cup that could never be emptied.|shahnameh|Ferdowsi, Shahnameh, reign of Iskandar
+#mesoamerica
+mx-drunkman|Tezcatlipoca as a drunken man|Moctezuma sent sorcerers to stop the Spaniards with spells, but on the road they met a man who seemed drunk, dressed like a man of Chalco. He rebuked them, and when he made them look back they saw all the temples of Mexico burning; they knew him for Tezcatlipoca and returned in despair.|aztec|Florentine Codex, book 12, chapter 13
+mx-tlazolteotl|Tlazolteotl, the eater of filth|Tlazolteotl was the goddess of lust and of filth, and she was also the one who could take filth away. A person who had sinned could confess once in life before her priest and, after a penance, be freed of the offense, for she was said to eat the filth of human beings.|aztec|Florentine Codex, book 1, chapter 12
+mx-ixtab|Ixtab and the paradise of the hanged|Landa reported that the Maya of Yucatán believed the good went after death to a place of delight under a great shading tree, while the wicked went down to Mitnal. Those who hanged themselves were also said to go to paradise, carried there by a goddess of the gallows called Ixtab.|landa|Diego de Landa, Relación de las cosas de Yucatán, the section on beliefs about the afterlife
+mx-palenquetriad|The births of the Palenque Triad|The inscriptions of the Cross Group at Palenque tell that, in a time long before the present world began, a primordial mother of the gods gave birth to three patron gods, known to scholars as GI, GII and GIII. King Kinich Kan Bahlam built a shrine for each and dedicated them in 692 CE, linking his own rule to these divine births.|palenquecross|Palenque, Tablet of the Temple of the Cross (and the companion tablets of the Cross Group)
 `;
 
 // Myths catalogue, part 3
