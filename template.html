@@ -183,6 +183,7 @@ const subBox=(src,big)=>`<section class="sub-box" id="subscribe"><span class="k"
 <form class="sub-form" data-sub="${src}"><input type="email" name="email" required placeholder="Your email address" autocomplete="email" aria-label="Email address"><button type="submit">Send me the guide</button><span class="hp"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></span>
 <div class="sub-int" style="flex-basis:100%">${INTS.map(([k,l])=>`<label><input type="checkbox" name="int" value="${k}">${l}</label>`).join("")}</div></form>
 <p class="sub-fine">Optional: tick what interests you most. One email a week at most, never shared or sold, unsubscribe with one click.</p><div class="sub-res"></div></section>`;
+const fold=x=>String(x||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[ʻʼʿʾ’']/g,"").toLowerCase();
 const MY=(()=>{const L=[],B={};let t=null;(MS.myths||"").split("\n").forEach(l=>{l=l.trim();if(!l||l.startsWith("//"))return;if(l[0]==="#"){t=l.slice(1).trim();return}
  const f=l.split("|");if(f.length<5||!t)return;const m={id:f[0],t,title:f[1],sum:f[2],src:f[3].split(",").map(x=>x.trim()).filter(Boolean),refs:f[4]};if(B[m.id])return;B[m.id]=m;L.push(m)});
  L.sort((a,b)=>a.title.localeCompare(b.title));return {L,B,by:t=>L.filter(m=>m.t===t),inText:id=>L.filter(m=>m.src.includes(id))}})();
@@ -239,8 +240,8 @@ const views={
   ${au.length?`<section class="step" id="s-read"><span class="num">${++n}</span><h2>Read further: the leading scholars</h2><p class="sub">${au.length} renowned authors and translators on ${esc(t.name)}, with their key books. <a href="#library-${id}">See all in the Library ›</a></p>
   <div class="grid">${au.slice(0,9).map(authCard).join("")}</div>${au.length>9?`<p><a class="cta ghost" href="#library-${id}">All ${au.length} authors and ${au.reduce((x,a)=>x+a.works.length,0)} works ›</a></p>`:""}</section>`:""}
   ${id==="norse"?pronGuide():""}`},
- texts(q){const f=(q||"").toLowerCase();const trad=state.trad;
-  const list=MS.texts.filter(t=>(!trad||t.t===trad)&&(!f||[t.name,t.what,t.context,t.scholars,t.who,T(t.t).name].join(" ").toLowerCase().includes(f))).sort((a,b)=>a.yr-b.yr);
+ texts(q){const f=fold(q);const trad=state.trad;
+  const list=MS.texts.filter(t=>(!trad||t.t===trad)&&(!f||fold([t.name,t.what,t.context,t.scholars,t.who,T(t.t).name].join(" ")).includes(f))).sort((a,b)=>a.yr-b.yr);
   return `<section><h1>Documents</h1><p class="sub">Every entry gives the date, the oldest surviving copy, where it was found, its setting, and the scholarly view. Sorted oldest first.</p>
   <input class="search" id="q" placeholder="Search: flood, serpent, Odin, Marduk…" value="${esc(q||"")}">
   <div class="chips"><a class="chip ${!trad?"on":""}" href="#texts" data-tr="">All</a>${MS.traditions.map(t=>`<a class="chip ${trad===t.id?"on":""}" href="#texts" data-tr="${t.id}">${esc(t.name)}</a>`).join("")}</div>
@@ -289,18 +290,18 @@ const views={
  scholars(){return views.library("")},
  scholarsOld(){return `<section><h1>Scholars and books</h1><p class="sub">University historians, archaeologists and philologists whose published work this site summarises. Where they disagree, the entries say so.</p>
   <div class="cols">${MS.scholars.map(g=>`<div class="card"><span class="k">${esc(g[0])}</span>${g[1].map(s=>`<p><b style="color:var(--fg)">${esc(s[0])}</b> — ${esc(s[1])}</p>`).join("")}</div>`).join("")}</div></section>`},
- myths(tag){tag=tag||"";const q=(state.myq||"").toLowerCase();const L=MY.L.filter(m=>(!tag||m.t===tag)&&(!q||[m.title,m.sum,m.refs].join(" ").toLowerCase().includes(q)));
+ myths(tag){tag=tag||"";const qw=fold(state.myq).split(/\s+/).filter(Boolean);const L=MY.L.filter(m=>(!tag||m.t===tag)&&(!qw.length||(h=>qw.every(w=>h.includes(w)))(m._f||(m._f=fold([m.title,m.sum,m.refs,T(m.t)?T(m.t).name:""].join(" "))))));
   const c={};MY.L.forEach(m=>c[m.t]=(c[m.t]||0)+1);
   const body=`<p class="sub">${L.length} myths${tag?" in "+esc(T(tag).name):""}, A–Z</p><div class="grid">${L.slice(0,300).map(mythCard).join("")||"<p>No matches.</p>"}</div>${L.length>300?`<p class="sub">Showing 300 of ${L.length} — search or pick a mythology to narrow.</p>`:""}`;
   return `<section><h1>Myths</h1><p class="lede">${MY.L.length} individual myths and legends, each told briefly and tied to the ancient documents it comes from, with exact references so you can read the source yourself.</p>
-  <p><a class="cta ghost" href="#chronicle">See them in historical order ›</a></p>
+  <p><a class="cta ghost" href="#chronicle">See them in historical order ›</a> <a class="cta ghost" href="#myth-random">Surprise me ›</a></p>
   <input id="myq" class="search" placeholder="Search myths, gods, heroes…" value="${esc(state.myq||"")}" style="width:100%;padding:.7rem 1rem;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:1rem;margin:.5rem 0 1rem">
   <div class="chips"><a class="chip ${!tag?"on":""}" href="#myths">All</a>${MS.traditions.filter(t=>c[t.id]).map(t=>`<a class="chip ${tag===t.id?"on":""}" href="#myths-${t.id}">${esc(t.name)} <span style="opacity:.6">${c[t.id]}</span></a>`).join("")}</div>
   <div id="myres">${body}</div></section>`},
  myth(id){const m=MY.B[id];if(!m)return views.myths();const L=MY.by(m.t),k=L.indexOf(m),pv=L[k-1],nx=L[k+1];const docs=m.src.map(X).filter(Boolean);
   const rel=MY.L.filter(x=>x!==m&&x.src.some(s=>m.src.includes(s))).slice(0,6);
   return `<section><a class="back" href="#myths-${m.t}">← ${esc(T(m.t).name)} myths</a><div class="crumb">Myth ${k+1} of ${L.length} in <a href="#t-${m.t}">${esc(T(m.t).name)}</a>, A–Z</div><span class="k" style="display:block;margin-top:1rem">${esc(T(m.t).name)}</span><h1>${esc(m.title)}</h1>
-  <p class="lede">${esc(m.sum)}</p><dl class="f"><dt>Where to read it</dt><dd>${esc(m.refs)}</dd></dl>
+  <p class="lede">${esc(m.sum)}</p><dl class="f"><dt>Where to read it</dt><dd>${esc(m.refs)}</dd>${(()=>{const o=docs.filter(d=>typeof d.yr==="number").sort((a,b)=>a.yr-b.yr)[0];return o?`<dt>Oldest source here</dt><dd>${esc(o.name)}: ${esc(o.date)} (this is the date the <a href="#chronicle-${m.t}">Chronicle</a> uses; the story itself may be older)</dd>`:""})()}</dl>
   ${docs.length?`<h2>The source documents</h2><div class="list">${docs.map(textCard).join("")}</div>`:""}
   ${rel.length?`<h2>Other myths from the same sources</h2><div class="grid">${rel.map(mythCard).join("")}</div>`:""}
   ${pager(pv?["#myth-"+pv.id,pv.title]:null,nx?["#myth-"+nx.id,nx.title]:null,["#myths-"+m.t,T(m.t).name+" myths"])}</section>`},
@@ -326,12 +327,12 @@ const views={
   <p class="sub">The date is when the story is first written down or recorded, not when it was first told; many myths are much older than their oldest copy.</p>
   <div class="chips"><a class="chip ${!tag?"on":""}" href="#chronicle">All</a>${MS.traditions.filter(t=>c[t.id]).map(t=>`<a class="chip ${tag===t.id?"on":""}" href="#chronicle-${t.id}">${esc(t.name)}</a>`).join("")}</div>
   ${ER.map(([a,b,name,note],i)=>{const g=L.filter(([y])=>y>=a&&y<b);if(!g.length)return"";return `<details class="era" ${i<2||tag?"open":""}><summary><b>${name}</b> <span class="sub">· ${g.length} myths</span></summary><p class="sub">${note}</p><ul class="works">${g.map(([y,m])=>`<li><span class="yr">${fy(y)}</span> <a href="#myth-${m.id}"><b>${esc(m.title)}</b></a> <span class="kind">${esc(T(m.t)?T(m.t).name:m.t)}</span></li>`).join("")}</ul></details>`}).join("")}</section>`},
- library(tag){tag=tag||"";const q=(state.libq||"").toLowerCase();const mode=state.libmode||"authors";
+ library(tag){tag=tag||"";const q=fold(state.libq);const mode=state.libmode||"authors";
   const inTag=a=>!tag||a.tags.includes(tag);
   let body;
-  if(mode==="authors"){const L=LIB.A.filter(a=>inTag(a)&&(!q||[a.name,a.role,a.why,a.works.map(w=>w.title).join(" ")].join(" ").toLowerCase().includes(q))).sort((a,b)=>a.name.split(" ").slice(-1)[0].localeCompare(b.name.split(" ").slice(-1)[0]));
+  if(mode==="authors"){const L=LIB.A.filter(a=>inTag(a)&&(!q||fold([a.name,a.role,a.why,a.works.map(w=>w.title).join(" ")].join(" ")).includes(q))).sort((a,b)=>a.name.split(" ").slice(-1)[0].localeCompare(b.name.split(" ").slice(-1)[0]));
    body=`<p class="sub">${L.length} authors</p><div class="grid">${L.slice(0,240).map(authCard).join("")||"<p>No matches.</p>"}</div>${L.length>240?`<p class="sub">Showing 240 of ${L.length} — search or pick a mythology to narrow.</p>`:""}`}
-  else{const L=LIB.W.filter(w=>inTag(w.a)&&(!q||[w.title,w.a.name].join(" ").toLowerCase().includes(q))).sort((a,b)=>a.y-b.y);
+  else{const L=LIB.W.filter(w=>inTag(w.a)&&(!q||fold([w.title,w.a.name].join(" ")).includes(q))).sort((a,b)=>a.y-b.y);
    body=`<p class="sub">${L.length} works, oldest first</p><ul class="works">${L.slice(0,400).map(w=>`<li><span class="yr">${w.y}</span> <b>${esc(w.title)}</b> — <a href="#author-${w.a.id}">${esc(w.a.name)}</a><span class="kind">${KIND[w.k]}</span>${wlink(w)}</li>`).join("")||"<li>No matches.</li>"}</ul>${L.length>400?`<p class="sub">Showing 400 of ${L.length} — search or pick a mythology to narrow.</p>`:""}`}
   return `<section><h1>Library</h1><p class="sub">${LIB.A.length} renowned scholars, translators and editors, and ${LIB.W.length} of their key works, across every mythology on this site. Each work links to a library search, and to its DOI where one exists.</p>
   <input class="search" id="lq" placeholder="Search authors and titles: Eliade, Gilgamesh, Edda, Popol Vuh…" value="${esc(state.libq||"")}">
@@ -355,7 +356,7 @@ const views={
   <dt>Wikipedia</dt><dd>Useful for orientation but not used as a source; check what it says against the scholars listed.</dd></dl></section>`}
 };
 const state={trad:""};
-function render(){const h=location.hash.replace(/^#\/?/,"");const i=h.search(/[-\/]/);const r=i>0?h.slice(0,i):h,a=i>0?h.slice(i+1):"";const v=views[r]?r:"home";
+function render(){const h=location.hash.replace(/^#\/?/,"");if(h==="myth-random"&&MY.L.length){location.replace("#myth-"+MY.L[Math.floor(Math.random()*MY.L.length)].id);return}const i=h.search(/[-\/]/);const r=i>0?h.slice(0,i):h,a=i>0?h.slice(i+1):"";const v=views[r]?r:"home";
   $("#app").innerHTML=views[v](a);document.querySelectorAll("#nav a").forEach(x=>{const n=x.getAttribute("href").slice(1);x.classList.toggle("on",n===v||(n==="traditions"&&v==="t")||(n==="texts"&&v==="text")||(n==="parallels"&&v==="parallel")||(n==="features"&&v==="feature")||(n==="library"&&(v==="author"||v==="scholars"))||(n==="myths"&&v==="myth")||(n==="blog"&&v==="post"))});
   if(v==="feature"&&(MS.features||[]).find(x=>x.id===a))markRead("f",a);if(v==="text"&&X(a))markRead("d",a);
   if(v==="myth")markRead("m",a);
