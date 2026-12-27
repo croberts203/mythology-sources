@@ -11306,6 +11306,28 @@ D("meroiticoffering","kush","Meroitic funerary offering tables and stelae",-100,
 D("tirhakahbible","kush","Tirhakah and Cush in the Hebrew Bible (2 Kings 19:9; Isaiah 18 and 37:9)",-700,"Hebrew text, 1st millennium BCE (oldest copy the Great Isaiah Scroll, c. 125 BCE)","Hebrew Bible; Great Isaiah Scroll (1QIsaᵃ), Israel Museum, Jerusalem.","Hebrew",
  "Tirhakah king of Cush marches against Sennacherib during the siege of Jerusalem; Isaiah speaks of the tall, smooth people beyond the rivers of Cush who send envoys by the Nile.","The 25th Dynasty's wars with Assyria in 701 BCE.","Tirhakah is the Kushite pharaoh Taharqa, known from his own monuments.","Robert Morkot; László Török");
 
+// One more tradition, 26 December 2026 (evening): ancient Iberia
+function D(id,t,name,yr,date,copy,lang,what,context,scholars,who,flag){var o={id:id,t:t,name:name,yr:yr,date:date,copy:copy,lang:lang,what:what,context:context,scholars:scholars,who:who};if(flag)o.flag=flag;MS.texts.push(o);}
+MS.traditions.push(
+ { id:"iberian", name:"Iberian, Celtiberian & Lusitanian", region:"Spain and Portugal before and under Rome", span:"c. 600 BCE – 400 CE",
+   intro:"Before and during Roman rule, the peoples of the Iberian peninsula worshipped their own gods: Endovelicus, the healer of southern Portugal; Ataecina, goddess of Turobriga; Nabia and Bandua in the north-west; Lugus among the Celtiberians. Greek and Roman writers added the legend of Tartessos and its long-lived king, and the founding myth of Gargoris and Habis.",
+   evidence:"Hundreds of Latin dedications to native gods, a handful of inscriptions in Lusitanian and Celtiberian, rock shrines, and Greek and Roman historians.",
+   caveat:"Almost all of it is names and offerings; the stories come from outsiders such as Strabo and Justin, and Celtiberian and Lusitanian are only partly understood.",
+   read:[["J. Leite de Vasconcelos, Religiões da Lusitânia (Internet Archive)","https://archive.org/search?query=Religi%C3%B5es+da+Lusit%C3%A2nia"]] }
+);
+D("cabecofraguas","iberian","Cabeço das Fráguas inscription",0,"1st century BCE – 1st century CE","Carved on a rock near the summit of Cabeço das Fráguas, Guarda district, Portugal; in place.","Lusitanian (Latin script)",
+ "A list of animal offerings to native gods: a sheep for Trebopala, a pig for Laebo, a sheep for Trebaruna, a bull for Reue, and others.","Lusitanian hill sanctuary.","One of very few texts in the Lusitanian language; its offerings recall the Roman suovetaurilia.","Jürgen Untermann; Blanca María Prósper");
+D("endovelicus","iberian","Dedications to Endovelicus at São Miguel da Mota",100,"1st–4th century CE","About ninety Latin inscriptions and statues from the sanctuary at São Miguel da Mota, Alandroal, Portugal; Museu Nacional de Arqueologia, Lisbon.","Latin",
+ "Votive altars to the native god Endovelicus, many set up 'by command' or after a vision of the god, by people seeking health.","A native healing sanctuary that flourished under Rome.","The best-documented native god of Roman Hispania.","José Leite de Vasconcelos; José d'Encarnação");
+D("ataecinacurse","iberian","Curse tablet to Ataecina from Mérida",150,"Roman imperial period","Inscribed plaque from Augusta Emerita (Mérida), Spain.","Latin",
+ "A victim of theft asks Ataecina of Turobriga, called Proserpina, to punish whoever stole his clothes.","Roman Lusitania's capital.","Shows a native goddess equated with the Roman queen of the dead and used for justice.","José María Blázquez; Francisco Marco Simón");
+D("fontedoidolo","iberian","Fonte do Ídolo, Braga",50,"1st century CE","Rock-cut shrine over a spring in Braga, Portugal; in place.","Latin",
+ "A carved figure and inscriptions dedicate the spring to Nabia and to Tongoe Nabiagoi, set up by one Celicus Fronto of Arcobriga.","Bracara Augusta, capital of north-western Hispania.","A rare surviving native spring shrine.","José Leite de Vasconcelos; Francisco Marco Simón");
+D("villastar","iberian","Peñalba de Villastar rock inscriptions",-50,"1st century BCE – 1st century CE","Rock face at Peñalba de Villastar, Teruel, Spain; in place.","Celtiberian (Latin script)",
+ "Inscriptions cut in a cliff sanctuary, one invoking Lugus (Luguei), the god known in Ireland as Lug and in Gaul as Lugus.","Celtiberian highlands under Rome.","Direct evidence for a pan-Celtic god in Spain.","Jürgen Untermann; Francisco Marco Simón");
+D("botorrita","iberian","Botorrita bronzes (Contrebia Belaisca)",-100,"c. 100 BCE","Bronze plaques found at Botorrita, Zaragoza, from 1970; Museo de Zaragoza.","Celtiberian and Latin",
+ "The longest Celtiberian text (Botorrita I), probably rules for a sacred precinct, and a Latin bronze (Botorrita II) recording a Roman judgement over water rights.","A Celtiberian town under Roman oversight.","The key Celtiberian document.","Antonio Beltrán and Antonio Tovar (1982); Wolfgang Meid");
+
 // Deep dive: the Egyptian afterlife and the judgment of the dead
 MS.features = MS.features || [];
 MS.features.push({
@@ -20457,6 +20479,22 @@ MS.lib = (MS.lib||"") + `
 1973|Nungal in the Ekur (Archiv für Orientforschung 24)|A
 +calame
 1983|Alcman (edition)|E
+`;
+
+// Library: scholars of ancient Iberian religion (26 December 2026)
+MS.lib = (MS.lib||"") + `
+@leitevasconcelos|José Leite de Vasconcelos|1858–1941|Ethnographer and archaeologist (Lisbon)|iberian|Founder of the study of Lusitanian religion.
+1897|Religiões da Lusitânia (3 vols., 1897–1913)|R
+@untermann|Jürgen Untermann|1928–2013|Linguist (Cologne)|iberian|Edited the pre-Roman inscriptions of Spain and Portugal.
+1975|Monumenta Linguarum Hispanicarum (vols. I–IV, 1975–1997)|T
+@encarnacao|José d'Encarnação|b. 1944|Epigraphist (Coimbra)|iberian|Roman inscriptions of southern Portugal and Endovelicus.
+1984|Inscrições romanas do Conventus Pacensis|T
+@jmblazquez|José María Blázquez|1926–2016|Historian (Madrid)|iberian|Pre-Roman religions of Hispania.
+1975|Diccionario de las religiones prerromanas de Hispania|R
+@marcosimon|Francisco Marco Simón|—|Historian (Zaragoza)|iberian,celtic|Celtiberian religion.
+1998|Die Religion im keltischen Hispanien|B
+@prosper|Blanca María Prósper|—|Linguist (Salamanca)|iberian|Lusitanian language and gods.
+2002|Lenguas y religiones prerromanas del occidente de la Península Ibérica|B
 `;
 
 // Library: Greek, Roman, Celtic, Slavic, Baltic, Finnish
@@ -30751,6 +30789,22 @@ ku-isisosiris|Water and bread for the dead|Meroitic funerary tables call on Wos 
 ku-tirhakah|Tirhakah marches north|In the Bible, Sennacherib hears that Tirhakah king of Cush has come out to fight him while Jerusalem is under siege.|tirhakahbible|2 Kings 19:9; Isaiah 37:9
 ku-landofwings|The land of whirring wings|Isaiah speaks to a tall, smooth-skinned people beyond the rivers of Cush who send envoys by sea in boats of papyrus.|tirhakahbible|Isaiah 18:1–7
 ku-ammonmeroe|Zeus and Dionysus at Meroe|Herodotus heard that the people of Meroe worshipped only Zeus and Dionysus and went to war only when their god's oracle told them to.|herodotus2|Herodotus 2.29
+`;
+
+// Myths of ancient Iberia (added 26 December 2026)
+MS.myths = (MS.myths||"") + `
+#iberian
+ib-fraguas|The offerings at Cabeço das Fráguas|On a Portuguese mountaintop the Lusitanians cut a list of sacrifices into the rock: a sheep for Trebopala, a pig for Laebo, a sheep for Trebaruna and a bull for Reue.|cabecofraguas|Cabeço das Fráguas inscription; Untermann, Monumenta Linguarum Hispanicarum IV
+ib-endovelicus|Endovelicus, the god who commands|Worshippers of the healer Endovelicus set up altars because the god had told them to, in dreams or visions, at his hill sanctuary in the Alentejo.|endovelicus|Dedications from São Miguel da Mota; Leite de Vasconcelos, Religiões da Lusitânia II
+ib-ataecina|Ataecina punishes a thief|A man robbed of his clothes wrote to Ataecina of Turobriga, whom he also called Proserpina, begging her by her majesty to take revenge on the thief.|ataecinacurse|Curse tablet from Mérida
+ib-nabia|Nabia of the spring|At Braga a spring was turned into a shrine for the goddess Nabia, with a carved figure watching over the water.|fontedoidolo|Fonte do Ídolo inscriptions
+ib-lugus|Lugus on the cliff of Villastar|In a Celtiberian cliff sanctuary, worshippers carved the name of Lugus, the same god the Irish called Lug.|villastar|Peñalba de Villastar inscriptions
+ib-botorrita|The sacred law of Contrebia|A Celtiberian town engraved on bronze the rules of a sacred place, what was forbidden there and what fines were owed, in the longest Celtiberian text known.|botorrita|Botorrita I; Beltrán and Tovar (1982)
+ib-moondance|The dance of the full moon|Strabo says the Celtiberians and their northern neighbours honoured a nameless god at full moon, dancing all night with their families before their doors.|strabo|Strabo, Geography 3.4.16
+ib-lusitaniansacrifice|The Lusitanians read the entrails|Strabo reports that the Lusitanians sacrificed to a war god like Ares, offering goats, horses and prisoners, and foretold the future from the victims' entrails.|strabo|Strabo, Geography 3.3.6–7
+ib-gargoris|Gargoris and the honey|Gargoris, an ancient king of the forest people of Tartessos, was the first to collect honey; ashamed of a grandson born to his daughter, he tried again and again to have the child killed.|justin|Justin, Epitome 44.4
+ib-habis|Habis, raised by a deer|The child Habis survived every attempt on his life, was suckled by a doe, grew up wild and swift, and at last became king, giving his people laws and teaching them to plough with oxen.|justin|Justin, Epitome 44.4
+ib-arganthonios|Arganthonios, the long-lived king of Tartessos|Herodotus tells of Arganthonios, who ruled Tartessos for eighty years and lived to a hundred and twenty, and gave the Phocaean Greeks money to wall their city.|herodotus1|Herodotus 1.163
 `;
 
 // Myths catalogue, part 3
