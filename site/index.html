@@ -11177,6 +11177,70 @@ D("dalimil","slavic","Dalimil Chronicle (Kronika tak řečeného Dalimila)",1314
  "The first chronicle in Czech, a rhymed history of Bohemia from the Tower of Babel to 1314, retelling the legends of Čech, Krok, Libuše and Přemysl and adding others such as Prince Oldřich and the peasant girl Božena.","Written by an anonymous Bohemian nobleman, strongly hostile to the Germans.","The author is unknown: the name 'Dalimil' is a later misattribution; valued both as literature and as a source for Czech political ideas.","Jiří Daňhelka; Marie Bláhová");
 })();
 
+// Three more traditions, 26 December 2026: Elam, Urartu & Phrygia, Kush
+function D(id,t,name,yr,date,copy,lang,what,context,scholars,who,flag){var o={id:id,t:t,name:name,yr:yr,date:date,copy:copy,lang:lang,what:what,context:context,scholars:scholars,who:who};if(flag)o.flag=flag;MS.texts.push(o);}
+MS.traditions.push(
+ { id:"elam", name:"Elamite", region:"Khuzestan and Fars, south-western Iran (Susa, Anshan)", span:"c. 2300 – 500 BCE",
+   intro:"Elam was Mesopotamia's great eastern neighbour for two thousand years. Its gods – Napirisha, the 'great god'; Inshushinak, lord of Susa and judge of the dead; the goddess Pinikir; Humban – were worshipped in temples and sacred groves, and survived long enough to receive offerings in the Persian royal archive at Persepolis.",
+   evidence:"Royal inscriptions in Elamite and Akkadian, the temple city of Chogha Zanbil, rock reliefs in Fars, funerary tablets from Susa, the Persepolis Fortification Tablets, and hostile Assyrian accounts.",
+   caveat:"No Elamite myth survives as a written story. What we know comes from dedications, god lists, offerings and images; any narrative is a reconstruction, and the Linear Elamite script is only now being read.",
+   read:[["D. T. Potts, The Archaeology of Elam (Internet Archive)","https://archive.org/search?query=Potts+Archaeology+of+Elam"],["Chogha Zanbil (UNESCO World Heritage)","https://whc.unesco.org/en/list/113/"]] },
+ { id:"urartu", name:"Urartian, Phrygian & Lydian", region:"Eastern and central Anatolia (Lake Van, Gordion, Sardis)", span:"c. 850 – 300 BCE",
+   intro:"After the Hittite empire fell, Iron Age kingdoms rose in Anatolia. Urartu, around Lake Van, worshipped Haldi, Teisheba and Shivini at rock-cut 'gates of the god'. Phrygia, the land of Midas and Gordias, honoured Matar, the Mother, whom the Greeks took over as Kybele. Lydia, the kingdom of Croesus, swore by Artemis and Lydian gods.",
+   evidence:"Urartian royal inscriptions, Assyrian campaign reports, Paleo-Phrygian rock monuments and inscriptions, Lydian inscriptions from Sardis, excavation at Gordion, and Greek writers.",
+   caveat:"The native texts are short dedications and lists; the stories are told mainly by Assyrians and Greeks, who had their own reasons.",
+   read:[["Lynn E. Roller, In Search of God the Mother (Internet Archive)","https://archive.org/search?query=Roller+In+Search+of+God+the+Mother"],["Paul Zimansky, Ancient Ararat (Internet Archive)","https://archive.org/search?query=Zimansky+Ancient+Ararat"]] },
+ { id:"kush", name:"Kushite & Meroitic (Nubia)", region:"The Middle Nile, Sudan (Napata, Meroe)", span:"c. 800 BCE – 350 CE",
+   intro:"The kings of Kush ruled Egypt as its 25th Dynasty and then reigned from Napata and Meroe for a thousand years. Their Amun lived inside the Pure Mountain at Gebel Barkal and chose their kings by oracle; at Meroe the lion god Apedemak, Isis and Osiris were worshipped alongside him. The Bible remembers them as Cush, and its king Tirhakah.",
+   evidence:"Royal stelae in Egyptian hieroglyphs, temples and pyramids at Gebel Barkal, Nuri and Meroe, Meroitic funerary texts, and Greek writers such as Herodotus and Diodorus.",
+   caveat:"Meroitic can be read aloud but is still only partly understood; most narrative comes from royal propaganda or from foreigners.",
+   read:[["Fontes Historiae Nubiorum (Internet Archive)","https://archive.org/search?query=Fontes+Historiae+Nubiorum"],["Gebel Barkal and the Sites of the Napatan Region (UNESCO)","https://whc.unesco.org/en/list/1073/"]] }
+);
+
+// Elam
+D("naramsintreaty","elam","Treaty of Naram-Sin with a king of Elam",-2250,"c. 2250 BCE","Clay tablet found at Susa by the French mission; Musée du Louvre, Paris.","Elamite (cuneiform)",
+ "The oldest long text in Elamite: an Elamite ruler swears friendship to Naram-Sin of Akkad before a long list of gods headed by the goddess Pinikir, promising 'the enemy of Naram-Sin is my enemy'.","Akkad's empire at its height.","The first list of the Elamite pantheon.","Walther Hinz; D. T. Potts");
+D("puzurinshushinak","elam","Inscriptions of Puzur-Inshushinak",-2100,"c. 2100 BCE","Stone monuments from Susa, including the 'lion table' dedicated to Inshushinak; Musée du Louvre.","Linear Elamite and Akkadian",
+ "Dedications by the last great king of Awan to Inshushinak, lord of Susa, some written in the native Linear Elamite script beside Akkadian.","Elam briefly independent between Akkad and Ur III.","The Linear Elamite texts are the subject of a recent (2022) claimed decipherment, still debated.","François Desset; D. T. Potts");
+D("kurangun","elam","Kurangun rock relief",-1700,"2nd millennium BCE, with later additions","Carved on a cliff above the Fahliyan river, Fars, Iran; in place.","—",
+ "A god seated on a coiled serpent throne holds streams of water that flow over worshippers; rows of figures were added later.","Elamite highlands of Anshan.","The fullest image of Elamite water and serpent symbolism.","Ursula Seidl (1986); Javier Álvarez-Mon");
+D("susafuneral","elam","Akkadian funerary tablets from Susa",-1500,"mid-2nd millennium BCE","Small clay tablets found in graves at Susa.","Akkadian",
+ "Short texts buried with the dead describe the soul's journey to the court of Inshushinak, who judges it with the gods Ishnikarab and Lagamal.","Susa's own beliefs about the afterlife, written in the Mesopotamian language.","Rare evidence for Elamite ideas of judgement after death.","Vincent Scheil (first editor); Jean Bottéro; Wouter Henkelman");
+D("untashchogha","elam","Chogha Zanbil (Al-Untash-Napirisha) and its brick inscriptions",-1330,"c. 1340–1300 BCE","The temple city and ziggurat near Susa, Khuzestan, Iran (UNESCO World Heritage Site); inscribed bricks in place and in museums.","Elamite (some Akkadian)",
+ "King Untash-Napirisha built a new holy city with a ziggurat for Napirisha and Inshushinak and temples for many gods; thousands of bricks repeat his dedications.","Middle Elamite kingdom at its height.","The best-preserved ziggurat anywhere.","Roman Ghirshman (excavator, 1951–62); D. T. Potts");
+D("shutruksusa","elam","Inscriptions of Shutruk-Nahhunte on Mesopotamian booty",-1158,"c. 1158 BCE","Added to monuments carried to Susa, including the victory stele of Naram-Sin; found by the French mission at Susa; Musée du Louvre.","Elamite",
+ "The Elamite king records that he took the stele of Naram-Sin from Sippar and set it up for his god Inshushinak; the law stele of Hammurabi was carried off in the same raids.","Elam's raid on Babylonia that ended the Kassite dynasty.","Explains why Mesopotamia's most famous monuments were found in Iran.","Walther Hinz; D. T. Potts");
+D("persepolisfort","elam","Persepolis Fortification Tablets",-500,"509–493 BCE","Thousands of clay tablets from the fortification wall at Persepolis; kept at the University of Chicago on loan from Iran.","Elamite (with Aramaic)",
+ "Administrative records of the Persian court that include rations for offerings to Elamite gods such as Humban and Napirisha beside Iranian gods such as Auramazda.","Reign of Darius I.","Shows Elamite religion living on inside the Persian empire.","Richard T. Hallock (1969); Wouter Henkelman (2008)");
+D("genesis14","elam","Genesis 14: Chedorlaomer, king of Elam",-500,"Hebrew text, 1st millennium BCE (oldest manuscripts c. 100 BCE)","Hebrew Bible; the Genesis Apocryphon from Qumran retells the episode; Leningrad Codex (1008 CE).","Hebrew",
+ "Chedorlaomer king of Elam leads four kings against five cities of the plain and is defeated by Abram, who then meets Melchizedek.","A story set in the patriarchal age.","The name is usually explained as Elamite Kutir-Lagamar, 'servant of Lagamal'; the event itself is not attested outside the Bible.","Nahum Sarna; Gordon Wenham");
+
+// Urartu, Phrygia, Lydia
+D("meherkapi","urartu","Meher Kapı inscription",-800,"c. 800 BCE","A rock-cut niche ('gate') near Van, Turkey, with a long inscription beside it; in place.","Urartian",
+ "Kings Ishpuini and Menua list about eighty gods, headed by Haldi, Teisheba and Shivini, with the bulls and sheep to be sacrificed to each at the gate of Haldi.","Early Urartian kingdom.","The fullest list of the Urartian gods.","Mirjo Salvini; Paul Zimansky");
+D("kelishin","urartu","Kelishin stele",-800,"c. 800 BCE","Stone stele on the Kelishin pass on the Iraq–Iran border.","Urartian and Assyrian",
+ "A bilingual record of Ishpuini and Menua's journey to Ardini (Musasir) to bring offerings to Haldi at his temple.","Urartu's holy city lay outside its own borders.","Confirms Musasir as Haldi's sanctuary.","Mirjo Salvini");
+D("menuacanal","urartu","Menua's canal inscriptions",-800,"c. 800 BCE","Inscribed stones along the canal that still brings water to Van.","Urartian",
+ "King Menua records that he dug the canal and names it after himself; centuries later Armenians called it the canal of Shamiram (Semiramis).","Urartian irrigation works.","A clear case of a real king's work being given to a legendary queen.","Paul Zimansky; Mirjo Salvini");
+D("sargon8th","urartu","Sargon II's letter to Assur on the eighth campaign",-714,"714 BCE","Large clay tablet, Musée du Louvre (AO 5372); a relief of the Musasir temple from Khorsabad is known from Eugène Flandin's drawing, the original having been lost in the Tigris in 1855.","Akkadian",
+ "Written as a report to the god Assur, it describes Sargon's march through Urartu and his sack of Musasir, listing the treasures taken from the temple of Haldi, including the statues of Haldi and his consort Bagbartu.","Assyria's war with Rusa I of Urartu.","The longest description of an Urartian temple.","François Thureau-Dangin (1912); Paul Zimansky");
+D("midascity","urartu","Midas Monument and inscriptions at Midas City (Yazılıkaya)",-600,"8th–6th century BCE (dating debated)","Rock-cut façade at Yazılıkaya, Eskişehir province, Turkey; in place.","Paleo-Phrygian",
+ "A great carved façade with a niche for the image of the Mother; its inscription names Midas, and other Phrygian inscriptions call the goddess Matar, once with the epithet kubileya.","Phrygian highlands.","The source of the Greek Kybele.","Lynn E. Roller; Claude Brixhe and Michel Lejeune");
+D("gordionmm","urartu","Tumulus MM at Gordion",-740,"c. 740 BCE (tree-ring date)","The great burial mound at Gordion, Turkey; excavated 1957; finds in the Museum of Anatolian Civilizations, Ankara.","—",
+ "An untouched royal burial in a timber chamber with bronze vessels and wooden furniture from a funeral feast, possibly the tomb of Midas's father.","Phrygian capital at its height.","The archaeology behind the Greek legends of Gordias and Midas.","Rodney S. Young; Elizabeth Simpson");
+D("sardisbilingual","urartu","Lydian–Aramaic bilingual from Sardis",-400,"10th year of an Artaxerxes (5th or 4th century BCE)","Inscribed stone found by the American excavations at Sardis in 1912.","Lydian and Aramaic",
+ "A tomb inscription that calls on Artemis of Ephesus and Artemis of Koloe to destroy anyone who harms the grave.","Lydia under Persian rule.","The key that opened the Lydian language.","Enno Littmann (1916); Roberto Gusmani");
+
+// Kush
+D("aspelta","kush","Election Stela of Aspelta",-600,"c. 600 BCE","Granite stela from the temple of Amun at Gebel Barkal; Egyptian Museum, Cairo.","Egyptian (hieroglyphic)",
+ "After the king's death the army leaders ask Amun of Napata to choose; the royal brothers are presented to the god, who takes Aspelta.","Napatan kingdom after the loss of Egypt.","The clearest account of Kushite kingship by oracle.","László Török; Fontes Historiae Nubiorum");
+D("nastasen","kush","Stela of Nastasen",-330,"late 4th century BCE","Granite stela from Gebel Barkal; Ägyptisches Museum, Berlin.","Egyptian (hieroglyphic)",
+ "King Nastasen tells how he travelled from Meroe to Napata to be crowned by Amun, visited the gods of Kawa and Pnubs, and fought his enemies.","Late Napatan kingdom.","Describes the coronation journey of Kushite kings.","László Török; Fontes Historiae Nubiorum");
+D("meroiticoffering","kush","Meroitic funerary offering tables and stelae",-100,"c. 2nd century BCE – 4th century CE","Many from the cemeteries of Meroe, Faras and Karanog; Sudan National Museum, Khartoum, the British Museum and elsewhere.","Meroitic (cursive)",
+ "Funerary texts that open by calling on Isis (Wos) and Osiris (Sorey) and ask that the dead be given water and bread.","Meroitic kingdom.","The largest body of Meroitic texts, and the best guide to the language.","Claude Rilly");
+D("tirhakahbible","kush","Tirhakah and Cush in the Hebrew Bible (2 Kings 19:9; Isaiah 18 and 37:9)",-700,"Hebrew text, 1st millennium BCE (oldest copy the Great Isaiah Scroll, c. 125 BCE)","Hebrew Bible; Great Isaiah Scroll (1QIsaᵃ), Israel Museum, Jerusalem.","Hebrew",
+ "Tirhakah king of Cush marches against Sennacherib during the siege of Jerusalem; Isaiah speaks of the tall, smooth people beyond the rivers of Cush who send envoys by the Nile.","The 25th Dynasty's wars with Assyria in 701 BCE.","Tirhakah is the Kushite pharaoh Taharqa, known from his own monuments.","Robert Morkot; László Török");
+
 // Deep dive: the Egyptian afterlife and the judgment of the dead
 MS.features = MS.features || [];
 MS.features.push({
@@ -20027,6 +20091,52 @@ MS.lib = (MS.lib||"") + `
 1959|The Avestan Hymn to Mithra|T
 @ddavis|Dick Davis||Translator (Ohio State)|persian|Acclaimed translation of the Shahnameh.
 2006|Shahnameh: The Persian Book of Kings (translation)|T
+`;
+
+// Library: scholars for Elam, Urartu & Phrygia, and Kush (26 December 2026)
+MS.lib = (MS.lib||"") + `
+@ghirshman|Roman Ghirshman|1895–1979|Archaeologist (French mission in Iran)|elam,persian|Excavated Susa and Chogha Zanbil.
+1954|Iran from the Earliest Times to the Islamic Conquest|B
+1966|Tchoga Zanbil (Dur-Untash), vol. I: La ziggurat|R
+@useidl|Ursula Seidl|—|Near Eastern archaeologist (Munich)|elam,mesopotamia|Elamite rock reliefs and Babylonian boundary stones.
+1986|Die elamischen Felsreliefs von Kūrangūn und Naqš-e Rustam|R
+@fdesset|François Desset|—|Archaeologist (CNRS, Lyon)|elam|Led the 2022 decipherment of Linear Elamite.
+2022|The Decipherment of Linear Elamite Writing (with K. Tabibzadeh, M. Kervran, G. P. Basello and G. Marchesi), Zeitschrift für Assyriologie 112|A
+@hallock|Richard T. Hallock|1906–1980|Elamitologist (Oriental Institute, Chicago)|elam,persian|First edition of the Persepolis Fortification Tablets.
+1969|Persepolis Fortification Tablets|T
++whinz
+1987|Elamisches Wörterbuch (with Heidemarie Koch)|R
++dtpotts
+2016|The Archaeology of Elam (2nd edition)|B
++alvarezmon
+2010|The Arjān Tomb: At the Crossroads of the Elamite and the Persian Empires|B
+@thureaudangin|François Thureau-Dangin|1872–1944|Assyriologist (Louvre)|mesopotamia,urartu|Edited Sargon's eighth campaign letter.
+1912|Une relation de la huitième campagne de Sargon|T
++msalvini
+2008|Corpus dei testi urartei (vols. I–III)|R
++piotrovsky
+1969|The Ancient Civilization of Urartu|B
+@lroller|Lynn E. Roller|—|Classical archaeologist (UC Davis)|urartu,greek|The Phrygian Mother and her Greek and Roman cult.
+1999|In Search of God the Mother: The Cult of Anatolian Cybele|B
+@brixhe|Claude Brixhe|1933–2020|Linguist (Nancy)|urartu|Phrygian inscriptions.
+1984|Corpus des inscriptions paléo-phrygiennes (with Michel Lejeune)|T
+@rsyoung|Rodney S. Young|1907–1974|Archaeologist (Pennsylvania)|urartu|Excavator of Gordion.
+1981|Three Great Early Tumuli (Gordion Excavations Final Reports I)|R
+@gusmani|Roberto Gusmani|1935–2009|Linguist (Udine)|urartu|Lydian language.
+1964|Lydisches Wörterbuch|R
++littmann
+1916|Lydian Inscriptions (Sardis VI, part 1)|T
+@reisner|George A. Reisner|1867–1942|Egyptologist (Harvard–Boston)|kush,egypt|Excavated Kerma, Gebel Barkal, Nuri and Meroe.
+1923|Excavations at Kerma (Harvard African Studies 5–6)|R
+@dowsdunham|Dows Dunham|1890–1984|Egyptologist (Museum of Fine Arts, Boston)|kush|Published Reisner's royal cemeteries.
+1950|Royal Cemeteries of Kush, vol. I: El Kurru|R
+@rilly|Claude Rilly|b. 1960|Linguist (CNRS)|kush|The Meroitic language.
+2007|La langue du royaume de Méroé|B
+2010|Le méroïtique et sa famille linguistique|B
+@morkot|Robert G. Morkot|—|Historian (Exeter)|kush,egypt|The Kushite 25th Dynasty.
+2000|The Black Pharaohs: Egypt's Nubian Rulers|B
++torok
+1994|Fontes Historiae Nubiorum, vols. I–IV (with Tormod Eide, Tomas Hägg and Richard Holton Pierce), 1994–2000|T
 `;
 
 // Library: Greek, Roman, Celtic, Slavic, Baltic, Finnish
@@ -29985,6 +30095,43 @@ ja-teika|The vine of Teika|A priest sheltering from the rain near the capital wa
 ja-obasute|The old woman of Mount Obasute|On Mount Obasute in Sarashina, where tradition said an old woman had once been carried up and left to die, travellers come to view the harvest moon. An old woman tells them the story and then reveals that she is that woman's ghost. Under the moon she dances alone, and at dawn the visitors depart and leave her as she was left before.|nohplays|Noh play Obasute (The Deserted Old Woman), by Zeami
 #norse
 no-trojanfranks|The Franks descend from Troy|After Troy fell, Priam and Antenor led a band of Trojans to the Maeotian marshes, where they built a city called Sicambria. When they drove the Alans out of the marshes for the emperor Valentinian, he named them Franci, which the chronicler says meant 'fierce' in the Attic tongue, and later they moved to the Rhine and raised Faramund as their first long-haired king.|liberhistoriae,fredegar|Liber Historiae Francorum, chs. 1–4; compare Fredegar, Chronicle 2.4–6 and 3.2
+`;
+
+// Myths for Elam, Urartu & Phrygia, and Kush (added 26 December 2026)
+MS.myths = (MS.myths||"") + `
+#elam
+el-pinikir|Pinikir at the head of the gods|When an Elamite ruler made a treaty with Naram-Sin of Akkad, he called first on the goddess Pinikir, then on dozens of other gods, to witness his oath. A goddess leading the pantheon set Elam apart from its neighbours.|naramsintreaty|Treaty of Naram-Sin, opening lines; Hinz, The Lost World of Elam
+el-naramsinoath|The enemy of Naram-Sin is my enemy|The Elamite king swore before his gods that Naram-Sin's friend would be his friend and Naram-Sin's enemy his enemy, and that he would honour the Akkadian king's statue.|naramsintreaty|Treaty of Naram-Sin; Potts, The Archaeology of Elam, ch. 4
+el-liontable|The lion table of Inshushinak|Puzur-Inshushinak, king of Awan, set up a stone table carried by lions for the lord of Susa, and wrote his dedication both in Akkadian and in Elam's own script.|puzurinshushinak|Inscriptions of Puzur-Inshushinak; Desset and others, ZA 112 (2022)
+el-serpentthrone|The god on the serpent throne|High above a river in Fars, a god sits on a coiled snake and holds out streams of water that pour down over his worshippers; water and serpents run through Elamite sacred art.|kurangun|Kurangun relief; Seidl (1986)
+el-judgement|The judgement of Inshushinak|The dead of Susa were told that they would be led to the court of Inshushinak, where he, with Ishnikarab and Lagamal, would weigh their deeds and decide their fate.|susafuneral|Susa funerary tablets; Bottéro (1982)
+el-holycity|Untash-Napirisha's holy city|King Untash-Napirisha founded a new city in the plain, raised a great ziggurat for Napirisha and Inshushinak and gathered the gods of Elam around it in their own temples.|untashchogha|Chogha Zanbil brick inscriptions; Ghirshman, Tchoga Zanbil I (1966)
+el-stolenstele|The king who stole a god's monument|Shutruk-Nahhunte raided Babylonia, carried the victory stele of Naram-Sin to Susa and wrote on it that he had brought it to his god Inshushinak; Hammurabi's law stele was taken to Susa too.|shutruksusa|Shutruk-Nahhunte's inscription on the Naram-Sin stele (Louvre)
+el-susasacked|Ashurbanipal enters the secret groves|When Assyria sacked Susa, Ashurbanipal boasted that his soldiers entered the sacred groves no stranger had ever entered, carried off Inshushinak, 'the god of their secrets', and broke open the tombs of Elam's kings.|assurbanipalannals|Annals of Ashurbanipal, Prism A (Rassam Cylinder), the sack of Susa
+el-humban|Offerings for Humban at Persepolis|Long after Elam fell, the Persian court at Persepolis still issued grain and wine for sacrifices to the Elamite god Humban and to Napirisha, beside offerings for Auramazda.|persepolisfort|Persepolis Fortification Tablets; Henkelman, The Other Gods Who Are (2008)
+el-chedorlaomer|Chedorlaomer and the four kings|The Bible's king of Elam, Chedorlaomer, leads a coalition against the cities of the plain and carries off Lot, until Abram rescues him; his name looks like Elamite 'servant of Lagamal'.|genesis14|Genesis 14:1–17
+#urartu
+ur-gateofhaldi|The gate of Haldi|Urartians cut blind doors into rock faces; at Meher Kapı the inscription calls such a niche the gate of Haldi, the place where the god came forth.|meherkapi|Meher Kapı inscription; Salvini, Corpus dei testi urartei (2008)
+ur-triad|Haldi, Teisheba and Shivini|At the head of the Urartian gods stood Haldi, the chief god and giver of victory, Teisheba the storm god and Shivini the sun god, each owed a fixed number of bulls and sheep.|meherkapi|Meher Kapı inscription; Zimansky, Ecology and Empire (1985)
+ur-pilgrimage|The kings' journey to Musasir|Ishpuini and his son Menua crossed the mountains to Ardini, Haldi's holy city, with offerings, and set up a stone in two languages to record it.|kelishin|Kelishin stele
+ur-musasir|The sack of Haldi's temple|Sargon II of Assyria turned aside to Musasir, entered Haldi's temple and carried off its gold, silver and bronze, and the statues of Haldi and his consort Bagbartu, to Assyria.|sargon8th|Sargon's letter to Assur, the Musasir section; Thureau-Dangin (1912)
+ur-rusa|Rusa hears of Musasir|Sargon's inscriptions say that when King Rusa of Urartu heard Haldi had been carried away, he despaired and killed himself with his own dagger; Urartian sources tell nothing of it.|sargon8th|Sargon II, letter and annals; Zimansky, Ancient Ararat
+ur-shamiram|Menua's canal becomes Shamiram's|King Menua dug a canal to water Van and wrote his name on it; Armenian tradition later made the city and its waterworks the work of Queen Shamiram (Semiramis).|menuacanal,khorenatsi|Menua canal inscriptions; Movses Khorenatsi 1.16
+ph-matar|Matar, the Mother of the rock|Phrygians carved great façades into the cliffs with an empty doorway where the image of Matar stood; the Greeks met her as Kybele, the Mountain Mother.|midascity|Midas Monument inscriptions; Roller, In Search of God the Mother, ch. 4
+ph-midasmonument|Ates honours Midas|An inscription on the great façade at Midas City records that one Ates dedicated it to Midas, leader and lord.|midascity|Brixhe and Lejeune, Corpus des inscriptions paléo-phrygiennes, M-01a
+ph-funeralfeast|The feast in the great mound|Under the largest mound at Gordion lay a king on a wooden bed, with the bronze bowls and tables of a funeral feast still in place, the kind of royal Phrygian world from which the Greek tales of Gordias and Midas came.|gordionmm|Young, Three Great Early Tumuli (1981)
+ly-artemiscurse|Artemis guards the tomb|A Sardis tomb inscription in Lydian and Aramaic warns that Artemis of Ephesus and Artemis of Koloe will destroy the house and heirs of anyone who damages the grave.|sardisbilingual|Littmann, Sardis VI.1 (1916), no. 1
+#kush
+ku-aspeltachosen|Amun chooses Aspelta|When the king of Kush died, the army asked Amun of Napata to name the next king; the royal brothers were brought before the god's image and Amun took Aspelta.|aspelta|Election Stela of Aspelta; Török, The Kingdom of Kush (1997)
+ku-puremountain|Amun of the Pure Mountain|Kushites and Egyptians believed Amun lived inside the flat-topped Gebel Barkal, whose standing pinnacle seemed to them like a rearing royal cobra.|gebelbarkal,aspelta|Gebel Barkal stela of Thutmose III; Török, The Kingdom of Kush (1997)
+ku-nastasenjourney|Nastasen's road to the crown|Nastasen rode from Meroe to Napata, where Amun crowned him, then visited the gods of Kawa and Pnubs in turn so that each could recognise the new king.|nastasen|Stela of Nastasen; Török, The Kingdom of Kush (1997)
+ku-piyehorses|Piye and the starving horses|After taking Hermopolis, Piye inspected the stables of the defeated king Nimlot and was angrier that the horses had been left hungry than at anything else in the war.|piye|Victory stela of Piye, the surrender of Hermopolis
+ku-piyepurity|Piye shuts the palace doors|At the end of his conquest Piye let only Nimlot into his palace, because the other princes were unclean and ate fish, which was forbidden there.|piye|Victory stela of Piye, the closing audience
+ku-ergamenes|Ergamenes defies the priests|Diodorus says Meroe's priests could order a king to die by a message from the god, until King Ergamenes, schooled in Greek thought, marched on the temple and killed the priests instead.|diodorus|Diodorus Siculus 3.6
+ku-isisosiris|Water and bread for the dead|Meroitic funerary tables call on Wos and Sorey, Isis and Osiris, and ask that the dead person be given plenty of water and plenty of bread.|meroiticoffering|Rilly, La langue du royaume de Méroé (2007)
+ku-tirhakah|Tirhakah marches north|In the Bible, Sennacherib hears that Tirhakah king of Cush has come out to fight him while Jerusalem is under siege.|tirhakahbible|2 Kings 19:9; Isaiah 37:9
+ku-landofwings|The land of whirring wings|Isaiah speaks to a tall, smooth-skinned people beyond the rivers of Cush who send envoys by sea in boats of papyrus.|tirhakahbible|Isaiah 18:1–7
+ku-ammonmeroe|Zeus and Dionysus at Meroe|Herodotus heard that the people of Meroe worshipped only Zeus and Dionysus and went to war only when their god's oracle told them to.|herodotus2|Herodotus 2.29
 `;
 
 // Myths catalogue, part 3
