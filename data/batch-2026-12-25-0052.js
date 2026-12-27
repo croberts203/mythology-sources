@@ -276,7 +276,7 @@ D("inkarri","andean","The Inkarrí myths",1956,"recorded 1955–1956 and later",
  "Recorded in Puquio (Ayacucho) and other highland villages by Arguedas, Josafat Roel Pineda and others.",
  "The main evidence for an Andean messianic tradition about the return of the Inca.",
  "Juan M. Ossio; Alberto Flores Galindo; Henrique Urbano");
-D("rosales","southamerican","Diego de Rosales, General History of the Kingdom of Chile",1674,"completed 1674","Manuscript rediscovered in the 19th century; first printed in Valparaíso, 1877–1878, edited by Benjamín Vicuña Mackenna.","Spanish",
+D("rosales","mapuche","Diego de Rosales, General History of the Kingdom of Chile",1674,"completed 1674","Manuscript rediscovered in the 19th century; first printed in Valparaíso, 1877–1878, edited by Benjamín Vicuña Mackenna.","Spanish",
  "A Jesuit's history of Chile, with chapters on Mapuche beliefs, including the flood from which people escaped on a three-peaked hill called Thegtheg.",
  "Rosales spent decades as a missionary among the Mapuche.",
  "The earliest substantial source for the Mapuche flood story.",
