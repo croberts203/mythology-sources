@@ -150,7 +150,7 @@ MS.texts.push(
    context:"Recorded by a missionary from Zulu informants.",
    scholars:"A rare 19th-century record of African religion in an African language, though shaped by missionary questions.",
    who:"Henry Callaway (1868–70); David Chidester (1996)" },
- { id:"bleeklloyd", t:"african", name:"Bleek and Lloyd |xam archive", yr:1875, date:"1870–1884",
+ { id:"bleeklloyd", t:"khoisan", name:"Bleek and Lloyd |xam archive", yr:1875, date:"1870–1884",
    copy:"Notebooks at the University of Cape Town (UNESCO Memory of the World register).", lang:"|xam (San) and English",
    what:"Over 12,000 pages of narratives from |xam San prisoners and their families: the trickster god |Kaggen (the mantis), rain animals, the moon and the stars.",
    context:"Recorded at a time of genocide against the San.",

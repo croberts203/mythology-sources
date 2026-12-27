@@ -122,7 +122,6 @@ af-orunmila|Ọ̀rúnmìlà and the Ifá verses|The orisha of wisdom witnesses c
 af-palefox|The pale fox|Griaule and Dieterlen's account of the fox Yurugu's rebellion.|dogon|Griaule & Dieterlen, Le renard pâle
 af-ozidi|Ozidi|A boy raised by his witch grandmother avenges his murdered father in seven nights of performance.|ozidi|Clark, The Ozidi Saga
 af-chameleon|The chameleon and the lizard|Unkulunkulu sends the chameleon with the message of life, but the lizard arrives first with death.|callaway|Callaway, The Religious System of the Amazulu
-af-mantismoon|Mantis makes the moon|/Kaggen throws his shoe into the sky and it becomes the moon.|bleeklloyd|Bleek and Lloyd archive
 af-garang|Garang and Abuk|The first Dinka couple; Abuk's hoe strikes God and he withdraws.|dinka|Lienhardt, Divinity and Experience
 af-eweka|The founding of Benin|A prince from Ife founds the dynasty of Benin.|beninbronzes|Benin court traditions
 af-zimbabwe|The birds of Great Zimbabwe|Soapstone birds on pillars at Great Zimbabwe.|zimbabwebirds|Great Zimbabwe

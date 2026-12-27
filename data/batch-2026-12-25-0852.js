@@ -215,7 +215,7 @@ D("casalis","african","Eugène Casalis, Les Bassoutos",1859,"1859 (English 1861)
  "Casalis of the Paris Evangelical Missionary Society worked under King Moshoeshoe I.",
  "An early and sympathetic record, though shaped by its missionary aims.",
  "Eugène Casalis; Daniel P. Kunene");
-D("hahntsuni","african","Theophilus Hahn, Tsuni-ǁGoam: The Supreme Being of the Khoi-Khoi",1881,"1881","Published in London by Trübner.","English",
+D("hahntsuni","khoisan","Theophilus Hahn, Tsuni-ǁGoam: The Supreme Being of the Khoi-Khoi",1881,"1881","Published in London by Trübner.","English",
  "A study of the religion of the Khoikhoi (Nama) of southern Africa, with their stories of the god Tsui-ǁGoab who fought the evil Gaunab, and of the hero Heitsi-Eibib who died and rose many times and whose graves are cairns of stones.",
  "Hahn, son of a Rhenish missionary, grew up among the Nama in Namibia and spoke their language.",
  "A pioneering source, though his comparative and philological theories are now outdated.",
