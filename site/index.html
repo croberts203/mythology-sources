@@ -122,6 +122,7 @@ details.pg summary{cursor:pointer;font-weight:600;margin:.6rem 0}
 .works .lk{font-size:.82rem;margin-left:.5rem}.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:.6rem 0}.seg a{padding:.35rem .9rem;text-decoration:none;color:var(--fg);font-size:.9rem}.seg a.on{background:var(--accent);color:var(--bg)}
 .authcard p.w{font-size:.88rem;color:var(--muted);margin:.4rem 0 0}.cont{border:2px solid var(--accent);border-radius:14px;padding:1rem 1.2rem;margin:1.2rem 0;background:var(--card)}
 @media(max-width:560px){.pager{grid-template-columns:1fr}.pager .nx{text-align:left}.step{padding-left:0}.step>.num{position:static;margin-bottom:.5rem}}
+.cite{margin:2rem 0 1rem;padding:.8rem 1rem;border:1px solid var(--line,#3a3f4b);border-radius:10px}.cite summary{cursor:pointer;font-weight:600}.cite p{margin:.6rem 0;line-height:1.5;overflow-wrap:anywhere}.cite .copy{font:inherit;font-size:.8rem;padding:.15rem .6rem;margin-left:.3rem;border-radius:6px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer}.paperlist{padding-left:1.2rem}.paperlist li{margin:.45rem 0;line-height:1.45;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -26537,7 +26538,33 @@ MS.libDoi={
 "mlwest|The East Face of Helicon": "10.1093/oso/9780198150428.001.0001",
 "finlay|Fagrskinna, a Catalogue of the Kings of Norway": "10.1163/9789047402404",
 "sethe|Die altaegyptischen Pyramidentexte (4 vols., 1908–22)": "10.1515/9783112797334",
-"borghouts|Ancient Egyptian Magical Texts": "10.1163/9789004669680"
+"borghouts|Ancient Egyptian Magical Texts": "10.1163/9789004669680",
+"kees|Der Götterglaube im alten Ägypten": "10.1515/9783112470800",
+"erman|Die Literatur der Aegypter (Eng. The Literature of the Ancient Egyptians, 1927)": "10.1515/9783112789995",
+"erman|Die Religion der Ägypter": "10.1515/9783111547176",
+"traunecker|The Gods of Egypt": "10.1515/9781501784521",
+"ritner|The Ahmose 'Tempest Stela', Thera and Comparative Chronology (with Nadine Moeller)": "10.1086/675069",
+"reiner|Astral Magic in Babylonia": "10.70249/9798893983029",
+"neujahr|Predicting the Past in the Ancient Near East": "10.2307/j.ctt14bs6hw",
+"glassner|Mesopotamian Chronicles": "10.2307/jj.25577270",
+"westenholz|Legends of the Kings of Akkade": "10.1515/9781575065038",
+"demoor|An Anthology of Religious Texts from Ugarit": "10.1163/9789004668478",
+"delolmo|A Dictionary of the Ugaritic Language in the Alphabetic Tradition (with Joaquín Sanmartín)": "10.1163/9789004288652",
+"milgrom|Leviticus 1–16 (Anchor Bible)": "10.5040/9780300261110",
+"tlewis|Cults of the Dead in Ancient Israel and Ugarit": "10.1163/9789004387188",
+"vandenhout|The Elements of Hittite": "10.1017/cbo9781139013369",
+"canepa|The Two Eyes of the Earth: Art and Ritual of Kingship between Rome and Sasanian Iran": "10.1525/california/9780520257276.001.0001",
+"seaford|Dionysos": "10.4324/9780203358016",
+"sprice|Religions of the Ancient Greeks": "10.1017/cbo9780511814488",
+"athanassakis|The Homeric Hymns": "10.56021/9781421438610",
+"athanassakis|The Orphic Hymns (with Benjamin M. Wolkow)": "10.56021/9781421408811",
+"jsclay|Hesiod's Cosmos": "10.1017/cbo9780511482397",
+"schibli|Pherekydes of Syros": "10.1093/oso/9780198143833.001.0001",
+"vermeule|Aspects of Death in Early Greek Art and Poetry": "10.1525/9780520310827",
+"veyne|Les Grecs ont-ils cru à leurs mythes? (Eng. Did the Greeks Believe in Their Myths?, 1988)": "10.14375/np.9782757841143",
+"wilamowitz|Der Glaube der Hellenen (2 vols., 1931–32)": "10.1515/9783112535608",
+"cornford|From Religion to Philosophy": "10.1515/9780691187112",
+"loomis|Celtic Myth and Arthurian Romance": "10.7312/loom90576"
 };
 
 // Myths catalogue, part 1. Format: "#tradition" then "id|Title|short retelling|source document ids|where to read it"
@@ -41019,6 +41046,12 @@ const MY=(()=>{const L=[],B={};let t=null;(MS.myths||"").split("\n").forEach(l=>
  L.sort((a,b)=>a.title.localeCompare(b.title));return {L,B,by:t=>L.filter(m=>m.t===t),inText:id=>L.filter(m=>m.src.includes(id))}})();
 const mythCard=m=>`<a class="card" href="#myth-${m.id}"><span class="k">${esc(T(m.t)?T(m.t).name:m.t)}</span><h3>${esc(m.title)}${doneTag("m",m.id)}</h3><p>${esc(m.sum.length>160?m.sum.slice(0,160)+"…":m.sum)}</p></a>`;
 const LIBTAGS=(()=>{const c={};LIB.A.forEach(a=>a.tags.forEach(t=>c[t]=(c[t]||0)+1));return ["theory",...MS.traditions.map(t=>t.id),"bible","quran"].filter(t=>c[t]).map(t=>[t,c[t]])})();
+const papers=au=>{const W=au.flatMap(a=>a.works.map(w=>({w,a}))).filter(x=>x.w.doi||x.w.k==="A").filter((x,i,A)=>A.findIndex(z=>z.w.title===x.w.title)===i).sort((x,y)=>(!!y.w.doi-!!x.w.doi)||(y.w.y-x.w.y)).slice(0,12);if(!W.length)return"";return `<h3 style="margin-top:1.6rem">Research papers and editions with a verified DOI</h3><p class="sub">Journal articles and books by these scholars; a DOI link is shown only where Crossref confirms the title, author and type.</p><ul class="paperlist">${W.map(({w,a})=>`<li><b>${esc(a.name)}</b> (${w.y}). <i>${esc(w.title)}</i>. ${w.doi?`<a href="https://doi.org/${esc(w.doi)}" target="_blank" rel="noopener">doi:${esc(w.doi)}</a>`:`<a href="https://scholar.google.com/scholar?q=${encodeURIComponent(w.title+" "+a.name)}" target="_blank" rel="noopener">Find on Google Scholar</a>`}</li>`).join("")}</ul>`};
+const CITE_V=new Set(["t","text","myth","feature","post","parallel","author"]);
+function citeBox(v){if(!CITE_V.has(v))return"";const h1=document.querySelector("#app h1");if(!h1)return"";const title=h1.textContent.trim(),url="https://mythologysources.com/"+location.hash,d=new Date(),ds=d.toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"}),y=d.getFullYear(),mla=d.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
+const C=[["Chicago",`\u201c${title}.\u201d Mythology Sources. Accessed ${ds}. ${url}.`],["MLA",`\u201c${title}.\u201d <i>Mythology Sources</i>, ${y}, ${url}. Accessed ${mla}.`],["APA",`Mythology Sources. (${y}). <i>${title}</i>. Retrieved ${ds}, from ${url}`]];
+return `<details class="cite"><summary>Cite this page</summary>${C.map(c=>`<p><b>${c[0]}</b> <span>${c[1]}</span> <button type="button" class="copy">Copy</button></p>`).join("")}<p class="sub">Please also cite the original document and the scholarly edition named on the page.</p></details>`}
+document.addEventListener("click",e=>{const b=e.target.closest(".cite .copy");if(!b)return;const t=b.previousElementSibling.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{b.textContent="Copied"},()=>{const r=document.createRange();r.selectNodeContents(b.previousElementSibling);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Selected, press Ctrl+C"});setTimeout(()=>b.textContent="Copy",2500)});
 const wlink=w=>(w.doi?`<a class="lk" href="https://doi.org/${esc(w.doi)}" target="_blank" rel="noopener">DOI</a>`:"")+`<a class="lk" href="https://search.worldcat.org/search?q=${encodeURIComponent(w.title.replace(/\s*\(.*?\)\s*/g," ")+" "+w.a.name.split(/ and |,/)[0])}" target="_blank" rel="noopener">Find in a library</a>`;
 const authCard=a=>`<a class="card authcard" href="#author-${a.id}"><span class="k">${esc(a.role)}${a.dates?" · "+esc(a.dates):""}</span><h3>${esc(a.name)}</h3><p>${esc(a.why)}</p><p class="w">${a.works.slice(0,2).map(w=>esc(w.title.split(" (")[0])+" ("+w.y+")").join(" · ")}${a.works.length>2?` · +${a.works.length-2} more`:""}</p></a>`;
 const ORDER={greek:["eleusis"],chinese:["yuflood"],japanese:["yomi"],indian:["nayanmar"],norse:["norse","odin","thor","loki","baldr","sigurd","conversion","dietrich"],egypt:["egyptcreation","osiris","afterlife","akhenaten","exodus"],mesopotamia:["enuma","gilgamesh","inannadescent","babel"],canaan:["canaan","baalcycle","leviathan"],yazidi:["peacockangel"],mesoamerica:["popolvuh"]};
@@ -41068,7 +41101,7 @@ const views={
   <div class="list">${ts.slice(0,12).map(textCard).join("")}</div>${ts.length>12?`<details><summary class="cta ghost" style="display:inline-block;margin-top:1rem;cursor:pointer">Show all ${ts.length} documents</summary><div class="list" style="margin-top:1rem">${ts.slice(12).map(textCard).join("")}</div></details>`:""}</section>
   ${ps.length?`<section class="step" id="s-par"><span class="num">${++n}</span><h2>Compare with the Bible and the Qur'an</h2><div class="grid">${ps.map(parCard).join("")}</div></section>`:""}
   ${au.length?`<section class="step" id="s-read"><span class="num">${++n}</span><h2>Read further: the leading scholars</h2><p class="sub">${au.length} renowned authors and translators on ${esc(t.name)}, with their key books. <a href="#library-${id}">See all in the Library ›</a></p>
-  <div class="grid">${au.slice(0,9).map(authCard).join("")}</div>${au.length>9?`<p><a class="cta ghost" href="#library-${id}">All ${au.length} authors and ${au.reduce((x,a)=>x+a.works.length,0)} works ›</a></p>`:""}</section>`:""}
+  <div class="grid">${au.slice(0,9).map(authCard).join("")}</div>${papers(au)}${au.length>9?`<p><a class="cta ghost" href="#library-${id}">All ${au.length} authors and ${au.reduce((x,a)=>x+a.works.length,0)} works ›</a></p>`:""}</section>`:""}
   ${id==="norse"?pronGuide():""}`},
  texts(q){const f=fold(q);const trad=state.trad;
   const list=MS.texts.filter(t=>(!trad||t.t===trad)&&(!f||fold([t.name,t.what,t.context,t.scholars,t.who,T(t.t).name].join(" ")).includes(f))).sort((a,b)=>a.yr-b.yr);
@@ -41187,7 +41220,7 @@ const views={
 };
 const state={trad:""};
 function render(){const h=location.hash.replace(/^#\/?/,"");if(h==="myth-random"&&MY.L.length){location.replace("#myth-"+MY.L[Math.floor(Math.random()*MY.L.length)].id);return}const i=h.search(/[-\/]/);const r=i>0?h.slice(0,i):h,a=i>0?h.slice(i+1):"";const v=views[r]?r:"home";
-  $("#app").innerHTML=views[v](a);document.querySelectorAll("#nav a").forEach(x=>{const n=x.getAttribute("href").slice(1);x.classList.toggle("on",n===v||(n==="traditions"&&v==="t")||(n==="texts"&&v==="text")||(n==="parallels"&&v==="parallel")||(n==="features"&&v==="feature")||(n==="library"&&(v==="author"||v==="scholars"))||(n==="myths"&&v==="myth")||(n==="blog"&&v==="post"))});
+  $("#app").innerHTML=views[v](a);{const cb=citeBox(v);if(cb){const sec=$("#app").firstElementChild;(sec||$("#app")).insertAdjacentHTML("beforeend",cb)}}document.querySelectorAll("#nav a").forEach(x=>{const n=x.getAttribute("href").slice(1);x.classList.toggle("on",n===v||(n==="traditions"&&v==="t")||(n==="texts"&&v==="text")||(n==="parallels"&&v==="parallel")||(n==="features"&&v==="feature")||(n==="library"&&(v==="author"||v==="scholars"))||(n==="myths"&&v==="myth")||(n==="blog"&&v==="post"))});
   if(v==="feature"&&(MS.features||[]).find(x=>x.id===a))markRead("f",a);if(v==="text"&&X(a))markRead("d",a);
   if(v==="myth")markRead("m",a);
   if(v==="myths"){const q=$("#myq");q.oninput=()=>{state.myq=q.value;const d=document.createElement("div");d.innerHTML=views.myths(a);$("#myres").outerHTML=d.querySelector("#myres").outerHTML};}
