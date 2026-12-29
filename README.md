@@ -6,3 +6,7 @@ Sister site of Bible Sources (biblestruth.com) and Quran Sources (quransources.c
 - `template.html` — the page; `python build.py` writes `site/index.html`.
 - Pushing to `main` deploys with GitHub Pages (Actions).
 - `site/CNAME` holds the custom domain. DNS: four A records for `@` (185.199.108.153, .109.153, .110.153, .111.153) and a CNAME `www` → `croberts203.github.io`.
+
+## Search pages
+
+The app is one page, so search engines saw only one address. `pages.js` (run by `build.py`, so on every deploy) writes plain pages for each mythology, document, parallel, deep dive and blog post, plus `site/sitemap.xml`. They are generated and git-ignored: never edit or commit them. A document gets its own page only when it has enough on it (`hasPage` in `pages.js`).

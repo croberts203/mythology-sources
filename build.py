@@ -7,3 +7,6 @@ data=''.join(open(f,encoding='utf-8').read()+'\n' for f in files)
 s=s.replace('<script>/*DATA*/</script>','<script>'+data+'</script>')
 open('site/index.html','w',encoding='utf-8').write(s)
 print('built from',len(files),'content files')
+# Search-friendly pages (site/mythology, /document, /parallel, /story, /blog) and the sitemap, made from the same content.
+import subprocess
+subprocess.run(['node','pages.js'],check=True)
