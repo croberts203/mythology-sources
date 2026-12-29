@@ -98,4 +98,36 @@ MS.lib = (MS.lib||"") + `
 1985|Saint Hugh of Lincoln|B
 @hthurston|Herbert Thurston|1856–1939|Jesuit historian and hagiographer|roman|Critical study of saints' legends and of mystical phenomena.
 1952|The Physical Phenomena of Mysticism|B
+@judithgeorge|Judith W. George|Latinist (Dundee)|roman|Venantius Fortunatus and the poetry of Merovingian Gaul.
+1992|Venantius Fortunatus: A Latin Poet in Merovingian Gaul|B
+1995|Venantius Fortunatus: Personal and Political Poems (trans.)|T
+@chtalbot|C. H. Talbot|1906–1993|Medievalist (Wellcome Institute, London)|norse|Translator of the Lives of the Anglo-Saxon missionaries.
+1954|The Anglo-Saxon Missionaries in Germany (trans.)|T
+1959|The Life of Christina of Markyate, a Twelfth-Century Recluse (ed. and trans.)|T
+@kempf|Damien Kempf|Historian (Liverpool)|norse|Paul the Deacon and the bishops of Metz.
+2013|Paul the Deacon, Liber de episcopis Mettensibus (ed. and trans.)|T
+@byorke|Barbara Yorke|Historian (Winchester)|norse|Anglo-Saxon kingdoms, royal nunneries and the conversion of Britain.
+1990|Kings and Kingdoms of Early Anglo-Saxon England|B
+2003|Nunneries and the Anglo-Saxon Royal Houses|B
+2006|The Conversion of Britain: Religion, Politics and Society in Britain c. 600–800|B
+@sfoot|Sarah Foot|Historian (Oxford)|norse|Anglo-Saxon nuns and monasteries.
+2000|Veiled Women (2 vols.)|B
+2006|Monastic Life in Anglo-Saxon England, c. 600–900|B
+2011|Æthelstan: The First King of England|B
+@gwaitz|Georg Waitz|1813–1886|Historian (Göttingen; Monumenta Germaniae Historica)|norse|Editor of many Lives of the Carolingian age.
+1844|Deutsche Verfassungsgeschichte, vol. 1|B
+@bbischoff|Bernhard Bischoff|1906–1991|Palaeographer (Munich)|norse,roman|Early medieval manuscripts and scripts; solved Hugeburc's cipher.
+1940|Die südostdeutschen Schreibschulen und Bibliotheken in der Karolingerzeit, vol. 1|B
+1979|Paläographie des römischen Altertums und des abendländischen Mittelalters|B
+1990|Latin Palaeography: Antiquity and the Middle Ages (English translation)|B
+@khalm|Karl Halm|1809–1882|Classical philologist (Munich)|roman|Editor of Latin prose texts, among them Sulpicius Severus.
+1866|Sulpicii Severi libri qui supersunt (Corpus scriptorum ecclesiasticorum Latinorum 1) (ed.)|E
+@ghpertz|Georg Heinrich Pertz|1795–1876|Historian and editor (Monumenta Germaniae Historica)|norse|First director of the Monumenta, editor of the early Scriptores volumes.
+1826|Monumenta Germaniae Historica, Scriptores, vol. 1 (ed.)|E
+@wdiekamp|Wilhelm Diekamp|1854–1885|Historian (Münster)|norse|Editor of the Lives of Saint Liudger.
+1881|Die Vitae sancti Liudgeri (Die Geschichtsquellen des Bisthums Münster 4) (ed.)|E
++krusch
+1902|Passiones vitaeque sanctorum aevi Merovingici (MGH SRM IV)|E
++levison
+1913|Passiones vitaeque sanctorum aevi Merovingici (MGH SRM VI, with Bruno Krusch)|E
 `;
