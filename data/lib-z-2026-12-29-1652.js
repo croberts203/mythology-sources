@@ -109,78 +109,25 @@ MS.lib = (MS.lib||"") + `
 1980|Symbolic Stories: Traditional Narratives of the Family Drama in English Literature|B
 +jfrappier
 1936|La Mort le roi Artu|E
-1957|Chrétien de Troyes: l'homme et l'oeuvre|B
-+vinaver
-1947|The Works of Sir Thomas Malory|E
-1971|The Rise of Romance|B
 +pjcfield
-1993|The Life and Times of Sir Thomas Malory|B
 1998|Malory: Texts and Sources|B
 +ldbenson
 1974|King Arthur's Death: The Middle English Stanzaic Morte Arthur and Alliterative Morte Arthure|E
-1976|Malory's Morte Darthur|B
 +mmills
 1969|Lybeaus Desconus|E
-+gburgess
-1997|Two Medieval Outlaws: Eustace the Monk and Fouke Fitz Waryn|T
-+laskayasalisbury
-1995|The Middle English Breton Lays|E
-+eefoster
-1997|Amis and Amiloun, Robert of Cisyle, and Sir Amadace|E
 +riquer
-1964|Història de la literatura catalana|B
 1990|Aproximació al Tirant lo Blanc|B
 +herrtage
 1879|Sir Ferumbras|E
-+pearsall
-1977|Old English and Middle English Poetry|B
-1992|The Life of Geoffrey Chaucer|B
-+wrjbarron
-1987|English Medieval Romance|B
-+aputter
-1995|Sir Gawain and the Green Knight and French Arthurian Romance|B
-+spearing
-1970|The Gawain-Poet: A Critical Study|B
-+dinshaw
-1989|Chaucer's Sexual Poetics|B
-+vbranca
-1956|Boccaccio medievale|B
-+vkirkham
-1993|The Sign of Reason in Boccaccio's Fiction|B
-+hollander
-1945|The Skalds|B
 +rmpidal
 1924|Poesía juglaresca y juglares|B
-1953|Romancero hispánico|B
-+adeyermond
-1971|A Literary History of Spain: The Middle Ages|B
-+mjlacarra
-1979|Cuentística medieval en España: los orígenes|B
-+ayerbechaux
-1975|El Conde Lucanor: materia tradicional y originalidad creadora|B
 +andersson
-1964|The Problem of Icelandic Saga Origins|B
 1967|The Icelandic Family Saga: An Analytic Reading|B
-+clover
-1982|The Medieval Saga|B
 +byock
-1982|Feud in the Icelandic Saga|B
 1988|Medieval Iceland: Society, Sagas, and Power|B
-2001|Viking Age Iceland|B
-+wimiller
-1990|Bloodtaking and Peacemaking: Feud, Law, and Society in Saga Iceland|B
-2008|Audun and the Polar Bear|B
-+vesteinn
-1998|Dialogues with the Viking Age|B
-+tulinius
-2002|The Matter of the North: The Rise of Literary Fiction in Thirteenth-Century Iceland|B
 +jonaskr
 1956|Eyfirðinga sǫgur (Íslenzk fornrit IX)|E
-1988|Eddas and Sagas: Iceland's Medieval Literature|B
-+halldorssonj
-1959|Kjalnesinga saga (Íslenzk fornrit XIV)|E
 +einarol
-1954|Brennu-Njáls saga (Íslenzk fornrit XII)|E
 1958|Dating the Icelandic Sagas|B
 +mcturk
 2005|A Companion to Old Norse-Icelandic Literature and Culture|E
@@ -190,17 +137,4 @@ MS.lib = (MS.lib||"") + `
 1991|The New Arthurian Encyclopedia|E
 +kbusby
 2002|Codex and Context: Reading Old French Verse Narrative in Manuscript|B
-+bedier
-1893|Les Fabliaux|B
-1908|Les Légendes épiques|B
-+gparis
-1888|La Littérature française au moyen âge|B
-+jbumke
-1986|Höfische Kultur|B
-+ddmehl
-1968|The Middle English Romances of the Thirteenth and Fourteenth Centuries|B
-+scrane
-1986|Insular Romance|B
-+csaunders
-2010|Magic and the Supernatural in Medieval English Romance|B
 `;
