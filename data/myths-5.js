@@ -47,7 +47,7 @@ ar-kahl|Kahl of Qaryat al-Faw|The god Kahl protects the tombs and city of Kinda.
 #korean
 ko-beartiger|The bear and the tiger|A bear and a tiger ask to become human; only the bear endures 21 days in a cave on garlic and mugwort.|dangun|Samguk yusa 1
 ko-yuhwa|Yuhwa and the sunlight|Locked away by King Geumwa, Yuhwa is touched by sunlight and lays the egg of Jumong.|tongmyong,samguksagi|Samguk sagi 13; Lay of King Tongmyŏng
-ko-heo|Queen Heo crosses the sea|Princess Hŏ Hwang-ok sails from Ayut'a with a stone pagoda to calm the waves and marries King Suro.|garak|Samguk yusa, Karakguk-gi
+ko-heo|Queen Heo crosses the sea|King Suro of Garak refused all the brides his officials offered, saying heaven would send him a queen. A ship with red sails arrived from the southwest carrying Heo Hwang-ok, a princess of Ayuta sent by her parents after a dream, with a stone pagoda to calm the waves, and she became Suro's queen.|garak,samgukyusa|Samguk yusa, Karakguk-gi
 ko-twosuns|Daebyeol and Sobyeol shoot the suns|The twin brothers shoot down a sun and a moon to end the scorching heat.|cheonjiwang|Cheonjiwang bon-puri
 #siberian
 si-urungajyy|Ürüng Ajyy Toyon|The Sakha supreme god of the Upper World sends heroes to protect the Middle World.|olonkho|Sakha olonkho
@@ -69,7 +69,7 @@ sam-kreeh|The Moon flees the Sun|After the men's revolt, the moon woman Kreeh fl
 #scythian
 sc-sauromatians|The Amazons and the Scythians|Scythian youths marry Amazons, and their children become the Sauromatians.|herodotus4|Herodotus 4.110–117
 sc-anacharsis|Anacharsis|The wise Scythian Anacharsis is killed for performing Greek rites of the Mother of the Gods.|herodotus4|Herodotus 4.76–77
-sc-skyles|Skyles|A Scythian king secretly worships Dionysus in a Greek city and is killed by his people.|herodotus4|Herodotus 4.78–80
+sc-skyles|Scyles, the Scythian king who became a Bacchant|Scyles, son of a Greek mother, was taught Greek as a boy, and when he became king of the Scythians he secretly lived as a Greek in the city of Olbia. When he sought initiation into the rites of Dionysus, the god struck his house in the city with lightning, and the Scythians, shown their king raving in the Bacchic procession, rose against him and made his brother Octamasades king. Scyles fled to Thrace but was handed back and beheaded.|herodotus4|Herodotus, Histories 4.78–80
 sc-ares|The sword of Ares|The Scythians worship Ares as an iron sword on a great pile of brushwood.|herodotus4|Herodotus 4.62
 #melanesian
 mel-qatflood|Qat sails away|Qat builds a great canoe, and in a flood he sails away, promising to return.|codrington|Codrington, The Melanesians

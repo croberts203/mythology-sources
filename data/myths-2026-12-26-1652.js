@@ -276,7 +276,6 @@ ce-hengistdaughter|Vortigern buys Hengist's daughter with Kent|Hengist held a fe
 ce-columbamother|The cloak of Columba's mother|Before Columba was born, an angel brought his mother a mantle covered with flowers of every colour, then took it back and let it fly away. It spread over mountains and plains, and the angel told her she would bear a son who would lead countless souls to heaven.|vitacolumbae|Adomnán, Life of Columba 3.1
 ce-columbawind|Columba sails against the druid's wind|The druid Broichan boasted that he would raise a contrary wind and a dark mist to stop Columba from sailing down Loch Ness. The storm came, but Columba called on Christ, hoisted his sail against the wind, and the boat ran up the loch as if with a following breeze.|vitacolumbae|Adomnán, Life of Columba 2.34
 #greek
-gr-tityus|Tityus stretched out in Hades|The giant Tityus, son of Earth, tried to assault Leto as she travelled to Pytho, and Apollo and Artemis shot him down. Odysseus saw him in the underworld lying across nine acres while two vultures tore at his liver.|homer,apollodorus|Homer, Odyssey 11.576–581; Apollodorus 1.4.1
 #roman
 ro-agonalia|Why the pig and the goat are sacrificed|Ovid explains the first animal sacrifices: the sow was killed for Ceres because she rooted up the young corn, and the goat for Bacchus because it gnawed the vine. From these first offences, Ovid says, the custom of animal sacrifice spread to other victims.|fasti|Ovid, Fasti 1.335–361
 #chinese

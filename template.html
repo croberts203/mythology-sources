@@ -366,7 +366,7 @@ const views={
   <dt>Wikipedia</dt><dd>Useful for orientation but not used as a source; check what it says against the scholars listed.</dd></dl></section>`}
 };
 const state={trad:""};
-function render(){const h=location.hash.replace(/^#\/?/,"");if(h==="myth-random"&&MY.L.length){location.replace("#myth-"+MY.L[Math.floor(Math.random()*MY.L.length)].id);return}const i=h.search(/[-\/]/);const r=i>0?h.slice(0,i):h,a=i>0?h.slice(i+1):"";const v=views[r]?r:"home";
+function render(){const h=location.hash.replace(/^#\/?/,"");if(h==="myth-random"&&MY.L.length){location.replace("#myth-"+MY.L[Math.floor(Math.random()*MY.L.length)].id);return}const i=h.search(/[-\/]/);const r=i>0?h.slice(0,i):h,a=i>0?h.slice(i+1):"";if(r==="myth"&&MS.mythAlias&&MS.mythAlias[a]){location.replace("#myth-"+MS.mythAlias[a]);return}const v=views[r]?r:"home";
   $("#app").innerHTML=views[v](a);{const cb=citeBox(v);if(cb){const sec=$("#app").firstElementChild;(sec||$("#app")).insertAdjacentHTML("beforeend",cb)}}document.querySelectorAll("#nav a").forEach(x=>{const n=x.getAttribute("href").slice(1);x.classList.toggle("on",n===v||(n==="traditions"&&v==="t")||(n==="texts"&&v==="text")||(n==="parallels"&&v==="parallel")||(n==="features"&&v==="feature")||(n==="library"&&(v==="author"||v==="scholars"))||(n==="myths"&&v==="myth")||(n==="blog"&&v==="post"))});
   if(v==="feature"&&(MS.features||[]).find(x=>x.id===a))markRead("f",a);if(v==="text"&&X(a))markRead("d",a);
   if(v==="myth")markRead("m",a);

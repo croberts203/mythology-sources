@@ -1,7 +1,7 @@
 // Myths for the traditions added 24 December 2026
 MS.myths = (MS.myths||"") + `
 #etruscan
-et-tages|Tages rises from the furrow|A ploughman at Tarquinia turns up a child with grey hair and a sage's wisdom, who teaches the Etruscans to read the will of the gods and then disappears.|tagescicero|Cicero, On Divination 2.50; Ovid, Metamorphoses 15.552–559
+et-tages|Tages rises from the furrow|Near Tarquinia a ploughman saw a clod of earth in his furrow move by itself, take human shape and speak. The child who rose from it, Tages, had grey hair and a sage's wisdom; he taught the Etruscans the art of reading the will of the gods and the future, and then disappeared.|tagescicero,metamorphoses|Cicero, On Divination 2.50; Ovid, Metamorphoses 15.552–559
 et-menrva|Menrva born from Tinia's head|On engraved mirrors the Etruscan sky god Tinia gives birth to the armed goddess Menrva from his head.|etruscanmirrors|Etruscan mirrors (CSE)
 et-hercleuni|Uni nurses Hercle|A mirror shows the goddess Uni giving her breast to the grown hero Hercle, an Etruscan image of his adoption among the gods.|etruscanmirrors|Mirror from Volterra (Florence, Museo Archeologico)
 et-liver|The gods of the sky in the liver|The heavens are divided into regions ruled by gods, mapped onto the liver of the sacrificed animal.|piacenzaliver|Liver of Piacenza; Martianus Capella 1.41–61

@@ -23,7 +23,7 @@ if(a[0]==='--q'||a[0]==='--file'){
   const cap=s=>new Set((s.match(/\b[A-Z][a-z]{3,}\b/g)||[]).filter(w=>!stop.has(w)));
   const old=M.map(o=>({...o,c:cap(o.tx)}));
   const mine=parse(fs.readFileSync(a[0],'utf8'));let n=0;
-  for(const m of mine){const c=cap(m.tx);const hits=[];for(const o of old){if(o.id===m.id){hits.push([99,'SAME ID '+o.id+': '+o.ti]);continue}let k=0;for(const w of c)if(o.c.has(w))k++;if(k>=2)hits.push([k,o.id+': '+o.ti.slice(0,45)])}
+  for(const m of mine){const c=cap(m.tx);const hits=[];if((MS.mythAlias||{})[m.id])hits.push([99,'MERGED ID '+m.id+' (now redirects to '+MS.mythAlias[m.id]+')']);for(const o of old){if(o.id===m.id){hits.push([99,'SAME ID '+o.id+': '+o.ti]);continue}let k=0;for(const w of c)if(o.c.has(w))k++;if(k>=2)hits.push([k,o.id+': '+o.ti.slice(0,45)])}
     hits.sort((x,y)=>y[0]-x[0]);if(hits.length){n++;console.log(m.id+' ('+m.ti.slice(0,40)+')\n   '+hits.slice(0,3).map(h=>h[0]+' '+h[1]).join('\n   '))}}
   console.log(n+' of '+mine.length+' new myths have possible matches; read each and drop true duplicates.');
 }else console.log('See the usage notes at the top of tools/dupcheck.js');
