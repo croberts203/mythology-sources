@@ -123,6 +123,51 @@ details.pg summary{cursor:pointer;font-weight:600;margin:.6rem 0}
 .authcard p.w{font-size:.88rem;color:var(--muted);margin:.4rem 0 0}.cont{border:2px solid var(--accent);border-radius:14px;padding:1rem 1.2rem;margin:1.2rem 0;background:var(--card)}
 @media(max-width:560px){.pager{grid-template-columns:1fr}.pager .nx{text-align:left}.step{padding-left:0}.step>.num{position:static;margin-bottom:.5rem}}
 .cite{margin:2rem 0 1rem;padding:.8rem 1rem;border:1px solid var(--line,#3a3f4b);border-radius:10px}.cite summary{cursor:pointer;font-weight:600}.cite p{margin:.6rem 0;line-height:1.5;overflow-wrap:anywhere}.cite .copy{font:inherit;font-size:.8rem;padding:.15rem .6rem;margin-left:.3rem;border-radius:6px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer}.paperlist{padding-left:1.2rem}.paperlist li{margin:.45rem 0;line-height:1.45;overflow-wrap:anywhere}
+
+/* ---- Pop: colour, depth and time graphics (2026-12-29) ---- */
+:root{--accent:#22305a;--accent2:#c27a1d;--gold:#e3a33b;--pop1:#3b2f7a;--pop2:#0f6f7a;--shadow:0 1px 2px rgba(20,25,40,.06),0 8px 24px rgba(20,25,40,.07)}
+:root[data-theme=dark],:root:not([data-theme=light]){--gold:#f0b860}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35)}}
+.card{box-shadow:var(--shadow);transition:transform .15s ease,box-shadow .15s ease,border-color .15s}
+a.card:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(20,25,40,.08),0 14px 32px rgba(20,25,40,.14)}
+.card[data-rg]{border-top:4px solid var(--rg)}
+nav.tabs a.on{background:linear-gradient(135deg,var(--accent),var(--pop1));color:#fff}
+nav.tabs a:hover{color:var(--fg);background:var(--line)}
+.cta{background:linear-gradient(135deg,var(--accent2),var(--gold));color:#fff;box-shadow:0 6px 18px rgba(194,122,29,.3);transition:transform .15s}
+.cta:hover{transform:translateY(-2px)}
+.hero{position:relative;overflow:hidden;border-radius:22px;padding:2.4rem 2rem 2rem;margin:.5rem 0 1rem;color:#fff;border:0!important;
+ background:radial-gradient(circle at 85% 15%,rgba(227,163,59,.45),transparent 40%),radial-gradient(circle at 10% 90%,rgba(15,111,122,.55),transparent 45%),linear-gradient(135deg,#1b2447,#3b2f7a 55%,#22305a)}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.55) 1px,transparent 1.4px);background-size:38px 38px;opacity:.18;pointer-events:none}
+.hero>*{position:relative;z-index:1}.hero .k{color:var(--gold)}.hero .lede{color:rgba(255,255,255,.85)}
+.hero h1{color:#fff;font-size:clamp(2.2rem,5vw,3.5rem)}
+.hero .cta.ghost{color:#fff;border-color:rgba(255,255,255,.4);background:rgba(255,255,255,.06);box-shadow:none}
+.hero .stats b{color:var(--gold);font-size:2.3rem}.hero .stats{color:rgba(255,255,255,.8)}
+section>h2:first-child::after,section h2.bar::after{content:"";display:block;width:56px;height:4px;border-radius:4px;margin-top:.45rem;background:linear-gradient(90deg,var(--accent2),var(--gold))}
+.chip{transition:background .15s}.chip:hover{background:var(--line)}
+/* time graphics */
+.tg{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1rem 1rem .8rem;box-shadow:var(--shadow);margin:1rem 0 1.5rem;overflow-x:auto}
+.tg .inner{min-width:640px}
+.tg .axis{position:relative;height:22px;margin-left:var(--lw);border-bottom:1px solid var(--line);font:600 .7rem var(--sans);color:var(--muted)}
+.tg .axis span{position:absolute;transform:translateX(-50%);bottom:4px;white-space:nowrap}
+.tg .rows{position:relative}
+.tg .gl{position:absolute;top:0;bottom:0;width:1px;background:var(--line);opacity:.7}
+.tg .r{display:grid;grid-template-columns:var(--lw) 1fr;align-items:center;height:24px;text-decoration:none;color:var(--fg);border-radius:6px}
+.tg .r:hover{background:var(--line)}
+.tg .r .lb{font-size:.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:.6rem;text-align:right}
+.tg .r .tr{position:relative;height:100%}
+.tg .r .b{position:absolute;top:6px;height:12px;border-radius:6px;background:var(--rg);opacity:.92}
+.tg .r .d{position:absolute;top:9px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--fg);opacity:.35}
+.tg .r.dim{opacity:.35}.tg .r.me .lb{font-weight:700}.tg .r.me .b{box-shadow:0 0 0 2px var(--fg)}
+.tg .now{position:absolute;top:0;bottom:0;width:2px;background:var(--accent2);z-index:2}
+.tg .now b{position:absolute;top:-1px;left:4px;font:700 .7rem var(--sans);color:var(--accent2);white-space:nowrap;background:var(--card);padding:0 .2rem}
+.tg .gh{font:700 .72rem var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--rg);margin:.6rem 0 .15rem calc(var(--lw) - 0px)}
+.tgkey{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.8rem;color:var(--muted);margin:.3rem 0 .6rem}.tgkey i{display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--rg);margin-right:.35rem;vertical-align:-1px}
+.hist{display:flex;align-items:flex-end;gap:6px;height:150px;margin:1rem 0 .3rem;padding:0 .2rem}
+.hist a{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-decoration:none;color:var(--muted);height:100%;font-size:.72rem}
+.hist a i{display:block;width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--gold),var(--accent2));min-height:3px;transition:filter .15s}
+.hist a:hover i{filter:brightness(1.15)}.hist a b{color:var(--fg);font-size:.78rem}
+.histl{display:flex;gap:6px;padding:0 .2rem;font:600 .68rem var(--sans);color:var(--muted)}.histl span{flex:1;text-align:center;line-height:1.2}
+.overl{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0 0}.overl a{font-size:.82rem;text-decoration:none;border-radius:999px;padding:.15rem .65rem;border:1px solid var(--line);border-left:5px solid var(--rg)}
 </style>
 </head>
 <body>
@@ -155,6 +200,35 @@ const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&g
 const T=id=>MS.traditions.find(t=>t.id===id);
 const X=id=>MS.texts.find(t=>t.id===id);
 const yrs=y=>y<0?`${-y} BCE`:`${y} CE`;
+// ---- Time graphics: spans of each tradition on one shared, piecewise time scale ----
+const RG={ne:["Near East & Egypt","#c2571d"],eu:["Europe","#2f6fb3"],as:["Asia","#b8325f"],af:["Africa","#2e8b57"],am:["Americas","#7b4fc4"],oc:["Oceania","#0f8a94"]};
+const RGOF={mesopotamia:"ne",canaan:"ne",egypt:"ne",hittite:"ne",elam:"ne",urartu:"ne",kush:"af",persian:"ne",arabian:"ne",pseudepigrapha:"ne",gnostic:"ne",armenian:"ne",yazidi:"ne",caucasian:"ne",
+ greek:"eu",roman:"eu",norse:"eu",celtic:"eu",finnish:"eu",slavic:"eu",etruscan:"eu",iberian:"eu",basque:"eu",albanian:"eu",sami:"eu",sardinian:"eu",romani:"eu",scythian:"eu",
+ indian:"as",chinese:"as",japanese:"as",korean:"as",tibetan:"as",turkic:"as",siberian:"as",southeastasian:"as",hmong:"as",ainu:"as",taiwanese:"as",adivasi:"as",nuristani:"as",
+ african:"af",khoisan:"af",amazigh:"af",malagasy:"af",mesoamerica:"am",andean:"am",nativeamerican:"am",southamerican:"am",inuit:"am",mapuche:"am",afrodiaspora:"am",polynesian:"oc",australian:"oc",melanesian:"oc"};
+const rgOf=id=>RG[RGOF[id]||"eu"];const rgVar=id=>`--rg:${rgOf(id)[1]}`;
+const NOWY=new Date().getFullYear();
+const SEG=[[-3500,0],[-1000,.26],[0,.46],[1000,.66],[1500,.77],[NOWY,1]];
+const tx=y=>{y=Math.max(SEG[0][0],Math.min(NOWY,y));for(let i=1;i<SEG.length;i++)if(y<=SEG[i][0]){const [a,pa]=SEG[i-1],[b,pb]=SEG[i];return (pa+(y-a)/(b-a)*(pb-pa))*100}return 100};
+const TICKS=[-3000,-2000,-1000,-500,0,500,1000,1500,1800,2000];const tickL=y=>y<0?(-y)+" BCE":y===0?"1 CE":y+(y<1000?" CE":"");
+// a tradition's span, read from its 'span' text (e.g. "c. 2600 BCE – 100 CE", "recorded 11th – 20th c. CE"), else from its documents
+const spanOf=(()=>{const C={};return id=>{if(C[id])return C[id];const t=T(id);let r=null;const s=(t.span||"").replace(/,/g,"");
+ const m=s.match(/(\d{1,5})(st|nd|rd|th)?\s*(?:c\.\s*)?(BCE|CE)?\s*[–-]\s*(?:c\.\s*)?(\d{1,5}|present|today)(st|nd|rd|th)?\s*(?:c\.\s*)?(BCE|CE)?/i);
+ if(m){const e2=(m[6]||"").toUpperCase(),e1=(m[3]||"").toUpperCase()||e2||"CE";const cv=(n,ord,era,end)=>{let y=+n;if(ord)y=end?y*100:(y-1)*100;return era==="BCE"?-y:y};
+  const a=cv(m[1],m[2],e1,false),b=/present|today/i.test(m[4])?NOWY:cv(m[4],m[5],e2||"CE",true);if(a<=b)r=[a,b]}
+ if(!r){const y=MS.texts.filter(x=>x.t===id).map(x=>x.yr).sort((a,b)=>a-b);r=y.length?[y[Math.floor(.1*(y.length-1))],y[Math.floor(.9*(y.length-1))]]:[0,0]}
+ return C[id]=r}})();
+const overlaps=id=>{const [a,b]=spanOf(id);return MS.traditions.filter(t=>t.id!==id).map(t=>[t,spanOf(t.id)]).filter(([t,[c,d]])=>c<=b&&d>=a).map(([t,[c,d]])=>[t,Math.min(b,d)-Math.max(a,c)]).sort((x,y)=>y[1]-x[1]).map(x=>x[0])};
+const tgAxis=()=>`<div class="axis">${TICKS.map(y=>`<span style="left:${tx(y)}%">${tickL(y)}</span>`).join("")}</div>`;
+const tgRow=(t,o={})=>{const [a,b]=spanOf(t.id);const dots=o.dots&&(!o.me||o.me===t.id)?MS.texts.filter(x=>x.t===t.id&&x.yr>=SEG[0][0]).map(x=>`<i class="d" style="left:${tx(x.yr)}%"></i>`).join(""):"";
+ return `<a class="r${o.me===t.id?" me":""}${o.dim&&o.me!==t.id?" dim":""}" href="#t-${t.id}" style="${rgVar(t.id)}" title="${esc(t.name)}: ${esc(t.span)}"><span class="lb">${esc(t.name)}</span><span class="tr"><i class="b" style="left:${tx(a)}%;width:${Math.max(.8,tx(b)-tx(a))}%"></i>${dots}</span></a>`};
+// the full overlap chart; opts: group (by region), me (highlight one), at (a year to mark), only (list of ids), dots
+const spansChart=(opts={})=>{const lw=opts.lw||"11.5rem";let list=(opts.only?opts.only.map(i=>T(i)).filter(Boolean):[...MS.traditions]).sort((x,y)=>spanOf(x.id)[0]-spanOf(y.id)[0]);
+ const grid=`${TICKS.map(y=>`<i class="gl" style="left:calc(${lw} + (100% - ${lw}) * ${tx(y)/100})"></i>`).join("")}${opts.at!=null?`<i class="now" style="left:calc(${lw} + (100% - ${lw}) * ${tx(opts.at)/100})"><b>${esc(yrs(opts.at))}</b></i>`:""}`;
+ let body;if(opts.group){body=Object.entries(RG).map(([k,[nm,c]])=>{const g=list.filter(t=>(RGOF[t.id]||"eu")===k);return g.length?`<div class="gh" style="--rg:${c}">${nm}</div>${g.map(t=>tgRow(t,opts)).join("")}`:""}).join("")}else body=list.map(t=>tgRow(t,opts)).join("");
+ return `<div class="tg" style="--lw:${lw}"><div class="inner">${tgAxis()}<div class="rows">${grid}${body}</div></div></div>`};
+const tgKey=()=>`<div class="tgkey">${Object.values(RG).map(([n,c])=>`<span style="--rg:${c}"><i></i>${n}</span>`).join("")}<span>The scale widens toward recent centuries, when most traditions were written down. Dots on a bar are its documents.</span></div>`;
+
 const pill=v=>`<span class="pill" style="background:${MS.verdicts[v].color}">${MS.verdicts[v].label}</span>`;
 const flagP=t=>t.flag?pill(t.flag)+" ":"";
 const IMG=MS.images||{};const imgSrc=(f,w)=>"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(f)+"?width="+w;
@@ -223,28 +297,30 @@ function pager(prev,next,back){return `<nav class="pager" aria-label="Continue r
 const linkBible=`<a href="https://biblestruth.com/">Bible Sources</a>`,linkQuran=`<a href="https://quransources.com/">Quran Sources</a>`;
 
 const views={
- home(){return `<section><span class="k">A sister site of Bible Sources and Quran Sources</span>
+ home(){return `<section class="hero"><span class="k">A sister site of Bible Sources and Quran Sources</span>
   <h1>The world's myths, in their oldest documents.</h1>
   <p class="lede">For each mythology: which documents actually survive, how old they are, where they were found, what was happening when they were written, and what academic scholars say — including where they agree, where they argue, and where they parallel the Bible and the Qur'an.</p>
   <div class="actions"><a class="cta" href="#traditions">Browse the mythologies</a><a class="cta ghost" href="#parallels">See the Bible & Qur'an parallels</a><a class="cta ghost" href="#timeline">Timeline</a><a class="cta ghost" href="#" data-ask="">Ask the Oracle</a></div>
   <div class="stats"><div><b>${MS.traditions.length}</b>mythologies</div><div><b>${MS.texts.length}</b>key documents</div><div><b>${MS.parallels.length}</b>parallels assessed</div><div><b>${LIB.W.length}</b>books by ${LIB.A.length} scholars</div></div></section>
+  <section><h2>When each mythology was written down</h2><p class="sub">Every tradition on one timeline: the bars show when its surviving evidence was made, so you can see at a glance which mythologies overlapped. Click a bar to open it.</p>${tgKey()}${spansChart({group:true})}<p><a href="#timeline">Open the full timeline with every document ›</a></p></section>
   ${(()=>{const L=store.get("last",null);if(!L)return"";const o=L.kind==="f"?(MS.features||[]).find(x=>x.id===L.id):X(L.id);if(!o)return"";return `<div class="cont"><b>Continue where you left off:</b> <a href="#${L.kind==="f"?"feature":"text"}-${o.id}">${esc(o.title||o.name)} →</a></div>`})()}
   ${POSTS.length?`<section><h2>From the blog</h2><div class="grid">${POSTS.slice(0,3).map(postCard).join("")}</div><p><a href="#blog">All posts ›</a></p></section>`:""}
   ${subBox("site",true)}
   <section><h2>Choose a path</h2><p class="sub">Each mythology is a guided path: where the evidence comes from, the main stories in order, the original documents, the Bible and Qur'an comparisons, and the best books to read next.</p>
-  <div class="grid">${MS.traditions.map(t=>[t,storiesFor(t.id).length,MS.texts.filter(x=>x.t===t.id).length]).sort((a,b)=>b[1]-a[1]||b[2]-a[2]).slice(0,6).map(([t,ns,nd])=>`<a class="card" href="#t-${t.id}"><span class="k">${ns?ns+" stories · ":""}${nd} documents</span><h3>${esc(t.name)}</h3><p>${esc(t.region)}</p></a>`).join("")}</div>
+  <div class="grid">${MS.traditions.map(t=>[t,storiesFor(t.id).length,MS.texts.filter(x=>x.t===t.id).length]).sort((a,b)=>b[1]-a[1]||b[2]-a[2]).slice(0,6).map(([t,ns,nd])=>`<a class="card" data-rg style="${rgVar(t.id)}" href="#t-${t.id}"><span class="k">${ns?ns+" stories · ":""}${nd} documents</span><h3>${esc(t.name)}</h3><p>${esc(t.region)}</p></a>`).join("")}</div>
   <p><a href="#traditions">All ${MS.traditions.length} mythologies ›</a> · <a href="#library">Library of ${LIB.A.length} authors ›</a></p></section>
   ${(MS.features||[]).length?`<section><h2>Deep dives</h2><div class="grid">${MS.features.map(f=>`<a class="card" href="#feature-${f.id}"><span class="k">${esc(f.kicker)}</span><h3>${esc(f.title)}</h3><p>${esc(f.lede.slice(0,140))}…</p></a>`).join("")}</div></section>`:""}
   <section><h2>Start with a mythology</h2><p class="sub">Each one explains where our knowledge comes from and the main problem with the evidence.</p>
-  <div class="grid">${MS.traditions.map(t=>`<a class="card" href="#t-${t.id}"><span class="k">${esc(t.span)}</span><h3>${esc(t.name)}</h3><p>${esc(t.region)}</p></a>`).join("")}</div></section>
+  <div class="grid">${MS.traditions.map(t=>`<a class="card" data-rg style="${rgVar(t.id)}" href="#t-${t.id}"><span class="k">${esc(t.span)}</span><h3>${esc(t.name)}</h3><p>${esc(t.region)}</p></a>`).join("")}</div></section>
   <section><h2>Strongest links to the Bible and Qur'an</h2><p class="sub">Rated by how strongly scholars think one text drew on another.</p>
   <div class="grid">${MS.parallels.filter(p=>p.v==="strong").slice(0,6).map(parCard).join("")}</div></section>`},
- traditions(){return `<section><h1>Mythologies</h1><p class="sub">${MS.traditions.length} traditions, roughly from oldest written evidence to latest.</p>
-  <div class="grid">${MS.traditions.map(t=>`<a class="card" href="#t-${t.id}"><span class="k">${esc(t.span)} · ${storiesFor(t.id).length?storiesFor(t.id).length+" stories · ":""}${MS.texts.filter(x=>x.t===t.id).length} documents</span><h3>${esc(t.name)}</h3><p>${esc(t.intro)}</p></a>`).join("")}</div></section>`},
+ traditions(){return `<section><h1>Mythologies</h1><p class="sub">${MS.traditions.length} traditions, roughly from oldest written evidence to latest.</p>${tgKey()}${spansChart({group:true})}
+  <div class="grid">${MS.traditions.map(t=>`<a class="card" data-rg style="${rgVar(t.id)}" href="#t-${t.id}"><span class="k">${esc(t.span)} · ${storiesFor(t.id).length?storiesFor(t.id).length+" stories · ":""}${MS.texts.filter(x=>x.t===t.id).length} documents</span><h3>${esc(t.name)}</h3><p>${esc(t.intro)}</p></a>`).join("")}</div></section>`},
  t(id){const t=T(id);if(!t)return views.traditions();const ts=docsFor(id);const ps=MS.parallels.filter(p=>p.texts.some(x=>ts.find(y=>y.id===x)));
   const st=storiesFor(id);const au=LIB.A.filter(a=>a.tags.includes(id));const nRead=st.filter(f=>isRead("f",f.id)).length;
   const firstUnread=st.find(f=>!isRead("f",f.id));let n=0;
   return `<section><a class="back" href="#traditions">← All mythologies</a><span class="k" style="display:block;margin-top:1rem">${esc(t.region)} · ${esc(t.span)}</span><h1>${esc(t.name)}</h1><p class="lede">${esc(t.intro)}</p>
+  ${(()=>{const ov=overlaps(id);return `<h3 style="margin-top:1.2rem">In time: ${esc(t.span)}</h3>${spansChart({only:[id,...ov.slice(0,7).map(o=>o.id)],me:id,dim:true,dots:true})}${ov.length?`<p class="sub" style="margin-bottom:.3rem">Overlaps in time with ${ov.length} other mythologies:</p><div class="overl">${ov.map(o=>`<a href="#t-${o.id}" style="${rgVar(o.id)}">${esc(o.name)}</a>`).join("")}</div>`:""}`})()}
   <div class="pathbar"><a href="#" data-go="s-start">1 · Start here</a>${st.length?`<a href="#" data-go="s-stories">2 · The stories (${st.length})</a>`:""}${MY.by(id).length?`<a href="#" data-go="s-myths">Myths (${MY.by(id).length})</a>`:""}<a href="#" data-go="s-docs">${st.length?3:2} · Documents (${ts.length})</a>${ps.length?`<a href="#" data-go="s-par">${st.length?4:3} · Bible & Qur'an (${ps.length})</a>`:""}${au.length?`<a href="#" data-go="s-read">Read further (${au.length} authors)</a>`:""}</div>
   ${st.length?`<div class="cont"><b>${nRead?`You've read ${nRead} of ${st.length} stories.`:"Suggested path:"}</b> ${firstUnread?`Continue with <a href="#feature-${firstUnread.id}">${esc(firstUnread.title)} →</a>`:`All stories read — try the <a href="#" data-go="s-docs">documents</a>.`}</div>`:""}
   </section>
@@ -277,6 +353,7 @@ const views={
   <dt>Scholars to read</dt><dd>${esc(t.who)} — <a href="#scholars">full reading list</a></dd>
   ${(()=>{const tr=t.flag?[]:docTrans(t);return tr.length?`<dt>Buy a translation</dt><dd>${tr.map(w=>`${esc(w.title)} (${esc(w.a.name)}, ${w.y}) ${amzLink(w,"on Amazon (paid link)")}`).join("<br>")}</dd>`:""})()}
   ${t.flag?"":`<dt>Read it</dt><dd>${T(t.t).read.map(r=>`<a href="${r[1]}" target="_blank" rel="noopener">${esc(r[0])}</a>`).join("<br>")}</dd>`}</dl>
+  ${(()=>{if(t.yr<SEG[0][0]||t.yr>NOWY)return"";const at=MS.traditions.filter(x=>{const [a,b]=spanOf(x.id);return x.id===t.t||(a<=t.yr&&b>=t.yr)});return `<h2 class="bar" style="margin-top:2rem">Where this sits in time</h2><p class="sub">${esc(t.date)}. ${at.length>1?`Other mythologies with surviving evidence from about the same time:`:""}</p>${spansChart({only:at.map(x=>x.id),me:t.t,at:t.yr})}`})()}
   ${ps.length?`<h2 style="margin-top:2rem">Parallels</h2><div class="grid">${ps.map(parCard).join("")}</div>`:""}
   ${pager(pv&&["#text-"+pv.id,pv.name],nx&&["#text-"+nx.id,nx.name],["#t-"+t.t,T(t.t).name])}</section>`},
  features(){const F=MS.features||[];return `<section><h1>Deep dives</h1><p class="sub">One story at a time, told in full: every version, where each copy was found, and how it echoes in later texts.</p>
@@ -307,7 +384,7 @@ const views={
   <dt>What is the same</dt><dd>${esc(p.same)}</dd><dt>What is different</dt><dd>${esc(p.diff)}</dd><dt>What scholars conclude</dt><dd>${esc(p.view)}</dd><dt>Ask</dt><dd><a href="#" data-ask="${esc("Explain the parallel: "+p.title+". What is the strongest evidence on each side?")}">Ask the Oracle about this ›</a></dd></dl>
   ${p.texts.length?`<h2 style="margin-top:2rem">The documents</h2><div class="list">${p.texts.map(X).map(textCard).join("")}</div>`:""}</section>`},
  timeline(){const l=[...MS.texts].sort((a,b)=>a.yr-b.yr);
-  return `<section><h1>Timeline</h1><p class="sub">Each document placed at its approximate date of composition or oldest copy. Many dates are ranges; see each entry.</p>
+  return `<section><h1>Timeline</h1><p class="sub">Each document placed at its approximate date of composition or oldest copy. Many dates are ranges; see each entry.</p><h2 class="bar">How the mythologies overlap</h2>${tgKey()}${spansChart({group:true,dots:true})}<h2 class="bar">Every document, in date order</h2>
   <div class="tl">${l.map(t=>`<div class="e"><span class="y">${yrs(t.yr)}</span><span class="k">${esc(T(t.t).name)}</span><br><a href="#text-${t.id}"><b>${esc(t.name)}</b></a><br><span style="color:var(--muted);font-size:.92rem">${esc(t.date)}</span></div>`).join("")}</div></section>`},
  scholars(){return views.library("")},
  scholarsOld(){return `<section><h1>Scholars and books</h1><p class="sub">University historians, archaeologists and philologists whose published work this site summarises. Where they disagree, the entries say so.</p>
@@ -348,7 +425,8 @@ const views={
   return `<section><h1>Chronicle of myths</h1><p class="lede">Every myth on the site placed in history by the date of its oldest surviving source — ${L.length} myths from the first clay tablets to traditions recorded in our own time.</p>
   <p class="sub">The date is when the story is first written down or recorded, not when it was first told; many myths are much older than their oldest copy.</p>
   <div class="chips"><a class="chip ${!tag?"on":""}" href="#chronicle">All</a>${MS.traditions.filter(t=>c[t.id]).map(t=>`<a class="chip ${tag===t.id?"on":""}" href="#chronicle-${t.id}">${esc(t.name)}</a>`).join("")}</div>
-  ${ER.map(([a,b,name,note],i)=>{const g=L.filter(([y])=>y>=a&&y<b);if(!g.length)return"";return `<details class="era" ${i<2||tag?"open":""}><summary><b>${name}</b> <span class="sub">· ${g.length} myths</span></summary><p class="sub">${note}</p><ul class="works">${g.map(([y,m])=>`<li><span class="yr">${fy(y)}</span> <a href="#myth-${m.id}"><b>${esc(m.title)}</b></a> <span class="kind">${esc(T(m.t)?T(m.t).name:m.t)}</span></li>`).join("")}</ul></details>`}).join("")}</section>`},
+  ${(()=>{const n=ER.map(([a,b])=>L.filter(([y])=>y>=a&&y<b).length),mx=Math.max(1,...n);return `<h2 class="bar" style="margin-top:1.5rem">Myths by the age of their oldest source</h2><div class="hist">${ER.map((e,i)=>`<a href="#" data-go="era-${i}" onclick="var d=document.getElementById('era-${i}');if(d)d.open=true" title="${esc(e[2])}: ${n[i]} myths"><b>${n[i]}</b><i style="height:${Math.max(2,Math.sqrt(n[i]/mx)*100)}%"></i></a>`).join("")}</div><div class="histl">${ER.map(e=>`<span>${esc(e[2])}</span>`).join("")}</div><p class="sub" style="font-size:.85rem">Bar heights use a square-root scale so that the earliest periods stay visible. Click a bar to jump to that period.</p>`})()}
+  ${ER.map(([a,b,name,note],i)=>{const g=L.filter(([y])=>y>=a&&y<b);if(!g.length)return"";return `<details class="era" id="era-${i}" ${i<2||tag?"open":""}><summary><b>${name}</b> <span class="sub">· ${g.length} myths</span></summary><p class="sub">${note}</p><ul class="works">${g.map(([y,m])=>`<li><span class="yr">${fy(y)}</span> <a href="#myth-${m.id}"><b>${esc(m.title)}</b></a> <span class="kind">${esc(T(m.t)?T(m.t).name:m.t)}</span></li>`).join("")}</ul></details>`}).join("")}</section>`},
  library(tag){tag=tag||"";const q=fold(state.libq);const mode=state.libmode||"authors";
   const inTag=a=>!tag||a.tags.includes(tag);
   let body;
