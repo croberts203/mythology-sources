@@ -35,13 +35,8 @@ MS.lib = (MS.lib||"") + `
 1981|Folclorul românesc|B
 @kohfeldt|Mary Lou Kohfeldt|Biographer|celtic|The life of Lady Gregory.
 1985|Lady Gregory: The Woman behind the Irish Renaissance|B
-@josjacobs|Joseph Jacobs|1854–1916|Folklorist and historian|norse|Editor of the classic English, Celtic and Indian fairy-tale books.
++josjacobs
 1889|The Fables of Aesop, as First Printed by William Caxton (with a history of the Aesopic fable)|E
-1890|English Fairy Tales|E
-1892|Celtic Fairy Tales|E
-1892|Indian Fairy Tales|E
-1894|More English Fairy Tales|E
-1894|More Celtic Fairy Tales|E
 1916|Europa's Fairy Book|E
 @clouston|W. A. Clouston|1843–1896|Folklorist|arabian|The wandering of tales between East and West.
 1887|Popular Tales and Fictions: Their Migrations and Transformations|B
