@@ -192,7 +192,6 @@ MS.lib = (MS.lib||"") + `
 1957|Old Testament Theology (2 vols., 1957–60)|B
 @wellhausen|Julius Wellhausen|1844–1918|Biblical scholar (Göttingen)|bible,arabian|Classic statement of the documentary hypothesis; also studied pre-Islamic Arabian religion.
 1883|Prolegomena to the History of Israel|B
-1887|Reste arabischen Heidentums|B
 @noth|Martin Noth|1902–1968|Biblical scholar (Bonn)|bible|Traditions of the Pentateuch and the Deuteronomistic History.
 1943|Überlieferungsgeschichtliche Studien (Eng. The Deuteronomistic History, 1981)|B
 1948|Überlieferungsgeschichte des Pentateuch (Eng. A History of Pentateuchal Traditions, 1972)|B

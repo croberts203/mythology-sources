@@ -31,8 +31,6 @@ MS.lib = (MS.lib||"") + `
 1986|Give Me My Father's Body: The Life of Minik, the New York Eskimo|B
 @jmacdonald|John MacDonald|—|Researcher (Igloolik Research Centre)|inuit|Inuit star lore and its stories, gathered with Iglulik elders.
 1998|The Arctic Sky: Inuit Astronomy, Star Lore, and Legend|B
-+merkur
-1991|Powers Which We Do Not Know: The Gods and Spirits of the Inuit|B
 @cyvang|Chia Youyee Vang|—|Historian (Wisconsin–Milwaukee)|hmong|The making of Hmong communities in the United States.
 2010|Hmong America: Reconstructing Community in Diaspora|B
 @beauclair|Inez de Beauclair|1897–1981|Ethnologist (Academia Sinica)|hmong,taiwanese|Field studies of the Miao and other peoples of Guizhou.
@@ -110,8 +108,6 @@ MS.lib = (MS.lib||"") + `
 1999|The Philosophical View of the Great Perfection in the Tibetan Bon Religion|B
 +tucci
 1932|Indo-Tibetica (4 vols., 1932–1941)|B
-+snellgrove
-1957|Buddhist Himalaya|B
 +karmay
 2005|Feast of the Morning Light: The Eighteenth Century Wood-engravings of Shenrab's Life-stories and the Bon Canon from Gyalrong|B
 +kvaerne

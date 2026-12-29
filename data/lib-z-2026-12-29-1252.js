@@ -16,7 +16,6 @@ MS.lib = (MS.lib||"") + `
 @sevcenko|Ihor Ševčenko|1922–2009|Byzantinist (Harvard)|roman|Byzantine literature and hagiography; editor of the Life of Nicholas of Sion.
 1984|The Life of Saint Nicholas of Sion (ed. and trans., with Nancy Patterson Ševčenko)|T
 1991|Byzantium and the Slavs in Letters and Culture|B
-+sivanov
 @sfjohnson|Scott Fitzgerald Johnson|Historian of late antiquity (University of Oklahoma)|roman|The Life and Miracles of Thecla and late antique literature.
 2006|The Life and Miracles of Thekla: A Literary Study|B
 +crapp
@@ -100,20 +99,10 @@ MS.lib = (MS.lib||"") + `
 1992|Story-Telling Techniques in the Arabian Nights|B
 @mgerhardt|Mia I. Gerhardt|1918–1988|Literary scholar (Utrecht)|arabian|The first full literary study of the Nights.
 1963|The Art of Story-Telling: A Literary Study of the Thousand and One Nights|B
-+jekeller
 +pbrown
 1982|Society and the Holy in Late Antiquity|B
-+avcameron
-+ramarkus
-+rvandam
-+goffart
-+jmwallacehadrill
 +lapidge
 2009|Byrhtferth of Ramsey: The Lives of St Oswald and St Ecgwine (ed. and trans.)|T
-+colgrave
-1968|The Earliest Life of Gregory the Great, by an Anonymous Monk of Whitby (ed. and trans.)|T
-+chtalbot
-1959|The Life of Christina of Markyate, a Twelfth Century Recluse (ed. and trans.)|T
 +dagron
 1978|Vie et miracles de sainte Thècle (ed.)|T
 @vanhouts|Elisabeth van Houts|b. 1952|Medievalist (Cambridge)|norse|The Normans, their dukes and their historians.

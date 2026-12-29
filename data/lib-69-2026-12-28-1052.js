@@ -67,7 +67,6 @@ MS.lib = (MS.lib||"") + `
 1997|Early Irish Farming|B
 +gmurphy
 1953|Duanaire Finn, part 3: Introduction, Notes and Glossary|E
-1956|Early Irish Lyrics: Eighth to Twelfth Century|T
 +oriain
 2006|Feastdays of the Saints: A History of Irish Martyrologies|B
 +orchard
@@ -86,8 +85,6 @@ MS.lib = (MS.lib||"") + `
 2003|Now I Know Only So Far: Essays in Ethnopoetics|B
 +melchert
 1994|Anatolian Historical Phonology|B
-+lambert
-1969|Atra-ḫasīs: The Babylonian Story of the Flood|T
 +aschafer
 2002|Mirror of His Beauty: Feminine Images of God from the Bible to the Early Kabbalah|B
 2009|The Origins of Jewish Mysticism|B

@@ -6,7 +6,6 @@ MS.lib = (MS.lib||"") + `
 1910|Iroquois Uses of Maize and Other Food Plants|B
 1916|The Constitution of the Five Nations|B
 +hewitt
-1903|Iroquoian Cosmology, part 1|T
 1928|Iroquoian Cosmology, part 2|T
 +curtin
 1890|Myths and Folk-lore of Ireland|B
@@ -35,7 +34,6 @@ MS.lib = (MS.lib||"") + `
 @voegelincf|Carl F. Voegelin|1906–1986|Linguist and anthropologist (Indiana)|nativeamerican|Shawnee language and religion.
 1936|The Shawnee Female Deity|B
 +jroscoe
-1911|The Baganda|B
 1915|The Northern Bantu|B
 1923|The Banyankole|B
 +bray
@@ -44,8 +42,6 @@ MS.lib = (MS.lib||"") + `
 1905|Ekitabo kye Mpisa za Baganda (The Customs of the Baganda)|B
 +beier
 1966|The Origin of Life and Death: African Creation Myths|E
-+abimbola
-1975|Sixteen Great Poems of Ifá|T
 +vansina
 1965|Oral Tradition: A Study in Historical Methodology|B
 +jmiddleton
@@ -147,8 +143,6 @@ MS.lib = (MS.lib||"") + `
 1980|Kinder- und Hausmärchen, Ausgabe letzter Hand (editor)|E
 +dasent
 1861|The Story of Burnt Njal|T
-+guterman
-1945|Russian Fairy Tales (Afanas'ev)|T
 @penningtona|Anne Pennington|1934–1981|Slavist (Oxford)|slavic|Serbian epic in English.
 1984|Marko the Prince: Serbo-Croat Heroic Songs (with Peter Levi)|T
 +niane

@@ -105,8 +105,6 @@ MS.lib = (MS.lib||"") + `
 1993|Cargo Cult: Strange Stories of Desire from Melanesia and Beyond|B
 @weiner|Annette B. Weiner|1933–1997|Anthropologist (NYU)|melanesian|Trobriand women and exchange.
 1976|Women of Value, Men of Renown|B
-+malinowski
-1922|Argonauts of the Western Pacific|B
 @radyveszpremy|Martyn Rady and László Veszprémy|—|Historians|finnish|Edition of the Gesta Hungarorum.
 2010|Anonymus and Master Roger|T
 `;

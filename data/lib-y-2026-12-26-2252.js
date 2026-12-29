@@ -24,9 +24,6 @@ MS.lib = (MS.lib||"") + `
 1949|Grundzüge des estnischen Volksglaubens (3 vols., 1949–57)|B
 +haavio
 1959|Karjalan jumalat (The Gods of Karelia)|B
-1967|Suomalainen mytologia (Finnish Mythology)|B
-+siikala
-1978|The Rite Technique of the Siberian Shaman|B
 +jsimpson
 1988|Scandinavian Folktales|T
 +kmbriggs
@@ -38,7 +35,6 @@ MS.lib = (MS.lib||"") + `
 1963|Russkie agrarnye prazdniki (Russian Agrarian Festivals)|B
 +harva
 1913|Die Wassergottheiten der finnisch-ugrischen Völker|B
-1926|Die Religion der Tscheremissen|B
 +rybakov
 1987|Yazychestvo drevnei Rusi (Paganism of Ancient Rus)|B
 +demanthatt
@@ -83,7 +79,6 @@ MS.lib = (MS.lib||"") + `
 @rpnorris|Ray P. Norris|Astrophysicist (CSIRO)|australian|Introduced Aboriginal astronomy to a wide public.
 2009|Emu Dreaming: An Introduction to Australian Aboriginal Astronomy (with Cilla Norris)|B
 +orbell
-1985|Hawaiki: A New Approach to Maori Tradition|B
 1985|The Natural World of the Maori|B
 +campany
 2015|A Garden of Marvels: Tales of Wonder from Early Medieval China|T
@@ -168,8 +163,6 @@ MS.lib = (MS.lib||"") + `
 1993|The Liturgy of Opening the Mouth for Breathing|T
 +szpakowska
 2008|Daily Life in Ancient Egypt: Recreating Lahun|B
-+gardiner
-1935|Hieratic Papyri in the British Museum, Third Series: Chester Beatty Gift|T
 +nlwhitehead
 1988|Lords of the Tiger Spirit: A History of the Caribs in Colonial Venezuela and Guyana, 1498–1820|B
 1997|The Discoverie of the Large, Rich and Bewtiful Empyre of Guiana, by Sir Walter Ralegh|T

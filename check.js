@@ -22,4 +22,10 @@ console.log((MS.features||[]).length+' deep dives');
   const txt=JSON.stringify(p.body)+JSON.stringify(p.sources||[]);for(const m of txt.matchAll(/\[\[(myth|text|parallel|feature|t|author|post|library):([a-z0-9-]+)\|/g)){const k=m[1],i=m[2];const ok=k==='myth'?myths.has(i):k==='text'?ids.has(i):k==='parallel'?pids2.has(i):k==='feature'?fe.has(i):k==='t'?tr.has(i):true;if(!ok)err('post '+p.id+' bad link '+k+':'+i)}
   p.body.forEach(b=>{if(b[0]==='myths')b[1].forEach(i=>{if(!myths.has(i))err('post '+p.id+' bad myth card '+i)});if(b[0]==='docs')b[1].forEach(i=>{if(!ids.has(i))err('post '+p.id+' bad doc card '+i)})})});console.log((MS.posts||[]).length+' blog posts')}
 Object.keys(MS.images||{}).forEach(k=>{if(!ids.has(k))err('image for unknown text '+k)});console.log(Object.keys(MS.images||{}).length+' pictures');
+// Library: no work listed twice for the same author (same title ignoring accents, punctuation and notes in brackets, or the same year with one title a longer form of the other)
+{const norm=t=>t.normalize('NFD').replace(/\p{M}/gu,'').replace(/\(.*?\)/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'');const by={};let nw=0;
+ fs.readdirSync('data').filter(f=>/^lib-.*\.js$/.test(f)).sort().forEach(f=>{let cur=null;fs.readFileSync('data/'+f,'utf8').split('\n').forEach(l=>{l=l.trim();if(l[0]==='@'||l[0]==='+'){cur=l.slice(1).split('|')[0];return}
+  const m=l.match(/^(\d{3,4})\|(.+)\|([BATRE])$/);if(!m||!cur)return;nw++;const n=norm(m[2]),L=by[cur]=by[cur]||[];
+  const hit=L.find(o=>o.n===n||(o.y===m[1]&&Math.min(o.n.length,n.length)>=8&&(o.n.startsWith(n)||n.startsWith(o.n))));
+  if(hit)err('library work listed twice for '+cur+': "'+m[2]+'" in '+f+' (already in '+hit.f+')');else L.push({n,y:m[1],f})})});console.log(nw+' library works');}
 process.exit(bad?1:0);

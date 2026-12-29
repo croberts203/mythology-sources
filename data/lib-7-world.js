@@ -112,7 +112,6 @@ MS.lib = (MS.lib||"") + `
 @ramsey|Jarold Ramsey|Literary scholar (Rochester)|nativeamerican|Oregon Indian myths.
 1977|Coyote Was Going There: Indian Literature of the Oregon Country|T
 @demallie|Raymond J. DeMallie|1946–2021|Anthropologist (Indiana)|nativeamerican|Lakota belief and Black Elk.
-1980|Lakota Belief and Ritual (by James R. Walker; editor, with Elaine Jahner)|T
 1984|The Sixth Grandfather: Black Elk's Teachings Given to John G. Neihardt|T
 @neihardt|John G. Neihardt|1881–1973|Poet|nativeamerican|Black Elk Speaks.
 1932|Black Elk Speaks|B
@@ -210,7 +209,6 @@ MS.lib = (MS.lib||"") + `
 @orbell|Margaret Orbell|1934–2017|Scholar of Māori literature|polynesian|Encyclopedia of Māori myth.
 1995|The Illustrated Encyclopedia of Maori Myth and Legend|R
 @luomala|Katharine Luomala|1907–1992|Anthropologist (Hawaii)|polynesian|Maui the trickster.
-1949|Maui-of-a-Thousand-Tricks|B
 1955|Voices on the Wind: Polynesian Myths and Chants|B
 @thenry|Teuira Henry|1847–1915|Teacher and recorder|polynesian|Ancient Tahiti from her grandfather's records.
 1928|Ancient Tahiti|B

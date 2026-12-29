@@ -6,7 +6,6 @@ MS.lib = (MS.lib||"") + `
 @devries|Jan de Vries|1890–1964|Germanist (Leiden)|norse,celtic|The standard handbook of Germanic religion for decades.
 1956|Altgermanische Religionsgeschichte (2nd ed., 2 vols., 1956–57)|B
 1961|Altnordisches etymologisches Wörterbuch|R
-1961|Keltische Religion|B
 1963|Heroic Song and Heroic Legend|B
 @turvillepetre|Gabriel Turville-Petre|1908–1978|Old Norse scholar (Oxford)|norse|Classic English survey of Norse myth and religion.
 1953|Origins of Icelandic Literature|B
@@ -68,9 +67,7 @@ MS.lib = (MS.lib||"") + `
 @jonaskr|Jónas Kristjánsson|1924–2014|Director, Árni Magnússon Institute|norse|Standard history of Icelandic medieval literature.
 1988|Eddas and Sagas: Iceland's Medieval Literature|B
 @andersson|Theodore M. Andersson||Germanist (Stanford)|norse|Studies of the Brynhild legend and saga origins.
-1964|The Problem of Icelandic Saga Origins|B
 1980|The Legend of Brynhild|B
-2006|The Growth of the Medieval Icelandic Sagas (1180–1280)|B
 @steinsland|Gro Steinsland||Historian of religions (Oslo)|norse|Theory of the sacred marriage between god and giantess in royal ideology.
 1991|Det hellige bryllup og norrøn kongeideologi|B
 2005|Norrøn religion: myter, riter, samfunn|B

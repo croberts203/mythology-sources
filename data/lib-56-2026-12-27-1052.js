@@ -71,7 +71,6 @@ MS.lib = (MS.lib||"") + `
 1910|Fianaigecht|T
 1912|Sanas Cormaic: An Old-Irish Glossary (Anecdota from Irish Manuscripts IV)|T
 +ddavis
-2008|Vis and Ramin|T
 2016|The Mirror of My Heart: A Thousand Years of Persian Poetry by Women|T
 +emerson
 1903|Hawaiian Antiquities (Moolelo Hawaii), by David Malo|T

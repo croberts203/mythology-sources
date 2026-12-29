@@ -101,10 +101,6 @@ MS.lib = (MS.lib||"") + `
 1970|Agathias|B
 +ejeffreys
 1986|The Chronicle of John Malalas (translation, with Michael Jeffreys and Roger Scott)|T
-+mlwest
-1985|The Hesiodic Catalogue of Women|B
-1992|Ancient Greek Music|B
-2003|Homeric Hymns, Homeric Apocrypha, Lives of Homer (Loeb)|T
 +graziosi
 2013|The Gods of Olympus: A History|B
 +kaldellis

@@ -39,8 +39,6 @@ MS.lib=(MS.lib||"")+`
 2016|Thunder Shaman: Making History with Mapuche Spirits in Chile and Patagonia|B
 +faron
 1968|The Mapuche Indians of Chile|B
-+dillehay
-2007|Monuments, Empires, and Resistance: The Araucanian Polity and Ritual Narratives|B
 @durrant|Stephen Durrant|Sinologist (Oregon)|siberian|Translator of the Manchu shamaness epic.
 1977|The Tale of the Nišan Shamaness: A Manchu Folk Epic (with Margaret Nowak)|T
 @hguenther|Herbert V. Guenther|1917–2006|Buddhologist (Saskatchewan)|tibetan|Translations of the Kagyu masters' lives and teachings.

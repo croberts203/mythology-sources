@@ -129,7 +129,6 @@ MS.lib = (MS.lib||"") + `
 +legoff
 1999|Saint François d'Assise|B
 +vauchez
-2009|François d'Assise: entre histoire et mémoire|B
 1975|La spiritualité du Moyen Âge occidental, VIIIe–XIIe siècle|B
 +sabatier
 1898|Speculum perfectionis seu S. Francisci Assisiensis legenda antiquissima|E

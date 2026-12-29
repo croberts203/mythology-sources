@@ -82,7 +82,6 @@ MS.lib = (MS.lib||"") + `
 1984|Akhenaten: The Heretic King|B
 1986|Pharaonic King-Lists, Annals and Day-Books|B
 1992|Egypt, Canaan, and Israel in Ancient Times|B
-2001|The Oxford Encyclopedia of Ancient Egypt (editor, 3 vols.)|R
 @kemp|Barry Kemp||Egyptologist (Cambridge)|egypt|Director of the Amarna excavations; standard social history of Egypt.
 1989|Ancient Egypt: Anatomy of a Civilization|B
 2012|The City of Akhenaten and Nefertiti: Amarna and Its People|B

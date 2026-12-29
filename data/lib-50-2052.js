@@ -116,8 +116,6 @@ MS.lib = (MS.lib||"") + `
 1991|Twisted Histories, Altered Contexts: Representing the Chambri in a World System|B
 @mjolly|Margaret Jolly|Anthropologist (Australian National University)|melanesian|Gender and custom in Vanuatu.
 1994|Women of the Place: Kastom, Colonialism and Gender in Vanuatu|B
-+firth
-1936|We the Tikopia: A Sociological Study of Kinship in Primitive Polynesia|B
 @janhunen|Juha Janhunen|Linguist (Helsinki)|siberian,turkic|Peoples and languages of Manchuria.
 1996|Manchuria: An Ethnic History|B
 @basilov|Vladimir N. Basilov|1937–1998|Ethnographer (Moscow)|turkic,siberian|Shamanism and Islam in Central Asia.

@@ -160,7 +160,6 @@ MS.lib = (MS.lib||"") + `
 1989|Shinto and the State, 1868–1988|B
 2017|Shinto: A History|B
 @teeuwenbreen|John Breen and Mark Teeuwen|—|Historians (Kyoto; Oslo)|japanese|Shinto as a historical construction.
-2010|A New History of Shinto|B
 @blacker|Carmen Blacker|1924–2009|Japanologist (Cambridge)|japanese|Shamanic practices in Japan.
 1975|The Catalpa Bow: A Study of Shamanistic Practices in Japan|B
 @tyler|Royall Tyler|Japanologist|japanese|Japanese tales and the Tale of Genji.

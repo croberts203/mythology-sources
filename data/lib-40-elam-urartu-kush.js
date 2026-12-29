@@ -19,8 +19,6 @@ MS.lib = (MS.lib||"") + `
 1912|Une relation de la huitième campagne de Sargon|T
 +msalvini
 2008|Corpus dei testi urartei (vols. I–III)|R
-+piotrovsky
-1969|The Ancient Civilization of Urartu|B
 @lroller|Lynn E. Roller|—|Classical archaeologist (UC Davis)|urartu,greek|The Phrygian Mother and her Greek and Roman cult.
 1999|In Search of God the Mother: The Cult of Anatolian Cybele|B
 @brixhe|Claude Brixhe|1933–2020|Linguist (Nancy)|urartu|Phrygian inscriptions.
