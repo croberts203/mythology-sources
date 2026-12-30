@@ -393,6 +393,30 @@ D("laiombre","roman","Jean Renart, Le Lai de l'Ombre (The Lay of the Shadow)",12
  "Jean Renart also wrote L'Escoufle and Guillaume de Dole.",
  "Joseph Bédier's editions of the poem (1890 and 1913) began his famous attack on Lachmann's method of textual criticism.",
  "Joseph Bédier (ed., 1890 and 1913); Félix Lecoy (ed., 1979)");
+D("mulesansfrein","celtic","Paien de Maisières, La Mule sans frein (The Mule without a Bridle)",1200,"c. 1200",
+ "A single manuscript, Bern, Burgerbibliothek 354.","Old French",
+ "A short Arthurian romance of Gawain's quest to recover a damsel's bridle, with a revolving castle and a beheading game.",
+ "The beheading test links it with the Irish Bricriu's Feast and with Sir Gawain and the Green Knight.",
+ "The author's name, 'Paien of Maisières', may be a playful counterpart to 'Chrétien de Troyes'.",
+ "R. C. Johnston and D. D. R. Owen (eds., Two Old French Gauvain Romances, 1972)");
+D("cambridgeff238","celtic","Cambridge University Library MS Ff.2.38 (a household book of Middle English romances)",1475,"c. 1450–1500",
+ "Cambridge University Library, MS Ff.2.38.","Middle English",
+ "A large manuscript of devotional texts and popular romances: Le Bone Florence of Rome, Sir Triamour, The Erl of Tolous, Sir Eglamour, Sir Degaré, Octavian, Robert of Sicily and Guy of Warwick.",
+ "Probably made for a family household in the English Midlands; several romances survive only or best here.",
+ "Le Bone Florence of Rome survives only in this manuscript.",
+ "Frances McSparran and P. R. Robinson (facsimile edition, 1979)");
+D("eracle","roman","Gautier d'Arras, Eracle",1180,"c. 1176–1184",
+ "Three manuscripts: Paris, BnF fr. 1444 and fr. 24430, and Turin.","Old French",
+ "A verse romance of the boy Eracle, gifted to judge stones, horses and women, who becomes the emperor Heraclius and recovers the True Cross.",
+ "Gautier wrote for the court of Champagne and of Blois, as a rival of Chrétien de Troyes; the story of the empress Athanaïs and her lover forms its middle part.",
+ "The historical Heraclius (r. 610–641) brought the Cross back to Jerusalem in 630.",
+ "Guy Raynaud de Lage (ed., Eracle, 1976)");
+D("silence","roman","Heldris de Cornuälle, Le Roman de Silence",1270,"thirteenth century",
+ "A single manuscript, Nottingham, University Library, Mi LM 6, found in 1911 among the papers of Wollaton Hall.","Old French",
+ "A romance of a girl raised as a boy so that she can inherit, with a debate between Nature and Nurture and the capture of Merlin.",
+ "Unknown until the twentieth century; first edited by Lewis Thorpe (1972).",
+ "Much discussed in studies of medieval gender.",
+ "Lewis Thorpe (ed., 1972); Sarah Roche-Mahdi (ed. and tr., 1992)");
 // Spanish and Portuguese
 D("tirsoburlador","iberian","Tirso de Molina (attributed), El burlador de Sevilla y convidado de piedra (The Trickster of Seville and the Stone Guest)",1630,"printed 1630 (written c. 1616–1625)",
  "Printed in Doce comedias nuevas de Lope de Vega Carpio y otros autores (Barcelona, 1630); a related version is Tan largo me lo fiáis.","Spanish",
