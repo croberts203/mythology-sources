@@ -168,6 +168,33 @@ section>h2:first-child::after,section h2.bar::after{content:"";display:block;wid
 .hist a:hover i{filter:brightness(1.15)}.hist a b{color:var(--fg);font-size:.78rem}
 .histl{display:flex;gap:6px;padding:0 .2rem;font:600 .68rem var(--sans);color:var(--muted)}.histl span{flex:1;text-align:center;line-height:1.2}
 .overl{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0 0}.overl a{font-size:.82rem;text-decoration:none;border-radius:999px;padding:.15rem .65rem;border:1px solid var(--line);border-left:5px solid var(--rg)}
+
+/* ---- Myth pages and phones (2026-12-29 evening) ---- */
+.mhead{margin-top:1rem;padding:.9rem 1.1rem .7rem;border-left:6px solid var(--rg);border-radius:0 14px 14px 0;background:linear-gradient(90deg,color-mix(in srgb,var(--rg) 14%,transparent),transparent 75%)}
+.mhead .k{display:block;color:var(--rg);font-weight:700}.mhead h1{margin:.2rem 0 0}
+.mt{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:.8rem 1.1rem .6rem;margin:1.2rem 0 1.4rem;max-width:52rem}
+.mt-h{font:700 .78rem var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:1.9rem}
+.mt-tr{position:relative;height:30px;margin:0 .4rem 1.4rem}
+.mt-gl{position:absolute;top:-4px;bottom:-4px;width:1px;background:var(--line)}
+.mt-gl span{position:absolute;top:100%;transform:translateX(-50%);margin-top:4px;font:600 .66rem var(--sans);color:var(--muted);white-space:nowrap}
+.mt-span{position:absolute;top:9px;height:12px;border-radius:6px;background:var(--rg);opacity:.35}
+.mt-d{position:absolute;top:8px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--rg);border:2px solid var(--card);box-shadow:0 0 0 1px var(--rg);transition:transform .15s;z-index:2}
+.mt-d:hover{transform:scale(1.35)}.mt-d.o{background:var(--accent2);box-shadow:0 0 0 1px var(--accent2),0 0 0 5px color-mix(in srgb,var(--accent2) 25%,transparent);z-index:3}
+.mt-lab{position:absolute;bottom:100%;margin-bottom:6px;transform:translateX(-50%);z-index:3}
+.mt-lab span{display:inline-block;font:700 .72rem var(--sans);color:#fff;background:var(--accent2);border-radius:999px;padding:.1rem .55rem;white-space:nowrap}
+.mt-cap{font-size:.8rem;color:var(--muted);margin:0;line-height:1.7}
+.mt-k{display:inline-block;width:11px;height:11px;border-radius:50%;margin:0 .3rem 0 .6rem;vertical-align:-1px}.mt-k:first-child{margin-left:0}
+.mt-k.s{border-radius:3px;background:var(--rg);opacity:.35}.mt-k.d{background:var(--rg)}.mt-k.o{background:var(--accent2)}
+@media(max-width:700px){
+ nav.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0 -1rem;padding:0 1rem .3rem;scroll-snap-type:x proximity;
+  -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+ nav.tabs::-webkit-scrollbar{display:none}
+ nav.tabs a{flex:0 0 auto;scroll-snap-align:start}
+ .oracle-btn{font-size:0;gap:0;padding:.8rem;right:12px;bottom:12px}.oracle-btn svg{width:24px;height:24px}
+ .hero{padding:1.6rem 1.2rem 1.4rem;border-radius:18px}.hero h1{font-size:2.1rem}.hero .lede{font-size:1rem}
+ .hero .stats b{font-size:1.8rem}
+ .mt-gl:nth-child(2) span,.mt-gl:nth-child(5) span{display:none}
+}
 </style>
 </head>
 <body>
@@ -229,6 +256,10 @@ const spansChart=(opts={})=>{const lw=opts.lw||"11.5rem";let list=(opts.only?opt
  return `<div class="tg" style="--lw:${lw}"><div class="inner">${tgAxis()}<div class="rows">${grid}${body}</div></div></div>`};
 const tgKey=()=>`<div class="tgkey">${Object.values(RG).map(([n,c])=>`<span style="--rg:${c}"><i></i>${n}</span>`).join("")}<span>The scale widens toward recent centuries, when most traditions were written down. Dots on a bar are its documents.</span></div>`;
 
+// compact time strip for one myth: the tradition's span, the myth's source documents as dots, and its oldest source marked
+const mythTime=(m,docs)=>{const ds=docs.filter(d=>typeof d.yr==="number"&&d.yr>=SEG[0][0]&&d.yr<=NOWY);if(!ds.length)return"";const [a,b]=spanOf(m.t);const o=ds.slice().sort((x,y)=>x.yr-y.yr)[0];const tn=T(m.t).name;
+ const tk=[-3000,-1000,0,1000,1500,2000];
+ return `<div class="mt" style="${rgVar(m.t)}"><div class="mt-h">When this story was written down</div><div class="mt-tr">${tk.map(y=>`<i class="mt-gl" style="left:${tx(y)}%"><span>${tickL(y)}</span></i>`).join("")}<i class="mt-span" style="left:${tx(a)}%;width:${Math.max(.8,tx(b)-tx(a))}%" title="${esc(tn)}: ${esc(T(m.t).span||"")}"></i>${ds.map(d=>`<a class="mt-d${d===o?" o":""}" href="#text-${d.id}" style="left:${tx(d.yr)}%" title="${esc(d.name)} (${esc(d.date)})"></a>`).join("")}<b class="mt-lab" style="left:${tx(o.yr)}%"><span>${esc(yrs(o.yr))}</span></b></div><p class="mt-cap"><span class="mt-k s"></span>${esc(tn)} evidence, ${esc(T(m.t).span||"")} ${ds.length>1?`<span class="mt-k d"></span>this story's other sources `:""}<span class="mt-k o"></span>${ds.length>1?"oldest source":"source"}: ${esc(o.name)}</p></div>`};
 const pill=v=>`<span class="pill" style="background:${MS.verdicts[v].color}">${MS.verdicts[v].label}</span>`;
 const flagP=t=>t.flag?pill(t.flag)+" ":"";
 const IMG=MS.images||{};const imgSrc=(f,w)=>"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(f)+"?width="+w;
@@ -399,8 +430,8 @@ const views={
   <div id="myres">${body}</div></section>`},
  myth(id){const m=MY.B[id];if(!m)return views.myths();const L=MY.by(m.t),k=L.indexOf(m),pv=L[k-1],nx=L[k+1];const docs=m.src.map(X).filter(Boolean);
   const rel=MY.L.filter(x=>x!==m&&x.src.some(s=>m.src.includes(s))).slice(0,6);
-  return `<section><a class="back" href="#myths-${m.t}">← ${esc(T(m.t).name)} myths</a><div class="crumb">Myth ${k+1} of ${L.length} in <a href="#t-${m.t}">${esc(T(m.t).name)}</a>, A–Z</div><span class="k" style="display:block;margin-top:1rem">${esc(T(m.t).name)}</span><h1>${esc(m.title)}</h1>
-  <p class="lede">${esc(m.sum)}</p><dl class="f"><dt>Where to read it</dt><dd>${esc(m.refs)}</dd>${(()=>{const o=docs.filter(d=>typeof d.yr==="number").sort((a,b)=>a.yr-b.yr)[0];return o?`<dt>Oldest source here</dt><dd>${esc(o.name)}: ${esc(o.date)} (this is the date the <a href="#chronicle-${m.t}">Chronicle</a> uses; the story itself may be older)</dd>`:""})()}</dl>
+  return `<section><a class="back" href="#myths-${m.t}">← ${esc(T(m.t).name)} myths</a><div class="crumb">Myth ${k+1} of ${L.length} in <a href="#t-${m.t}">${esc(T(m.t).name)}</a>, A–Z</div><div class="mhead" style="${rgVar(m.t)}"><span class="k">${esc(T(m.t).name)} · ${esc(T(m.t).region||"")}</span><h1>${esc(m.title)}</h1></div>
+  <p class="lede">${esc(m.sum)}</p>${mythTime(m,docs)}<dl class="f"><dt>Where to read it</dt><dd>${esc(m.refs)}</dd>${(()=>{const o=docs.filter(d=>typeof d.yr==="number").sort((a,b)=>a.yr-b.yr)[0];return o?`<dt>Oldest source here</dt><dd>${esc(o.name)}: ${esc(o.date)} (this is the date the <a href="#chronicle-${m.t}">Chronicle</a> uses; the story itself may be older)</dd>`:""})()}</dl>
   ${docs.length?`<h2>The source documents</h2><div class="list">${docs.map(textCard).join("")}</div>`:""}
   ${rel.length?`<h2>Other myths from the same sources</h2><div class="grid">${rel.map(mythCard).join("")}</div>`:""}
   ${pager(pv?["#myth-"+pv.id,pv.title]:null,nx?["#myth-"+nx.id,nx.title]:null,["#myths-"+m.t,T(m.t).name+" myths"])}</section>`},
@@ -457,7 +488,7 @@ const views={
 };
 const state={trad:""};
 function render(){const h=location.hash.replace(/^#\/?/,"");if(h==="myth-random"&&MY.L.length){location.replace("#myth-"+MY.L[Math.floor(Math.random()*MY.L.length)].id);return}const i=h.search(/[-\/]/);const r=i>0?h.slice(0,i):h,a=i>0?h.slice(i+1):"";if(r==="myth"&&MS.mythAlias&&MS.mythAlias[a]){location.replace("#myth-"+MS.mythAlias[a]);return}const v=views[r]?r:"home";
-  $("#app").innerHTML=views[v](a);{const cb=citeBox(v);if(cb){const sec=$("#app").firstElementChild;(sec||$("#app")).insertAdjacentHTML("beforeend",cb)}}document.querySelectorAll("#nav a").forEach(x=>{const n=x.getAttribute("href").slice(1);x.classList.toggle("on",n===v||(n==="traditions"&&v==="t")||(n==="texts"&&v==="text")||(n==="parallels"&&v==="parallel")||(n==="features"&&v==="feature")||(n==="library"&&(v==="author"||v==="scholars"))||(n==="myths"&&v==="myth")||(n==="blog"&&v==="post"))});
+  $("#app").innerHTML=views[v](a);{const cb=citeBox(v);if(cb){const sec=$("#app").firstElementChild;(sec||$("#app")).insertAdjacentHTML("beforeend",cb)}}setTimeout(()=>{const on=document.querySelector("#nav a.on");if(on&&innerWidth<=700){const n=document.querySelector("#nav");n.scrollTo({left:on.offsetLeft-n.clientWidth/2+on.clientWidth/2,behavior:"smooth"})}},0);document.querySelectorAll("#nav a").forEach(x=>{const n=x.getAttribute("href").slice(1);x.classList.toggle("on",n===v||(n==="traditions"&&v==="t")||(n==="texts"&&v==="text")||(n==="parallels"&&v==="parallel")||(n==="features"&&v==="feature")||(n==="library"&&(v==="author"||v==="scholars"))||(n==="myths"&&v==="myth")||(n==="blog"&&v==="post"))});
   if(v==="feature"&&(MS.features||[]).find(x=>x.id===a))markRead("f",a);if(v==="text"&&X(a))markRead("d",a);
   if(v==="myth")markRead("m",a);
   if(v==="myths"){const q=$("#myq");q.oninput=()=>{state.myq=q.value;const d=document.createElement("div");d.innerHTML=views.myths(a);$("#myres").outerHTML=d.querySelector("#myres").outerHTML};}
