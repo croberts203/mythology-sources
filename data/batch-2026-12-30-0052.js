@@ -281,6 +281,80 @@ D("brlicprice","slavic","Ivana Brlić-Mažuranić, Priče iz davnine (Croatian T
  "Brlić-Mažuranić (1874–1938) used figures such as Svarožić, Stribor, the domaći and the bjesovi, drawing on Slavic and Croatian lore.",
  "Whether her pagan names reflect genuine Croatian tradition or literary invention has been discussed; she was called 'the Croatian Andersen'.",
  "Dubravka Zima (studies of Croatian children's literature)");
+// Romantic national epics and legend poems of Brazil, Russia, Ukraine and Poland
+D("goncalvesdias","southamerican","Antônio Gonçalves Dias, Últimos cantos (Last Songs), with 'I-Juca-Pirama'",1851,"1851",
+ "First edition Rio de Janeiro, 1851.","Portuguese",
+ "Poems including 'I-Juca-Pirama', a narrative of a Tupi captive's honour and shame among the Timbira.",
+ "Gonçalves Dias (1823–1864), himself of mixed Indigenous, African and Portuguese descent, was the leading poet of Brazilian Indianism.",
+ "The poem's picture of Tupi ritual draws on colonial accounts of captive-killing rather than first-hand knowledge.",
+ "Antonio Candido (Formação da literatura brasileira, 1959)");
+D("alencarguarani","southamerican","José de Alencar, O Guarani",1857,"1857",
+ "First serialized in the Diário do Rio de Janeiro (1857); first book edition Rio de Janeiro, 1857.","Portuguese",
+ "A historical romance of the seventeenth century, of the Goitacá warrior Peri and Cecília, daughter of a Portuguese nobleman, ending with Peri's telling of the Tupi flood hero Tamandaré.",
+ "The novel made Indianism the founding myth of Brazilian literature; Carlos Gomes turned it into the opera Il Guarany (1870).",
+ "The Tamandaré flood story comes from sixteenth-century French and Portuguese accounts of the Tupinambá.",
+ "Antonio Candido (Formação da literatura brasileira, 1959); Doris Sommer (Foundational Fictions, 1991)");
+D("lermontovpoems","caucasian","Mikhail Lermontov, Caucasian poems (Mtsyri, 1839; 'Tamara', 1841)",1839,"1839–1841",
+ "Mtsyri first printed in Lermontov's Stikhotvoreniya (St Petersburg, 1840); 'Tamara' printed after his death (1843).","Russian",
+ "Lermontov's poems of the Caucasus, including the narrative poem Mtsyri, about an escaped Georgian novice, and the ballad of the queen in the tower above the Terek.",
+ "Lermontov (1814–1841), twice exiled to the Caucasus, drew on Georgian legends heard there; the poem opens at the meeting of the Aragvi and the Kura near Mtskheta.",
+ "The cruel Tamara of the ballad is a legend unrelated to the historical Queen Tamar of Georgia, as Lermontov's readers knew.",
+ "Elizabeth Cheresh Allen (A Fallen Idol Is Still a God: Lermontov and the Quandaries of Cultural Transition, 2007)");
+D("pushkinrusalka","slavic","Alexander Pushkin, Rusalka (The Water Nymph)",1832,"written 1829–1832; printed 1837",
+ "First printed after Pushkin's death in Sovremennik (1837).","Russian",
+ "An unfinished dramatic poem of a miller's daughter who drowns herself after a prince abandons her and becomes queen of the rusalki.",
+ "Dargomyzhsky made it into an opera (1856); Pushkin drew on the Slavic belief that drowned girls become rusalki.",
+ "The ending was never written; later writers tried to complete it.",
+ "Linda J. Ivanits (Russian Folk Belief, 1989)");
+D("ukrainkalisova","slavic","Lesya Ukrainka, Lisova pisnia (The Forest Song)",1911,"1911",
+ "First printed in the journal Literaturno-naukovyi vistnyk (Kyiv, 1912); written in 1911.","Ukrainian",
+ "A verse drama of the forest nymph Mavka and the village youth Lukash, full of the spirits of Volhynian folk belief.",
+ "Lesya Ukrainka (1871–1913) drew on the Polissia legends she had heard as a child.",
+ "The demonology of the play (the Lisovyk, the Vodianyk, Perelesnyk and the one who sits in the rock) blends folk belief and invention.",
+ "Oksana Zabuzhko (Notre Dame d'Ukraine: Ukrainka v konflikti mifolohii, 2007)");
+D("mickiewiczwallenrod","slavic","Adam Mickiewicz, Konrad Wallenrod",1828,"1828",
+ "First edition St Petersburg, 1828.","Polish",
+ "A narrative poem of a Lithuanian raised among the Teutonic Knights who becomes their Grand Master and destroys them from within.",
+ "Written in Russian exile; the historical Grand Master Konrad von Wallenrode (d. 1393) gave his name to the hero, whose story is invented.",
+ "The poem's ethic of patriotic deceit ('Wallenrodism') was debated in Poland for a century.",
+ "Wiktor Weintraub (The Poetry of Adam Mickiewicz, 1954)");
+D("mickiewiczgrazyna","slavic","Adam Mickiewicz, Grażyna",1823,"1823",
+ "Printed in Mickiewicz's Poezje, vol. 2 (Wilno, 1823).","Polish",
+ "A Lithuanian tale in verse of a princess who takes her husband's place in battle against the Teutonic Knights.",
+ "Set in the time of Grand Duke Vytautas; Grażyna is Mickiewicz's invention, though the name became popular in Poland and Lithuania.",
+ "An early example of the Romantic historical tale in Polish.",
+ "Wiktor Weintraub (The Poetry of Adam Mickiewicz, 1954)");
+// Dutch and Flemish, and Swedish
+D("hulthem","norse","The Van Hulthem manuscript (with the abele spelen)",1410,"c. 1410",
+ "Brussels, Royal Library of Belgium (KBR), MS 15.589–623, named after the collector Charles van Hulthem.","Middle Dutch",
+ "A large miscellany of Middle Dutch texts, including the four 'abele spelen' (serious plays) Esmoreit, Gloriant, Lanseloet van Denemerken and Vanden winter ende vanden somer, the oldest secular dramas in a European vernacular.",
+ "The plays come from fourteenth-century Brabant; each is followed by a farce (sotternie).",
+ "Their authorship and the circumstances of performance are unknown.",
+ "Herman Brinkman and Janny Schenkel (eds., Het Comburgse handschrift and Het handschrift-Van Hulthem, 1997–1999); Bob Duijvestijn (studies of the abele spelen)");
+D("elckerlijc","norse","Elckerlijc and Everyman",1495,"Elckerlijc printed c. 1495; Everyman printed c. 1510–1525",
+ "Early prints of Elckerlijc (Delft and Antwerp); the English Everyman survives in four early printed editions by Richard Pynson and John Skot.","Middle Dutch and English",
+ "A morality play in which Death summons Everyman, whose friends and goods desert him until only Good Deeds remains.",
+ "Elckerlijc won the prize at a chamber of rhetoric competition in Antwerp; its author may be Petrus Dorlandus.",
+ "Whether the Dutch or the English play is the original was long debated; most scholars now take Elckerlijc as the source.",
+ "A. C. Cawley (ed., Everyman, 1961)");
+D("decosterulenspiegel","norse","Charles De Coster, La Légende d'Ulenspiegel",1867,"1867",
+ "First edition Brussels: Lacroix, 1867, illustrated by Félicien Rops and others.","French",
+ "An epic novel turning the German jester Till Eulenspiegel into a Flemish hero of the revolt against Philip II.",
+ "De Coster (1827–1879) set the story in the sixteenth-century Low Countries; it became a national book of Belgium.",
+ "The novel transforms the trickster of the 1515 Volksbuch into a symbol of freedom.",
+ "Raymond Trousson (Charles De Coster ou la vie est un songe, 1990)");
+D("multatulihavelaar","southeastasian","Multatuli (Eduard Douwes Dekker), Max Havelaar, of de koffi-veilingen der Nederlandsche Handel-Maatschappy",1860,"1860",
+ "First edition Amsterdam: J. de Ruyter, 1860.","Dutch",
+ "A novel exposing colonial abuses in Java, including the inset story of Saïdjah and Adinda.",
+ "Douwes Dekker had served as assistant resident at Lebak in Banten; the tale of Saïdjah is fiction based on the extortion he saw.",
+ "Pramoedya Ananta Toer called it 'the book that killed colonialism'.",
+ "Paul van 't Veer (Het leven van Multatuli, 1979)");
+D("rydbergsingoalla","norse","Viktor Rydberg, Singoalla",1857,"1857 (revised 1865)",
+ "First printed in Gothenburg, 1857.","Swedish",
+ "A romantic novel of the fourteenth century about a knight's love for a gypsy girl and the return of their son during the Black Death.",
+ "Rydberg (1828–1895) was also a scholar of Germanic mythology (Undersökningar i germanisk mythologi, 1886–1889).",
+ "Rydberg's mythological theories are not accepted by modern scholars, but Singoalla remains a classic of Swedish Romanticism.",
+ "Studied in histories of Swedish literature");
 // Spanish and Portuguese
 D("tirsoburlador","iberian","Tirso de Molina (attributed), El burlador de Sevilla y convidado de piedra (The Trickster of Seville and the Stone Guest)",1630,"printed 1630 (written c. 1616–1625)",
  "Printed in Doce comedias nuevas de Lope de Vega Carpio y otros autores (Barcelona, 1630); a related version is Tan largo me lo fiáis.","Spanish",
