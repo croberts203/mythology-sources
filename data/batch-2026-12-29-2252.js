@@ -278,6 +278,18 @@ D("tennysonidylls","celtic","Alfred Tennyson, Idylls of the King",1859,"1859–1
  "Published in stages over twenty-six years.",
  "The most influential Victorian retelling of the Arthurian legend.",
  "Studied in Tennyson scholarship.");
+D("tieckphantasus","norse","Ludwig Tieck, Phantasus",1812,"1812–1816",
+ "Printed in Berlin in three volumes.","German",
+ "A frame of conversations among friends enclosing Tieck's earlier tales and plays and new ones, among them 'Der blonde Eckbert', 'Der Runenberg', 'Die Elfen' and 'Der Pokal'.",
+ "Tieck gathered his Romantic Märchen here, with the friends discussing the nature of the fairy tale between the stories.",
+ "'Die Elfen' is one of the classic German Romantic tales of a child's visit to the fairy realm.",
+ "Studied in Tieck scholarship and histories of the German Kunstmärchen.");
+D("stormtonne","norse","Theodor Storm, Geschichten aus der Tonne (Stories from the Barrel)",1873,"1873 (tales printed from 1864)",
+ "Printed in Berlin.","German",
+ "Three literary fairy tales: 'Die Regentrude', 'Bulemanns Haus' and 'Der Spiegel des Cyprianus'.",
+ "Storm wrote the three tales in 1863–1864 and later gathered them under this title.",
+ "Rare excursions into the fairy tale by the great North German realist.",
+ "Studied in Storm scholarship.");
 })();
 (function(){
 var add=function(pid,ids){var p=MS.parallels.find(function(x){return x.id===pid});if(p)ids.forEach(function(i){if(p.texts.indexOf(i)<0)p.texts.push(i)});};
