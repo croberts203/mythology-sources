@@ -1,0 +1,136 @@
+// Documents added in the 2026-12-30 12:52 run (fork F): literary legends and tales of the Americas and Europe not yet in the catalogue — Chesnutt's conjure tales, French-Canadian legends, the Mike Fink sketches, Peter Rugg, Pombo, Darío, Lugones, Borges, García Márquez, Mário de Andrade, Guimarães Rosa, Eça de Queirós, Dumas, Anatole France, Marcel Aymé, Kafka, Peretz, An-sky, Singer and Kvitka-Osnovianenko
+(function(){
+function D(id,t,name,yr,date,copy,lang,what,context,scholars,who,flag){var o={id:id,t:t,name:name,yr:yr,date:date,copy:copy,lang:lang,what:what,context:context,scholars:scholars,who:who};if(flag)o.flag=flag;MS.texts.push(o);}
+D("chesnuttconjure","afrodiaspora","Charles W. Chesnutt, The Conjure Woman",1899,"1887–1899",
+ "The first tales appeared in The Atlantic Monthly ('The Goophered Grapevine', August 1887; 'Po' Sandy', May 1888); collected Boston: Houghton, Mifflin, 1899.","English",
+ "Seven tales told by Uncle Julius McAdoo, a formerly enslaved man, to a white Northern couple who have bought an old North Carolina plantation; each tells of conjure worked in slavery times.",
+ "Chesnutt, an African American writer from Fayetteville, North Carolina, used the plantation-tale frame made popular by white writers to show the cruelty of slavery.",
+ "Read today as a deliberate turning of the 'Uncle Remus' form against itself; how much of the conjure lore is folk tradition and how much Chesnutt's invention is debated.",
+ "William L. Andrews (The Literary Career of Charles W. Chesnutt, 1980); Richard H. Brodhead (ed., The Conjure Woman and Other Conjure Tales, 1993)");
+D("beaugrandchasse","nativeamerican","Honoré Beaugrand, La Chasse-galerie: légendes canadiennes",1900,"1891 (the title story); collected 1900",
+ "The title story was first printed in La Patrie (Montreal) on 31 December 1891 and in English in The Century Magazine (August 1892); the collection was printed in Montreal in 1900.","French",
+ "French-Canadian legends retold by a journalist and mayor of Montreal: the flying canoe of the lumbermen, the loup-garou and other tales of the shantymen and habitants.",
+ "Part of the late nineteenth-century effort to write down the oral legends of Quebec.",
+ "The chasse-galerie itself goes back to the French legend of a phantom hunt; Beaugrand's canoe version became the classic form.",
+ "Aurélien Boivin (Le conte littéraire québécois au XIXe siècle, 1975)");
+D("aubertinfluence","nativeamerican","Philippe Aubert de Gaspé fils, L'Influence d'un livre",1837,"1837",
+ "Printed at Quebec by William Cowan, 1837; often called the first French-Canadian novel.","French",
+ "A novel about an alchemist seeking the philosopher's stone, into which the author set the folk legend of Rose Latulipe and the stranger who danced with her ('L'Étranger').",
+ "The Rose Latulipe episode was later reprinted on its own and retold by many Quebec writers.",
+ "The first written form of one of Quebec's best-known legends of the devil at the dance.",
+ "Aurélien Boivin (Le conte littéraire québécois au XIXe siècle, 1975)");
+D("nevilleboatmen","nativeamerican","Morgan Neville, 'The Last of the Boatmen'",1829,"1829",
+ "Printed in The Western Souvenir, a gift book for 1829 edited by James Hall (Cincinnati, 1828).","English",
+ "A sketch of Mike Fink, the keelboatman of the Ohio and Mississippi, the first printed account of his feats of marksmanship.",
+ "Fink (c. 1770–1823) was a real boatman; after his death almanacs, newspapers and sketch writers made him a hero of frontier tall tales.",
+ "The Fink stories show how a real man became a legend within a few years; their details conflict from one writer to the next.",
+ "Walter Blair and Franklin J. Meine (Mike Fink: King of Mississippi Keelboatmen, 1933; Half Horse Half Alligator, 1956)");
+D("austinrugg","nativeamerican","William Austin, 'Peter Rugg, the Missing Man'",1824,"1824",
+ "First printed in the New-England Galaxy (Boston), 10 September 1824; sequels followed in 1826–1827.","English",
+ "The story of a Boston man who, caught in a storm, swore he would reach home that night or never see it, and who is seen driving his chaise with his child for ever after.",
+ "Written by a Boston lawyer; it was soon retold as if it were a real New England legend.",
+ "An early American literary legend; Hawthorne made Peter Rugg the doorkeeper in 'A Virtuoso's Collection' (1842).",
+ "Discussed in histories of the early American short story");
+D("pombocuentos","southamerican","Rafael Pombo, Cuentos pintados para niños and Cuentos morales para niños formales",1867,"1867–1869",
+ "Printed in New York by D. Appleton & Co., where Pombo worked as a translator.","Spanish",
+ "Verse tales for children written by the Colombian poet, some adapted from English nursery rhymes, among them 'El renacuajo paseador' and 'Simón el bobito'.",
+ "Pombo wrote them in New York while serving as secretary of the Colombian legation; they became the best-known children's verse of Colombia.",
+ "Part of a wider nineteenth-century movement of children's literature in Spanish America.",
+ "Héctor H. Orjuela");
+D("darioazul","mesoamerica","Rubén Darío, Azul...",1888,"1888",
+ "Printed in Valparaíso (Imprenta y Litografía Excelsior), 1888; enlarged second edition Guatemala, 1890.","Spanish",
+ "Tales and poems by the Nicaraguan poet, including the fairy and fantastic tales 'El velo de la reina Mab', 'El rubí' and 'El rey burgués'.",
+ "Written in Chile; the book is taken as the start of Spanish American modernismo.",
+ "Darío borrowed figures from Shakespeare, French Parnassian poetry and folklore and gave them new settings.",
+ "Ángel Rama (Rubén Darío y el modernismo, 1970)");
+D("lugonesfuerzas","southamerican","Leopoldo Lugones, Las fuerzas extrañas",1906,"1906",
+ "Printed in Buenos Aires by Arnoldo Moen y hermano, 1906.","Spanish",
+ "Twelve stories by the Argentine poet, among them 'La lluvia de fuego', set in a doomed city of the plain, and 'Yzur', about an ape taught to speak.",
+ "An early book of fantastic and scientific stories in the Río de la Plata, mixing occult theory with biblical and classical legend.",
+ "Read as a forerunner of the fantastic fiction of Quiroga and Borges.",
+ "Studied in histories of Argentine fantastic literature");
+D("borgesficciones","southamerican","Jorge Luis Borges, Ficciones",1944,"1944 (stories from 1939–1944)",
+ "Printed in Buenos Aires by Sur, 1944; it includes El jardín de senderos que se bifurcan (1941).","Spanish",
+ "Seventeen stories, including 'Las ruinas circulares' (first printed in Sur, 1940), in which a man dreams another man into being.",
+ "Borges drew on Gnostic, Kabbalistic, Hindu and Islamic ideas and on encyclopedias, often citing real and invented books side by side.",
+ "Borges' habit of inventing sources is part of the fiction; his stories are not records of older myths.",
+ "Emir Rodríguez Monegal (Jorge Luis Borges: A Literary Biography, 1978)");
+D("borgesaleph","southamerican","Jorge Luis Borges, El Aleph",1949,"1949",
+ "Printed in Buenos Aires by Losada, 1949; enlarged 1952.","Spanish",
+ "Stories including 'Los dos reyes y los dos laberintos', which Borges presents as a tale told by Richard Burton's 'trustworthy historians'.",
+ "Several pieces imitate medieval Arabic and Jewish story forms.",
+ "The labyrinth tale is Borges' own invention presented as an Arabic tale.",
+ "Emir Rodríguez Monegal (Jorge Luis Borges: A Literary Biography, 1978)");
+D("garciamarquezerendira","southamerican","Gabriel García Márquez, La increíble y triste historia de la cándida Eréndira y de su abuela desalmada",1972,"stories 1961–1972",
+ "Printed in Barcelona by Barral, 1972.","Spanish",
+ "Seven stories by the Colombian writer, among them 'Un señor muy viejo con unas alas enormes' (1968) and 'El ahogado más hermoso del mundo' (1968).",
+ "Written in the years of One Hundred Years of Solitude; the stories set marvels in the plain life of Caribbean coastal villages.",
+ "A key text of what critics call magical realism.",
+ "Gerald Martin (Gabriel García Márquez: A Life, 2008)");
+D("andrademacunaima","southamerican","Mário de Andrade, Macunaíma: o herói sem nenhum caráter",1928,"1928",
+ "Printed in São Paulo, 1928; critical edition by Telê Porto Ancona Lopez (1978).","Portuguese",
+ "A comic 'rhapsody' about Macunaíma, a hero of the Amazon forest who travels to São Paulo, built from Amerindian myths and Brazilian folklore.",
+ "Andrade took the name and many episodes from the Pemon and Taulipang myths of Makunaima recorded by the German ethnographer Theodor Koch-Grünberg in Vom Roraima zum Orinoco (1917–1928).",
+ "A founding work of Brazilian modernism; it mixes real myths with satire of modern Brazil.",
+ "Telê Porto Ancona Lopez; Gilda de Mello e Souza (O tupi e o alaúde, 1979)");
+D("rosaprimeiras","southamerican","João Guimarães Rosa, Primeiras estórias",1962,"1962",
+ "Printed in Rio de Janeiro by José Olympio, 1962.","Portuguese",
+ "Twenty-one short stories of the Brazilian backlands, among them 'A terceira margem do rio' (The Third Bank of the River).",
+ "Rosa, a doctor and diplomat from Minas Gerais, wrote in an invented, folk-inflected Portuguese.",
+ "Its stories are often read as modern parables.",
+ "Antonio Candido; Walnice Nogueira Galvão");
+D("eqacontos","iberian","Eça de Queirós, Contos",1902,"stories 1874–1897, collected 1902",
+ "Printed in Porto by Lello & Irmão, 1902, after the author's death.","Portuguese",
+ "Short stories by the Portuguese novelist, including 'O Tesouro' (The Treasure), a medieval tale of three brothers, and 'O Defunto'.",
+ "'O Tesouro' first appeared in the Gazeta de Notícias of Rio de Janeiro in 1894; it retells an old exemplum also known from Chaucer's Pardoner's Tale.",
+ "Eça set the old plot in the Asturias of the Middle Ages.",
+ "Carlos Reis");
+D("dumasmeneur","roman","Alexandre Dumas, Le Meneur de loups",1857,"1857",
+ "First printed in Paris, 1857.","French",
+ "A novel set in the forest of Villers-Cotterêts, Dumas's birthplace, about a clog-maker who makes a pact with a black wolf.",
+ "Dumas says he heard the story as a boy from an old huntsman; it draws on French werewolf lore.",
+ "One of the first werewolf novels.",
+ "Claude Schopp");
+D("francenacre","roman","Anatole France, L'Étui de nacre",1892,"1892",
+ "Printed in Paris by Calmann-Lévy, 1892.","French",
+ "Short stories including 'Le Procurateur de Judée' (first printed in 1891) and 'Le Jongleur de Notre-Dame'.",
+ "France was drawn to late antiquity and to medieval legend, which he retold with irony.",
+ "'Le Procurateur de Judée' is often anthologised as a masterpiece of the short story.",
+ "Marie-Claire Bancquart (ed., Œuvres, Pléiade, 1984–1994)");
+D("aymepassemuraille","roman","Marcel Aymé, Le Passe-muraille",1943,"1941–1943",
+ "Printed in Paris by Gallimard, 1943; the title story first appeared in 1941.","French",
+ "Stories of the fantastic set in everyday Paris, above all 'Le Passe-muraille', the clerk of Montmartre who can walk through walls.",
+ "Written in occupied Paris; a statue of the man in the wall stands in the Place Marcel-Aymé, Montmartre (Jean Marais, 1989).",
+ "A modern literary legend that has become part of the folklore of Montmartre.",
+ "Michel Lécureur");
+D("kafkavorgesetz","norse","Franz Kafka, 'Vor dem Gesetz' (Before the Law)",1915,"1915",
+ "First printed in the Prague Jewish weekly Selbstwehr, 7 September 1915; collected in Ein Landarzt (1919/1920) and set into the novel Der Process (written 1914–1915, printed 1925).","German",
+ "A parable of a man from the country who waits all his life before a door to the Law that only he was meant to enter.",
+ "In the novel a priest tells the parable to Josef K. in the cathedral and the two argue over its meaning.",
+ "Among the most interpreted short texts of the twentieth century.",
+ "Reiner Stach (Kafka, 2002–2014); Jacques Derrida ('Préjugés: devant la loi', 1985)");
+D("peretzstories","pseudepigrapha","I. L. Peretz, folk and Hasidic stories",1894,"1894–1904",
+ "'Bontshe Shvayg' first appeared in Yiddish in 1894; 'Oyb nit nokh hekher' (If Not Higher) in 1900; later collected in Peretz's Folkstimlekhe geshikhtn and Khsidish.","Yiddish",
+ "Stories by the Warsaw Yiddish writer drawn from and modelled on Jewish folk legend and Hasidic tales.",
+ "Peretz turned the miracle tales of the Hasidim into modern literature, often with irony.",
+ "Whether his Hasidic tales praise or question their heroes has long been debated.",
+ "Ruth R. Wisse (I. L. Peretz and the Making of Modern Jewish Culture, 1991)");
+D("anskydybbuk","pseudepigrapha","S. An-sky, The Dybbuk (Tsvishn tsvey veltn)",1920,"written 1914–1917; first staged 1920",
+ "First performed in Yiddish by the Vilna Troupe in Warsaw, December 1920; Hebrew version by Hayim Nahman Bialik staged by Habima in Moscow, 1922.","Yiddish and Hebrew (Russian draft)",
+ "A play in which the spirit of a dead yeshiva student enters the body of the girl he was promised to, and a rabbi's court tries to drive it out.",
+ "An-sky drew it from the beliefs he recorded on his Jewish ethnographic expedition through Volhynia and Podolia (1912–1914).",
+ "The best-known literary treatment of the dybbuk, the possessing soul of Jewish folklore.",
+ "Gabriella Safran (Wandering Soul: The Dybbuk's Creator, S. An-sky, 2010); David G. Roskies");
+D("singergimpel","pseudepigrapha","Isaac Bashevis Singer, 'Gimpel tam' (Gimpel the Fool)",1945,"1945",
+ "First printed in Yiddish in Yidisher kemfer (New York), 1945; English translation by Saul Bellow in Partisan Review, 1953.","Yiddish",
+ "The life of Gimpel, a baker of Frampol whom the whole town deceives, told by himself.",
+ "Singer drew on the shtetl folk figure of the holy fool and on stories of the Evil One.",
+ "Bellow's translation made Singer known to English readers.",
+ "Saul Bellow (trans.); Janet Hadda (Isaac Bashevis Singer: A Life, 1997)");
+D("kvitkakonotop","slavic","Hryhorii Kvitka-Osnovianenko, Konotopska vid'ma (The Witch of Konotop)",1833,"1833",
+ "Printed in his Malorossiiskie povesti (Little Russian Tales), Moscow, in the 1830s.","Ukrainian",
+ "A comic tale of a Cossack captain of Konotop who blames a drought on witches, and of the witch Yavdokha Zubykha who takes her revenge.",
+ "One of the first prose works of modern Ukrainian literature, drawing on village beliefs about witches.",
+ "It satirises the officials of an old Cossack town as much as it tells of witchcraft.",
+ "George S. N. Luckyj (Between Gogol' and Ševčenko, 1971)");
+})();
