@@ -33,6 +33,30 @@ D("lactantiusplacidus","roman","Lactantius Placidus, Commentary on Statius' Theb
  "Its author's identity and date are uncertain; parts may be later additions.",
  "Robert Dale Sweeney (ed., 1997); Alan Cameron (Greek Mythography in the Roman World, 2004)");
 // Byzantine
+D("ninusromance","greek","The Ninus Romance (papyrus fragments)",-50,"1st century BCE (composition); papyri of the 1st century CE",
+ "Papyrus fragments from Egypt, the largest in Berlin (P. Berol. 6926), written on the back of accounts dated to the reign of Augustus or soon after; another fragment is at Geneva.","Greek",
+ "Fragments of a love novel about the young Assyrian king Ninus and a maiden, his cousin, generally taken to be Semiramis: he pleads with her mother to let them marry, and later leads an army with elephants against the Armenians.",
+ "The oldest known fragments of a Greek novel; they show that the genre began earlier than Erwin Rohde believed.",
+ "The heroine's name does not survive; that she is Semiramis is a likely inference.",
+ "Susan A. Stephens and John J. Winkler (Ancient Greek Novels: The Fragments, 1995); Tomas Hägg (The Novel in Antiquity, 1983)");
+D("makrembolites","greek","Eumathios Makrembolites, Hysmine and Hysminias",1150,"12th century",
+ "Many Byzantine manuscripts; it was the most copied of the Komnenian novels.","Greek",
+ "A love novel told in the first person by Hysminias, a herald who falls in love with the girl Hysmine at a festival, with long descriptions of allegorical paintings.",
+ "One of four learned novels written in twelfth-century Constantinople in imitation of Achilles Tatius and Heliodorus.",
+ "Its date within the twelfth century and the author's identity are debated.",
+ "Elizabeth Jeffreys (Four Byzantine Novels, 2012); Roderick Beaton (The Medieval Greek Romance, 1996)");
+D("prodromosrhodanthe","greek","Theodore Prodromos, Rhodanthe and Dosikles",1140,"c. 1140",
+ "Byzantine manuscripts, among them Venice, Biblioteca Marciana, and Vatican manuscripts.","Greek (iambic verse)",
+ "A verse novel in nine books about two lovers captured by pirates and parted, written by the leading court poet of the Komnenian emperors.",
+ "Prodromos revived the ancient novel at the court of John II and Manuel I Komnenos.",
+ "How far the Komnenian novels comment on the court life of their day is debated.",
+ "Elizabeth Jeffreys (Four Byzantine Novels, 2012); Miroslav Marcovich (ed., Teubner 1992)");
+D("eugenianos","greek","Niketas Eugenianos, Drosilla and Charikles",1160,"mid-12th century",
+ "Byzantine manuscripts, among them Vatican and Florence manuscripts.","Greek (verse)",
+ "A verse novel in nine books, written, as its title says, in imitation of the late Theodore Prodromos, in which two lovers are captured by Parthians and Arabs and reunited.",
+ "It borrows freely from Longus, Theocritus and the ancient novels.",
+ "Its relation to Prodromos' novel, which it follows closely, is discussed.",
+ "Elizabeth Jeffreys (Four Byzantine Novels, 2012); Fabrizio Conca (ed., 1990)");
 D("stephanites","greek","Symeon Seth, Stephanites and Ichnelates (the Byzantine Kalila wa-Dimna)",1080,"c. 1080",
  "Many Byzantine manuscripts, in several redactions.","Greek",
  "The Greek translation, made from Arabic at the court of Alexios I Komnenos, of Ibn al-Muqaffaʿ's Kalīla wa-Dimna, with the jackals renamed 'Crowned' and 'Tracker'.",
@@ -218,6 +242,12 @@ D("botandoro","japanese","San'yūtei Enchō, Kaidan Botan dōrō (The Ghost Stor
  "The ghost episode goes back through Asai Ryōi's Otogi bōko (1666) to the Ming tale 'Mudan deng ji' in Qu You's Jiandeng xinhua.",
  "How much the printed text preserves Enchō's spoken performance is debated.",
  "Lafcadio Hearn (retelling in In Ghostly Japan, 1899); Noriko T. Reider (Tales of the Supernatural in Early Modern Japan, 2002)");
+D("genpeijosuiki","japanese","Genpei jōsuiki (The Rise and Fall of the Minamoto and the Taira)",1300,"late 13th–14th century",
+ "Many manuscripts and Edo-period printed editions in 48 books.","Japanese",
+ "The longest of the variant texts of the Heike story, read rather than recited, full of side stories, among them the tale of Kesa and Endō Morito, who became the monk Mongaku.",
+ "It belongs to the reading line (yomihon) of the Heike tradition, as opposed to the recited texts of the biwa players.",
+ "Its date and its relation to the other Heike variants are debated.",
+ "Royall Tyler (The Tale of the Heike, 2012, introduction on the variant texts)");
 // Romani
 D("yatesgypsy","romani","Dora E. Yates, A Book of Gypsy Folk-Tales",1948,"1948",
  "London: Phoenix House, 1948.","English (from Romani and other languages)",
