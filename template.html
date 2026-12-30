@@ -159,6 +159,7 @@ section>h2:first-child::after,section h2.bar::after{content:"";display:block;wid
 .tg .r .d{position:absolute;top:9px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--fg);opacity:.35}
 .tg .r.dim{opacity:.35}.tg .r.me .lb{font-weight:700}.tg .r.me .b{box-shadow:0 0 0 2px var(--fg)}
 .tg .now{position:absolute;top:0;bottom:0;width:2px;background:var(--accent2);z-index:2}
+.tg .now.rt b{left:auto;right:4px}
 .tg .now b{position:absolute;top:-1px;left:4px;font:700 .7rem var(--sans);color:var(--accent2);white-space:nowrap;background:var(--card);padding:0 .2rem}
 .tg .gh{font:700 .72rem var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--rg);margin:.6rem 0 .15rem calc(var(--lw) - 0px)}
 .tgkey{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.8rem;color:var(--muted);margin:.3rem 0 .6rem}.tgkey i{display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--rg);margin-right:.35rem;vertical-align:-1px}
@@ -195,6 +196,16 @@ section>h2:first-child::after,section h2.bar::after{content:"";display:block;wid
  .hero .stats b{font-size:1.8rem}
  .mt-gl:nth-child(2) span,.mt-gl:nth-child(5) span{display:none}
  header.site{padding-bottom:.3rem}#app>section{padding-top:.9rem}
+ /* time charts: labels above bars, full width, fewer ticks */
+ .tg{--lw:0px!important;padding:.8rem .8rem .6rem}.tg .inner{min-width:0}
+ .tg .r{grid-template-columns:1fr;height:auto;padding:3px 0 1px}.tg .r .lb{text-align:left;font-size:.74rem;padding:0;line-height:1.2}
+ .tg .r .tr{height:14px}.tg .r .b{top:2px;height:10px}.tg .r .d{top:4px}.tg .gh{margin-left:0}
+ .tg .axis span:nth-child(2),.tg .axis span:nth-child(4),.tg .axis span:nth-child(6),.tg .axis span:nth-child(9){display:none}
+ .tg .now b{font-size:.68rem}
+ /* filter chips: one swipeable row instead of a wall */
+ .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-1rem;margin-right:-1rem;padding:0 1rem .3rem;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+ .chips::-webkit-scrollbar{display:none}.chip{flex:0 0 auto;padding:.35rem .8rem}
+ .works li a{display:inline-block;padding:.35rem 0}.works li{padding:.3rem 0}
 }
 </style>
 </head>
@@ -252,7 +263,7 @@ const tgRow=(t,o={})=>{const [a,b]=spanOf(t.id);const dots=o.dots&&(!o.me||o.me=
  return `<a class="r${o.me===t.id?" me":""}${o.dim&&o.me!==t.id?" dim":""}" href="#t-${t.id}" style="${rgVar(t.id)}" title="${esc(t.name)}: ${esc(t.span)}"><span class="lb">${esc(t.name)}</span><span class="tr"><i class="b" style="left:${tx(a)}%;width:${Math.max(.8,tx(b)-tx(a))}%"></i>${dots}</span></a>`};
 // the full overlap chart; opts: group (by region), me (highlight one), at (a year to mark), only (list of ids), dots
 const spansChart=(opts={})=>{const lw=opts.lw||"11.5rem";let list=(opts.only?opts.only.map(i=>T(i)).filter(Boolean):[...MS.traditions]).sort((x,y)=>spanOf(x.id)[0]-spanOf(y.id)[0]);
- const grid=`${TICKS.map(y=>`<i class="gl" style="left:calc(${lw} + (100% - ${lw}) * ${tx(y)/100})"></i>`).join("")}${opts.at!=null?`<i class="now" style="left:calc(${lw} + (100% - ${lw}) * ${tx(opts.at)/100})"><b>${esc(yrs(opts.at))}</b></i>`:""}`;
+ const grid=`${TICKS.map(y=>`<i class="gl" style="left:calc(var(--lw) + (100% - var(--lw)) * ${tx(y)/100})"></i>`).join("")}${opts.at!=null?`<i class="now${tx(opts.at)>80?" rt":""}" style="left:calc(var(--lw) + (100% - var(--lw)) * ${tx(opts.at)/100})"><b>${esc(yrs(opts.at))}</b></i>`:""}`;
  let body;if(opts.group){body=Object.entries(RG).map(([k,[nm,c]])=>{const g=list.filter(t=>(RGOF[t.id]||"eu")===k);return g.length?`<div class="gh" style="--rg:${c}">${nm}</div>${g.map(t=>tgRow(t,opts)).join("")}`:""}).join("")}else body=list.map(t=>tgRow(t,opts)).join("");
  return `<div class="tg" style="--lw:${lw}"><div class="inner">${tgAxis()}<div class="rows">${grid}${body}</div></div></div>`};
 const tgKey=()=>`<div class="tgkey">${Object.values(RG).map(([n,c])=>`<span style="--rg:${c}"><i></i>${n}</span>`).join("")}<span>The scale widens toward recent centuries, when most traditions were written down. Dots on a bar are its documents.</span></div>`;
