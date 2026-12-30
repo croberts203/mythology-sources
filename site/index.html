@@ -170,6 +170,9 @@ section>h2:first-child::after,section h2.bar::after{content:"";display:block;wid
 .histl{display:flex;gap:6px;padding:0 .2rem;font:600 .68rem var(--sans);color:var(--muted)}.histl span{flex:1;text-align:center;line-height:1.2}
 .overl{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0 0}.overl a{font-size:.82rem;text-decoration:none;border-radius:999px;padding:.15rem .65rem;border:1px solid var(--line);border-left:5px solid var(--rg)}
 
+/* ---- Deep dives in their region colour (2026-12-29 night) ---- */
+.fsec .fact-row div{border-top-color:var(--rg)}.fsec .tl2 .when,.fsec .tabs12 .card h3 span{color:var(--rg)}
+.fsec .tl2 .row{border-left:3px solid color-mix(in srgb,var(--rg) 35%,transparent);padding-left:.8rem}
 /* ---- Myth pages and phones (2026-12-29 evening) ---- */
 .mhead{margin-top:1rem;padding:.9rem 1.1rem .7rem;border-left:6px solid var(--rg);border-radius:0 14px 14px 0;background:linear-gradient(90deg,color-mix(in srgb,var(--rg) 14%,transparent),transparent 75%)}
 .mhead .k{display:block;color:var(--rg);font-weight:700}.mhead h1{margin:.2rem 0 0}
@@ -54734,10 +54737,10 @@ const views={
    if(x.type==="table")return `<div class="cmp"><table><thead><tr>${x.cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${x.note?`<div class="note">${esc(x.note)}</div>`:""}`;
    if(x.type==="echoes")return `<div class="list">${x.items.map(i=>`<div class="card">${pill(i[0])}<h3 style="margin-top:.5rem">${esc(i[1])}</h3><p>${esc(i[2])}</p>${i[3]&&MS.parallels.find(p=>p.id===i[3])?`<a class="back" href="#parallel-${i[3]}">See the parallel ›</a>`:i[3]&&X(i[3])?`<a class="back" href="#text-${i[3]}">See the document ›</a>`:""}</div>`).join("")}</div>`;
    return x.paras.map(p=>`<p style="max-width:46em">${esc(p)}</p>`).join("")};
-  return `<section><a class="back" href="#t-${f.t}">← ${esc(T(f.t).name)} path</a><div class="crumb">Story ${k+1} of ${SL.length} in <a href="#t-${f.t}">${esc(T(f.t).name)}</a> · <a href="#features">all deep dives</a></div><span class="k" style="display:block;margin-top:1rem">${esc(f.kicker)}</span><h1>${esc(f.title)}</h1><p class="lede">${esc(f.lede)}</p>
+  return `<section class="fsec" style="${rgVar(f.t)}"><a class="back" href="#t-${f.t}">← ${esc(T(f.t).name)} path</a><div class="crumb">Story ${k+1} of ${SL.length} in <a href="#t-${f.t}">${esc(T(f.t).name)}</a> · <a href="#features">all deep dives</a></div><div class="mhead" style="${rgVar(f.t)}"><span class="k">${esc(f.kicker)}</span><h1>${esc(f.title)}</h1></div><p class="lede">${esc(f.lede)}</p>
   <div class="fact-row">${f.facts.map(x=>`<div><b>${esc(x[0])}</b>${esc(x[1])}</div>`).join("")}</div>
   <div class="actions"><a class="cta ghost" href="#" data-ask="${esc("Tell me more about "+f.title.split(":")[0]+": what do scholars still debate?")}">Ask the Oracle about this</a><a class="cta ghost" href="#t-${f.t}">${esc(T(f.t).name)} mythology</a></div></section>
-  ${f.sections.map(x=>`<section><h2>${esc(x.h)}</h2>${sec(x)}</section>`).join("")}
+  ${f.sections.map(x=>`<section class="fsec" style="${rgVar(f.t)}"><h2>${esc(x.h)}</h2>${sec(x)}</section>`).join("")}
   <section><h2>Read more</h2><div class="cols"><div class="card"><span class="k">Scholars and books</span>${f.reading.map(r=>`<p><b style="color:var(--fg)">${esc(r[0])}</b> — ${esc(r[1])}</p>`).join("")}</div><div class="card"><span class="k">Read the texts</span>${f.read.map(r=>`<p><a href="${r[1]}" target="_blank" rel="noopener">${esc(r[0])}</a></p>`).join("")}</div></div>
   <p style="margin-top:1rem"><a href="#library-${f.t}">More books on ${esc(T(f.t).name)} in the Library ›</a></p>
   ${pager(pv&&["#feature-"+pv.id,pv.title],nx?["#feature-"+nx.id,nx.title]:["#t-"+f.t+"","Documents of "+T(f.t).name],["#t-"+f.t,T(f.t).name+" path"])}</section>`},
