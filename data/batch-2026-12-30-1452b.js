@@ -1,0 +1,7 @@
+// Two Sumerian compositions, 30 December 2026
+(function(){function D(id,t,name,yr,date,copy,lang,what,context,scholars,who,flag){var o={id:id,t:t,name:name,yr:yr,date:date,copy:copy,lang:lang,what:what,context:context,scholars:scholars,who:who};if(flag)o.flag=flag;MS.texts.push(o);}
+D("namzitarra","mesopotamia","Enlil and Namzitarra",-1800,"c. 1800 BCE (Old Babylonian copies; a later version from Emar)","Old Babylonian school tablets from Nippur, and a bilingual Sumerian–Akkadian version from Emar (13th century BCE).","Sumerian",
+ "A short tale in which Enlil, disguised as a raven, tests the priest Namzitarra with offers of wealth and, when refused, grants him a lasting priestly office.","Scribal school literature of the Old Babylonian period, reflecting the hereditary temple offices of Nippur.","Edited by Miguel Civil (1974–77); included in the Electronic Text Corpus of Sumerian Literature.","Miguel Civil");
+D("oxdriversadab","mesopotamia","The Three Ox-drivers from Adab",-1800,"c. 1800 BCE (Old Babylonian copy)","An Old Babylonian school tablet, broken at the end.","Sumerian",
+ "A comic folk tale about three men who quarrel over the ownership of a newborn calf and take their case to the king.","One of the few Sumerian prose-like folk tales, copied in the scribal schools.","Edited by Bendt Alster, Wisdom of Ancient Sumer (2005); included in the Electronic Text Corpus of Sumerian Literature.","Bendt Alster");
+})();
