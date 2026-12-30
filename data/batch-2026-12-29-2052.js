@@ -229,10 +229,22 @@ D("bechsteinneues","norse","Ludwig Bechstein, Neues deutsches Märchenbuch",1856
  "Bechstein, librarian at Meiningen, was in the 19th century more read in Germany than the Grimms.",
  "His collections mix folk tales with literary inventions and are less faithful to oral style than the Grimms'.",
  "—");
+D("livrelumieres","indian","Le Livre des lumières, ou la Conduite des rois, composé par le sage Pilpay, Indien",1644,"1644",
+ "Printed in Paris by Siméon Piget in 1644; the translation is credited to David Sahid of Isfahan, with the orientalist Gilbert Gaulmin.","French (from Persian)",
+ "A French version of the first chapters of Ḥusayn Vāʿiẓ Kāshifī's Anvār-i Suhaylī, the Persian reworking of Kalīla wa-Dimna and so of the Pañcatantra: the lion and the bull, the four friends, the bear who killed the fly, the cat as judge.",
+ "The first translation of the Persian Kalīla book into French, which made 'Pilpay' (Bidpai) a household name in France.",
+ "La Fontaine drew on it for several fables of his second collection (1678–1679), which links the Indian and French fable traditions directly.",
+ "Patrick Dandrey; Marc Fumaroli");
+D("sumarokovpritchi","slavic","Aleksandr Sumarokov, Pritchi (Fables)",1762,"1762–1769",
+ "Printed in St Petersburg in three books, 1762–1769.","Russian",
+ "Several hundred verse fables, many adapted from Aesop and La Fontaine, written in a lively colloquial Russian.",
+ "Sumarokov, the leading dramatist of the Russian classical theatre, made the fable a popular genre in Russia before Khemnitser and Krylov.",
+ "Valued as the founding collection of the Russian verse fable.",
+ "—");
 })();
 (function(){
 var add=function(pid,ids){var p=MS.parallels.find(function(x){return x.id===pid});if(p)ids.forEach(function(i){if(p.texts.indexOf(i)<0)p.texts.push(i)});};
-add("fablestravel",["lafontainefables","krylovbasni","abstemius"]);
+add("fablestravel",["lafontainefables","krylovbasni","abstemius","livrelumieres"]);
 add("gratefuldeadtobit",["langpink"]);
 })();
 MS.parallels.push(
