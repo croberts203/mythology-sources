@@ -355,6 +355,44 @@ D("rydbergsingoalla","norse","Viktor Rydberg, Singoalla",1857,"1857 (revised 186
  "Rydberg (1828–1895) was also a scholar of Germanic mythology (Undersökningar i germanisk mythologi, 1886–1889).",
  "Rydberg's mythological theories are not accepted by modern scholars, but Singoalla remains a classic of Swedish Romanticism.",
  "Studied in histories of Swedish literature");
+// Kipling
+D("kiplingpuck","norse","Rudyard Kipling, Puck of Pook's Hill",1906,"1906",
+ "First edition London: Macmillan, 1906; the stories first appeared in the Strand Magazine (1906).","English",
+ "Stories told to two children in Sussex by Puck, the last of the 'People of the Hills', and by figures he calls up from England's past: Weland the smith-god, a Norman knight, a Roman centurion on the Wall.",
+ "Kipling wrote the stories at Bateman's, his house in Burwash, Sussex; Pook's Hill is a real hill there.",
+ "Kipling's picture of the old gods dwindling into fairies draws on Heine's 'Gods in Exile' and on English fairy lore.",
+ "Charles Carrington (Rudyard Kipling: His Life and Work, 1955); Andrew Lycett (Rudyard Kipling, 1999)");
+D("kiplingrewards","norse","Rudyard Kipling, Rewards and Fairies",1910,"1910",
+ "First edition London: Macmillan, 1910.","English",
+ "A second book of Puck's stories for the same two children, including 'Cold Iron', 'The Knife and the Naked Chalk' and 'Marklake Witches'.",
+ "'The Knife and the Naked Chalk' imagines the Neolithic shepherds of the Sussex Downs meeting iron-workers, and echoes the Norse god Týr, who gave his hand to bind the wolf.",
+ "The book contains Kipling's poem 'If—'.",
+ "Charles Carrington (Rudyard Kipling: His Life and Work, 1955)");
+D("kiplingjungle","indian","Rudyard Kipling, The Jungle Book",1894,"1894",
+ "First edition London: Macmillan, 1894; the stories first appeared in magazines in 1893–1894.","English",
+ "Stories of Mowgli, raised by wolves in the Seeonee hills of central India, and of other animals: Rikki-tikki-tavi, the White Seal, Toomai of the Elephants.",
+ "Kipling wrote them in Vermont; he drew on Indian animal fables, on accounts of 'wolf children' and on Robert Sterndale's natural history.",
+ "Scholars have read the Law of the Jungle as a picture of empire and of public-school order.",
+ "Jan Montefiore (Rudyard Kipling, 2007); Charles Allen (Kipling Sahib, 2007)");
+// Old French romances and lais
+D("vairpalefroi","roman","Huon le Roi, Le Vair Palefroi (The Grey Palfrey)",1250,"thirteenth century",
+ "A single manuscript, Paris, Bibliothèque nationale de France, fr. 837.","Old French",
+ "A short verse tale of a poor knight whose grey palfrey carries his beloved to him on the morning she is to marry his rich uncle.",
+ "One of the courtly tales sometimes classed with the fabliaux; the author calls himself Huon le Roi, perhaps Huon le Roi de Cambrai.",
+ "Admired as one of the most graceful short narratives of the French Middle Ages.",
+ "Arthur Långfors (ed., Le Vair Palefroi, 1912)");
+D("violette","roman","Gerbert de Montreuil, Le Roman de la Violette",1228,"c. 1227–1229",
+ "Several manuscripts, among them Paris, BnF fr. 1553, and New York, Pierpont Morgan Library.","Old French",
+ "A romance of the wager on a woman's chastity, proved false by a violet-shaped birthmark, with lyric insertions.",
+ "The wager plot is shared with Boccaccio (Decameron 2.9), Shakespeare's Cymbeline and the Roman du comte de Poitiers.",
+ "Dedicated to Marie, countess of Ponthieu.",
+ "Douglas Labaree Buffum (ed., Le Roman de la Violette, 1928)");
+D("laiombre","roman","Jean Renart, Le Lai de l'Ombre (The Lay of the Shadow)",1220,"c. 1220",
+ "Seven manuscripts, among them Paris, BnF fr. 837 and fr. 1593.","Old French",
+ "A short courtly poem of a knight who wins his lady by giving his ring to her reflection in a well.",
+ "Jean Renart also wrote L'Escoufle and Guillaume de Dole.",
+ "Joseph Bédier's editions of the poem (1890 and 1913) began his famous attack on Lachmann's method of textual criticism.",
+ "Joseph Bédier (ed., 1890 and 1913); Félix Lecoy (ed., 1979)");
 // Spanish and Portuguese
 D("tirsoburlador","iberian","Tirso de Molina (attributed), El burlador de Sevilla y convidado de piedra (The Trickster of Seville and the Stone Guest)",1630,"printed 1630 (written c. 1616–1625)",
  "Printed in Doce comedias nuevas de Lope de Vega Carpio y otros autores (Barcelona, 1630); a related version is Tan largo me lo fiáis.","Spanish",

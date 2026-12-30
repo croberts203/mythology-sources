@@ -132,4 +132,33 @@ MS.lib = (MS.lib||"") + `
 1984|Novels, Readers, and Reviewers: Responses to Fiction in Antebellum America|B
 @golemba|Henry L. Golemba|—|Americanist (Wayne State)|nativeamerican|Frank R. Stockton.
 1981|Frank R. Stockton|B
+@ccarrington|Charles Carrington|1897–1990|Historian and biographer|norse|The authorized biography of Kipling.
+1955|Rudyard Kipling: His Life and Work|B
+@jmontefiore|Jan Montefiore|—|Literary scholar (Kent)|indian|Kipling and empire.
+2007|Rudyard Kipling (Writers and Their Work)|B
+@zabuzhko|Oksana Zabuzhko|1960–|Writer and scholar (Kyiv)|slavic|Lesya Ukrainka and Ukrainian myth.
+2007|Notre Dame d'Ukraine: Ukrainka v konflikti mifolohii|B
+@ecallen|Elizabeth Cheresh Allen|—|Slavist (Bryn Mawr)|caucasian|Lermontov and Turgenev.
+2007|A Fallen Idol Is Still a God: Lermontov and the Quandaries of Cultural Transition|B
+@pvantveer|Paul van 't Veer|1922–1979|Journalist and biographer|southeastasian|Multatuli.
+1979|Het leven van Multatuli|B
+@accawley|A. C. Cawley|1913–1997|Medievalist (Leeds)|norse|English medieval drama.
+1958|The Wakefield Pageants in the Towneley Cycle (ed.)|E
+1961|Everyman (ed.)|E
+@brinkmanschenkel|Herman Brinkman and Janny Schenkel|—|Medievalists|norse|Editors of the great Middle Dutch miscellanies.
+1997|Het Comburgse handschrift (ed.)|E
+1999|Het handschrift-Van Hulthem (ed.)|E
+@langfors|Arthur Långfors|1881–1959|Romance philologist (Helsinki)|roman|Old French texts and lyric.
+1912|Le Vair Palefroi, by Huon le Roi (ed.)|E
+@buffum|Douglas Labaree Buffum|—|Romance philologist (Princeton)|roman|Gerbert de Montreuil.
+1928|Le Roman de la Violette ou de Gerart de Nevers (ed.)|E
+@flecoy|Félix Lecoy|1903–1997|Medievalist (Collège de France)|roman|Editor of Jean Renart and the Roman de la Rose.
+1965|Le Roman de la Rose, by Guillaume de Lorris and Jean de Meun (ed., 1965–1970)|E
+1979|Le Lai de l'Ombre, by Jean Renart (ed.)|E
+@arnoschmidt|Arno Schmidt|1914–1979|Novelist and critic|norse|Biography of Fouqué.
+1958|Fouqué und einige seiner Zeitgenossen|B
+@ebahr|Ehrhard Bahr|1932–|Germanist (UCLA)|norse|Goethe's late novel.
+1998|The Novel as Archive: The Genesis, Reception, and Criticism of Goethe's Wilhelm Meisters Wanderjahre|B
++bedier
+1913|Le Lai de l'Ombre, by Jean Renart (ed.)|E
 `;
