@@ -189,6 +189,7 @@ section>h2:first-child::after,section h2.bar::after{content:"";display:block;wid
 .mt-cap{font-size:.8rem;color:var(--muted);margin:0;line-height:1.7}
 .mt-k{display:inline-block;width:11px;height:11px;border-radius:50%;margin:0 .3rem 0 .6rem;vertical-align:-1px}.mt-k:first-child{margin-left:0}
 .mt-k.s{border-radius:3px;background:var(--rg);opacity:.35}.mt-k.d{background:var(--rg)}.mt-k.o{background:var(--accent2)}
+.mt-d.dm{width:9px;height:9px;margin-left:-4.5px;top:10.5px;opacity:.55;border-width:1px;z-index:1}.mt-d.dm:hover{opacity:1}.mt-k.dm{background:var(--rg);opacity:.55;width:8px;height:8px}
 @media(max-width:700px){
  nav.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0 -1rem;padding:0 1rem .3rem;scroll-snap-type:x proximity;
   -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
@@ -57529,6 +57530,10 @@ const tgKey=()=>`<div class="tgkey">${Object.values(RG).map(([n,c])=>`<span styl
 const mythTime=(m,docs)=>{const ds=docs.filter(d=>typeof d.yr==="number"&&d.yr>=SEG[0][0]&&d.yr<=NOWY);if(!ds.length)return"";const [a,b]=spanOf(m.t);const o=ds.slice().sort((x,y)=>x.yr-y.yr)[0];const tn=T(m.t).name;
  const tk=[-3000,-1000,0,1000,1500,2000];
  return `<div class="mt" style="${rgVar(m.t)}"><div class="mt-h">When this story was written down</div><div class="mt-tr">${tk.map(y=>`<i class="mt-gl" style="left:${tx(y)}%"><span>${tickL(y)}</span></i>`).join("")}<i class="mt-span" style="left:${tx(a)}%;width:${Math.max(.8,tx(b)-tx(a))}%" title="${esc(tn)}: ${esc(T(m.t).span||"")}"></i>${ds.map(d=>`<a class="mt-d${d===o?" o":""}" href="#text-${d.id}" style="left:${tx(d.yr)}%" title="${esc(d.name)} (${esc(d.date)})"></a>`).join("")}<b class="mt-lab" style="left:${tx(o.yr)}%"><span>${esc(yrs(o.yr))}</span></b></div><p class="mt-cap"><span class="mt-k s"></span>${esc(tn)} evidence, ${esc(T(m.t).span||"")} ${ds.length>1?`<span class="mt-k d"></span>this story's other sources `:""}<span class="mt-k o"></span>${ds.length>1?"oldest source":"source"}: ${esc(o.name)}</p></div>`};
+// compact time strip for one document: its tradition's span, the tradition's other documents as small dots, and this document marked
+const docTime=t=>{if(typeof t.yr!=="number"||t.yr<SEG[0][0]||t.yr>NOWY)return"";const [a,b]=spanOf(t.t);const tn=T(t.t).name;const tk=[-3000,-1000,0,1000,1500,2000];
+ const D=docsFor(t.t).filter(d=>d.id!==t.id&&typeof d.yr==="number"&&d.yr>=SEG[0][0]&&d.yr<=NOWY);
+ return `<div class="mt" style="${rgVar(t.t)}"><div class="mt-h">Where this document sits in time</div><div class="mt-tr">${tk.map(y=>`<i class="mt-gl" style="left:${tx(y)}%"><span>${tickL(y)}</span></i>`).join("")}<i class="mt-span" style="left:${tx(a)}%;width:${Math.max(.8,tx(b)-tx(a))}%" title="${esc(tn)}: ${esc(T(t.t).span||"")}"></i>${D.map(d=>`<a class="mt-d dm" href="#text-${d.id}" style="left:${tx(d.yr)}%" title="${esc(d.name)} (${esc(d.date)})"></a>`).join("")}<a class="mt-d o" href="#text-${t.id}" style="left:${tx(t.yr)}%" title="${esc(t.name)} (${esc(t.date)})"></a><b class="mt-lab" style="left:${tx(t.yr)}%"><span>${esc(yrs(t.yr))}</span></b></div><p class="mt-cap"><span class="mt-k s"></span>${esc(tn)} evidence, ${esc(T(t.t).span||"")} ${D.length?`<span class="mt-k dm"></span>${D.length} other ${esc(tn)} documents `:""}<span class="mt-k o"></span>this document</p></div>`};
 const pill=v=>`<span class="pill" style="background:${MS.verdicts[v].color}">${MS.verdicts[v].label}</span>`;
 const flagP=t=>t.flag?pill(t.flag)+" ":"";
 const IMG=MS.images||{};const imgSrc=(f,w)=>"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(f)+"?width="+w;
@@ -57646,7 +57651,7 @@ const views={
   <div class="list" id="res">${list.map(textCard).join("")||"<p>No matches.</p>"}</div></section>`},
  text(id){const t=X(id);if(!t)return views.texts();const ps=MS.parallels.filter(p=>p.texts.includes(id));
   const D=docsFor(t.t),k=D.findIndex(x=>x.id===id),pv=D[k-1],nx=D[k+1];
-  return `<section><a class="back" href="#t-${t.t}">← ${esc(T(t.t).name)}</a><div class="crumb">Document ${k+1} of ${D.length} in <a href="#t-${t.t}">${esc(T(t.t).name)}</a>, oldest first</div><div class="mhead" style="${rgVar(t.t)}"><span class="k">${esc(T(t.t).name)}${t.date?` · ${esc(t.date)}`:""}</span><h1>${esc(t.name)}</h1></div>${flagP(t)}${docFig(id)}
+  return `<section><a class="back" href="#t-${t.t}">← ${esc(T(t.t).name)}</a><div class="crumb">Document ${k+1} of ${D.length} in <a href="#t-${t.t}">${esc(T(t.t).name)}</a>, oldest first</div><div class="mhead" style="${rgVar(t.t)}"><span class="k">${esc(T(t.t).name)}${t.date?` · ${esc(t.date)}`:""}</span><h1>${esc(t.name)}</h1></div>${flagP(t)}${docFig(id)}${docTime(t)}
   ${MY.inText(id).length?`<div class="note"><b>Myths told in this document:</b> ${MY.inText(id).map(m=>`<a href="#myth-${m.id}">${esc(m.title)}</a>`).join(" · ")}</div>`:""}
   <dl class="f">${(MS.features||[]).filter(f=>f.id===id||f.sections.some(x=>(x.items||[]).some(i=>i[3]===id))).map(f=>`<dt>Deep dive</dt><dd><a href="#feature-${f.id}">${esc(f.title)} ›</a></dd>`).join("")}<dt>Date</dt><dd>${esc(t.date)}</dd><dt>Oldest copy & where found</dt><dd>${esc(t.copy)}</dd><dt>Language</dt><dd>${esc(t.lang)}</dd>
   <dt>What it says</dt><dd>${esc(t.what)}</dd><dt>Historical setting</dt><dd>${esc(t.context)}</dd><dt>What scholars say</dt><dd>${esc(t.scholars)}</dd>
