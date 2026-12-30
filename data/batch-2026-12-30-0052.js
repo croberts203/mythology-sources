@@ -1,0 +1,391 @@
+// Documents added in the 2026-12-30 00:52 run: Romantic and Victorian legend poems and tales (German, English, Scottish, Irish, French, Provençal, Portuguese, Russian and Hungarian), later medieval and early modern saints' legends and shrine foundations (Loreto, Walsingham, Glastonbury, Rita, Verena, Othmar, Ida, Bruno, Anthony, Hedwig), Tirso's Burlador, Jāmī's Haft Awrang, Amir Khusrau's Hasht Bihisht and its Italian offspring, the Three Princes of Serendip
+(function(){
+function D(id,t,name,yr,date,copy,lang,what,context,scholars,who,flag){var o={id:id,t:t,name:name,yr:yr,date:date,copy:copy,lang:lang,what:what,context:context,scholars:scholars,who:who};if(flag)o.flag=flag;MS.texts.push(o);}
+// German, English and Scottish legend poems
+D("schillersais","norse","Friedrich Schiller, 'Das verschleierte Bild zu Sais' (The Veiled Image at Sais)",1795,"1795",
+ "First printed in Schiller's journal Die Horen (1795); reprinted in his Gedichte (1800–1803).","German",
+ "A poem in blank verse about a young man who lifts the veil of the statue of truth at Sais and is destroyed by what he sees.",
+ "Schiller built on the inscription of the veiled goddess at Sais reported by Plutarch (On Isis and Osiris 9) and on the late eighteenth-century fascination with Egyptian mysteries and freemasonry.",
+ "A key text for the Romantic idea of the 'veil of Isis'; how far Schiller drew on Reinhold's Die hebräischen Mysterien is discussed.",
+ "Jan Assmann (Das verschleierte Bild zu Sais, 1999); Pierre Hadot (The Veil of Isis, 2006)");
+D("heinebuchlieder","norse","Heinrich Heine, Buch der Lieder (Book of Songs)",1827,"1827",
+ "First edition Hamburg: Hoffmann und Campe, 1827; Heine's manuscripts are scattered, many in the Heinrich-Heine-Institut, Düsseldorf.","German",
+ "Heine's collected early poems, including the Loreley poem and the legend ballad 'Die Wallfahrt nach Kevlaar'.",
+ "The Kevlaar poem draws on the real pilgrimage to the image of the Virgin at Kevelaer on the Lower Rhine and the custom of offering wax votive limbs.",
+ "Heine's irony and his use of folk forms are much debated; the Kevlaar poem is one of his few apparently unironic religious pieces.",
+ "Jeffrey L. Sammons (Heinrich Heine: A Modern Biography, 1979); Manfred Windfuhr (ed., Düsseldorfer Heine-Ausgabe, 1973–1997)");
+D("schwabgedichte","norse","Gustav Schwab, 'Der Reiter und der Bodensee' (The Rider and Lake Constance)",1826,"1826",
+ "Printed in Schwab's Gedichte (1828–1829) and in many school anthologies.","German",
+ "A ballad about a rider who crosses the frozen Lake Constance without knowing it and dies of terror when he learns what he has done.",
+ "Schwab, a Stuttgart pastor and teacher of the Swabian school, is best known for his retellings of Greek myths (Sagen des klassischen Altertums, 1838–1840).",
+ "The poem's source is a local anecdote; 'der Ritt über den Bodensee' became a German proverb for an unknowing escape from danger.",
+ "Wolfgang Kayser (Geschichte der deutschen Ballade, 1936)");
+D("pynsonwalsingham","norse","The Pynson Ballad of Walsingham ('Of this chapell se here the fundacyon')",1496,"c. 1496",
+ "A single printed copy from the press of Richard Pynson, London, in the Pepys Library, Magdalene College, Cambridge.","Middle English",
+ "A poem of twenty-one stanzas telling how the widow Richeldis de Faverches was shown the Holy House of Nazareth in a vision in 1061 and how angels set the copy she built at Walsingham in Norfolk.",
+ "Printed for pilgrims to the shrine of Our Lady of Walsingham, one of the greatest in England until its destruction in 1538.",
+ "The date 1061 is the ballad's own; historians place the founding of the shrine in the later eleventh or twelfth century, and the identity of Richeldis is uncertain.",
+ "J. C. Dickinson (The Shrine of Our Lady of Walsingham, 1956); Gary Waller (Walsingham and the English Imagination, 2011)");
+D("southeymetrical","norse","Robert Southey, Metrical Tales and Other Poems",1805,"1805 ('The Inchcape Rock' first printed in the Morning Post, 1802)",
+ "First edition London: Longman, 1805.","English",
+ "Southey's short narrative poems, among them 'The Inchcape Rock', 'The Old Woman of Berkeley' and 'God's Judgment on a Wicked Bishop'.",
+ "The Inchcape or Bell Rock off Arbroath, where Robert Stevenson built a lighthouse in 1807–1810, had a tradition of a warning bell set by the abbots of Arbroath (Aberbrothok).",
+ "Whether a bell was ever fixed on the rock is unknown.",
+ "Lynda Pratt (ed., Robert Southey: Poetical Works 1793–1810, 2004)");
+D("lyricalballads1800","norse","William Wordsworth and Samuel Taylor Coleridge, Lyrical Ballads, with Other Poems (second edition, two volumes)",1800,"1800 (volume 2 dated 1800, published January 1801)",
+ "First edition of the two-volume set London: Longman and Rees, 1800; manuscripts at the Wordsworth Trust, Grasmere.","English",
+ "The enlarged Lyrical Ballads, whose second volume holds Wordsworth's new poems, among them 'Hart-Leap Well', 'The Brothers' and 'Michael'.",
+ "'Hart-Leap Well' is set near Richmond in Yorkshire, where Wordsworth heard the local story of a hunted hart's three leaps and saw the stones said to mark them.",
+ "The Preface of 1800 is a founding text of English Romanticism.",
+ "R. L. Brett and A. R. Jones (eds., 1963); James Butler and Karen Green (eds., Cornell Wordsworth, 1992)");
+D("scottmarmion","norse","Walter Scott, Marmion: A Tale of Flodden Field",1808,"1808",
+ "First edition Edinburgh: Constable, 1808.","English",
+ "A verse romance set before the battle of Flodden (1513), including the trial and immuring of the nun Constance de Beverley at Lindisfarne and the ballad of young Lochinvar.",
+ "Scott drew on stories that nuns who broke their vows were walled up, and in his notes mentions bones said to have been found in a wall at Coldingham.",
+ "The immuring of nuns is a literary motif with little historical support.",
+ "Ainsley McIntosh (ed., Edinburgh Edition of Walter Scott's Poetry, 2018)");
+D("keats1820","norse","John Keats, Lamia, Isabella, The Eve of St. Agnes, and Other Poems",1820,"1820",
+ "First edition London: Taylor and Hessey, 1820; drafts at Harvard (Houghton Library).","English",
+ "Keats's last collection, containing 'The Eve of St. Agnes', 'Lamia', 'Isabella, or the Pot of Basil' and the great odes.",
+ "'The Eve of St. Agnes' is built on the folk belief that a girl who fasted and went to bed on Saint Agnes' Eve (20 January) would dream of her future husband.",
+ "The poem's ending and Keats's revisions to it have been much discussed.",
+ "Jack Stillinger (ed., The Poems of John Keats, 1978); Walter Jackson Bate (John Keats, 1963)");
+D("tennysonpoems","norse","Alfred Tennyson, Poems (1832 and 1842)",1832,"1832 (dated 1833); revised in Poems, 2 vols., 1842",
+ "First editions London: Edward Moxon; manuscripts at Trinity College, Cambridge, and the Tennyson Research Centre, Lincoln.","English",
+ "Tennyson's early collections, including 'The Lady of Shalott', 'The Lotos-Eaters', 'Ulysses', 'Morte d'Arthur' and 'Godiva'.",
+ "'The Lady of Shalott' is related to the Italian Donna di Scalotta and to Malory's Elaine of Astolat, though Tennyson said he did not know Malory's story when he wrote it.",
+ "The 1842 revision changed the poem's ending substantially.",
+ "Christopher Ricks (ed., The Poems of Tennyson, 1969)");
+D("dgrossettipoems","norse","Dante Gabriel Rossetti, Poems",1870,"1870 ('Sister Helen' first printed in 1853)",
+ "First edition London: F. S. Ellis, 1870; some poems were recovered from his wife's grave in 1869.","English",
+ "Rossetti's poems and ballads, including 'Sister Helen', 'The Blessed Damozel', 'Troy Town' and 'Stratton Water'.",
+ "'Sister Helen' uses the old belief that melting a wax image of a person over a fire would kill him.",
+ "Its question-and-answer form and refrain follow the old Scottish ballads.",
+ "Jerome McGann (The Rossetti Archive; Dante Gabriel Rossetti and the Game That Must Be Lost, 2000)");
+D("hoggqueenswake","norse","James Hogg, The Queen's Wake",1813,"1813",
+ "First edition Edinburgh: George Goldie, 1813.","Scots and English",
+ "A sequence of poems imagined as sung by bards before Mary, Queen of Scots, at Holyrood in 1561, among them 'Kilmeny' and 'The Witch of Fife'.",
+ "Hogg, the 'Ettrick Shepherd', drew on Border fairy and witch lore he had heard from his mother and on the ballad tradition he had helped Scott collect.",
+ "The witch's flight to the bishop's cellar is a widespread migratory legend.",
+ "Douglas S. Mack (ed., The Queen's Wake, Stirling/South Carolina edition, 2004)");
+D("noyesforty","norse","Alfred Noyes, Forty Singing Seamen and Other Poems",1907,"1907 ('The Highwayman' first printed in Blackwood's Magazine, August 1906)",
+ "First edition Edinburgh and London: William Blackwood, 1907.","English",
+ "Noyes's collection of sea poems and ballads, among them 'The Highwayman'.",
+ "Noyes said he wrote 'The Highwayman' while staying at Bagshot Heath, a haunt of eighteenth-century highwaymen.",
+ "The poem is a modern literary ballad, not a folk legend, though it has become one of the most recited poems in English.",
+ "Walter Jerrold (Alfred Noyes, 1930)");
+D("longfellowwayside","norse","Henry Wadsworth Longfellow, Tales of a Wayside Inn",1863,"1863; second and third parts 1872 and 1873",
+ "First editions Boston: Ticknor and Fields, 1863, and James R. Osgood, 1872–1873; manuscripts at Harvard (Houghton Library).","English",
+ "A frame of poems told by guests at the Wayside Inn in Sudbury, Massachusetts, including 'Paul Revere's Ride', 'King Robert of Sicily', 'The Bell of Atri' and 'The Legend Beautiful'.",
+ "Longfellow drew on medieval exempla and Italian chronicles; the bell of justice is an old motif, told of Atri in the Abruzzi.",
+ "The Wayside Inn and its tellers were based on real friends of Longfellow.",
+ "Christoph Irmscher (Longfellow Redux, 2006)");
+D("morikegedichte","norse","Eduard Mörike, Gedichte (Poems)",1838,"1838 ('Der Feuerreiter' written 1824)",
+ "First edition Stuttgart and Tübingen: Cotta, 1838; manuscripts in the Deutsches Literaturarchiv, Marbach.","German",
+ "Mörike's collected poems, including 'Der Feuerreiter', 'Schön-Rohtraut' and 'Die Geister am Mummelsee'.",
+ "Mörike also used the Feuerreiter poem in his novel Maler Nolten (1832).",
+ "The figure of the fire-rider who senses fires from afar echoes folk beliefs about people who could 'ban' fire.",
+ "Benno von Wiese (Eduard Mörike, 1950)");
+D("kernergedichte","norse","Justinus Kerner, 'Der reichste Fürst' (The Richest Prince) and other poems",1818,"1818; collected in Kerner's Gedichte (1826)",
+ "Printed in Kerner's Gedichte (Stuttgart and Tübingen: Cotta, 1826).","German",
+ "Kerner's poem in praise of Count Eberhard im Bart of Württemberg (1445–1496), who could sleep safely in the lap of any of his subjects; it became the unofficial anthem of Württemberg.",
+ "Kerner, a doctor at Weinsberg and a member of the Swabian school, also wrote on somnambulism and the 'Seeress of Prevorst'.",
+ "The anecdote of the princes' boast is told of the Diet of Worms of 1495.",
+ "Wolfgang Kayser (Geschichte der deutschen Ballade, 1936)");
+D("rueckertgedichte","norse","Friedrich Rückert, Gedichte, including 'Chidher'",1834,"1830s (collected editions from 1834)",
+ "Printed in Rückert's Gesammelte Gedichte (Erlangen, 1834–1838).","German",
+ "Rückert's poems, many adapted from Arabic and Persian; 'Chidher' tells how Khidr passes the same spot every five hundred years and finds city, sea, forest and city again.",
+ "Rückert, a professor of oriental languages at Erlangen and Berlin, took the story from the Persian cosmographer al-Qazwīnī.",
+ "One of the best-known German poems on the transience of human memory.",
+ "Annemarie Schimmel (Friedrich Rückert: Lebensbild und Einführung in sein Werk, 1987)");
+D("yeatswindreeds","celtic","W. B. Yeats, The Wind Among the Reeds",1899,"1899",
+ "First edition London: Elkin Mathews, 1899; Yeats's manuscripts in the National Library of Ireland.","English",
+ "Yeats's book of lyrics steeped in Irish myth, including 'The Hosting of the Sidhe' and 'The Song of Wandering Aengus'.",
+ "Yeats said 'The Song of Wandering Aengus' was suggested by a Greek folk song; Aengus is the Irish god of love, the Mac Óg.",
+ "Yeats's notes to the volume are an important statement of his use of Irish mythology.",
+ "A. Norman Jeffares (A New Commentary on the Poems of W. B. Yeats, 1984)");
+D("byronmazeppa","slavic","Lord Byron, Mazeppa",1819,"1819",
+ "First edition London: John Murray, 1819.","English",
+ "A narrative poem in which the Cossack hetman Ivan Mazepa, resting with Charles XII after Poltava (1709), tells how in his youth he was tied to a wild horse for loving a Polish count's wife.",
+ "Byron took the story from Voltaire's Histoire de Charles XII (1731); it inspired paintings by Géricault and Delacroix and works by Hugo, Pushkin and Liszt.",
+ "The episode of the wild horse is legendary; Mazepa's real early life is obscure.",
+ "Jerome J. McGann (ed., Lord Byron: The Complete Poetical Works, 1980–1993)");
+D("kellytrumpeter","slavic","Eric P. Kelly, The Trumpeter of Krakow",1928,"1928",
+ "First edition New York: Macmillan, 1928; awarded the Newbery Medal in 1929.","English",
+ "A historical novel for young readers set in fifteenth-century Kraków, opening with the legend of the trumpeter of St Mary's church shot by a Tatar arrow.",
+ "The hejnał mariacki, played every hour from the taller tower of St Mary's, breaks off in mid-phrase; the story of the trumpeter killed by the Tatars in 1241 explains it.",
+ "Historians have found no medieval record of the legend, which may be of the nineteenth or early twentieth century; Kelly's novel made it known worldwide.",
+ "Studied in histories of Kraków's civic customs");
+// Saints' legends and shrine foundations
+D("lyfejosepharmathy","celtic","The Lyfe of Joseph of Armathy",1520,"printed 1520",
+ "Printed by Richard Pynson, London, 1520; edited by W. W. Skeat in Joseph of Arimathie (Early English Text Society, 1871).","Middle English",
+ "A verse life of Joseph of Arimathea as the apostle of Britain and founder of Glastonbury, with an account of the miracles of his shrine and of the Christmas-flowering thorns on Wirral hill.",
+ "Glastonbury Abbey had claimed Joseph since the thirteenth century; the poem was printed shortly before the abbey's dissolution in 1539.",
+ "The story that the thorn grew from Joseph's staff appears only later; the original tree was cut down in the Civil War.",
+ "Valerie M. Lagorio (studies of the Joseph of Arimathea legend, 1970s); James P. Carley (Glastonbury Abbey, 1988)");
+D("teramanoloreto","roman","Pietro di Giorgio Tolomei (Teramano), Translatio miraculosa ecclesie beate Marie virginis de Loreto",1472,"c. 1465–1473",
+ "Copies in the archives of the Santa Casa at Loreto; it was set up on boards in the church for pilgrims.","Latin",
+ "The first full account of how angels carried the house of the Virgin from Nazareth to Tersatto in Dalmatia and then to Loreto near Recanati, with its moves from the laurel wood to the hill of the two brothers and to the road.",
+ "Written by the rector of the church of Loreto, it became the basis of the shrine's legend, confirmed in papal documents of the following decades.",
+ "Some historians connect the house with stones brought from the Holy Land around 1294, perhaps through the Angeli family of Epirus; the flight of angels is a legend.",
+ "Floriano Grimaldi (studies and editions of the documents of the Santa Casa of Loreto)");
+D("cavalluccirita","roman","Agostino Cavallucci, Vita della beata Rita da Cascia",1610,"1610 (with older material from 1457)",
+ "First printed 1610; the older 'Codex miraculorum' (1457) and the painted coffin of 1457 are kept at Cascia.","Italian",
+ "The first printed life of Rita of Cascia (c. 1381–1457), with the stories of the white bees, her entry into the convent through the help of three saints, the thorn wound and the rose and figs found in winter.",
+ "Rita's cult grew from her grave at Cascia in Umbria; she was beatified in 1627 and canonized in 1900.",
+ "Much of the legend is attested only from the seventeenth century, though the coffin paintings of 1457 already show some scenes.",
+ "Lucetta Scaraffia (La santa degli impossibili, 1990)");
+D("vitaverenae","roman","Vita prior sanctae Verenae (the first Life of Saint Verena)",888,"late ninth century",
+ "Medieval manuscripts in southwest German and Swiss libraries; the cult centre is the collegiate church of Zurzach on the Rhine.","Latin",
+ "The life of Verena, said to have come from Egyptian Thebes with the Theban Legion, to have lived as a hermit near Solothurn and to have cared for the poor and lepers at Zurzach.",
+ "A second Life and a book of miracles followed in the tenth century, when Zurzach was a pilgrimage place.",
+ "The Theban Legion and its companions are legendary; Verena's grave at Zurzach was venerated by the ninth century.",
+ "Adolf Reinle (Die heilige Verena von Zurzach: Legende, Kult, Denkmäler, 1948)");
+D("vitaotmari","roman","Walahfrid Strabo, Vita sancti Otmari (Life of Saint Othmar)",834,"c. 834",
+ "Manuscripts at the Stiftsbibliothek St. Gallen; revised and expanded by Iso of St Gall in the ninth century.","Latin",
+ "The life of Othmar, first abbot of St Gall (d. 759), who died in exile on the island of Werd in the Rhine, with the translation of his body across Lake Constance and its miracles.",
+ "Walahfrid, abbot of Reichenau, also rewrote the Life of Saint Gall.",
+ "The story of the inexhaustible wine cask on the voyage made the small barrel Othmar's emblem.",
+ "Johannes Duft (St. Otmar: Die Quellen zu seinem Leben, 1959)");
+D("bonstettenida","norse","Albrecht von Bonstetten, Life of Saint Ida of Toggenburg",1481,"c. 1481",
+ "Manuscript and early printed copies in Swiss libraries; the cult is centred on the abbey of Fischingen in Thurgau.","German",
+ "The first known telling of the legend of Ida, countess of Toggenburg, whose wedding ring was stolen by a raven, who was thrown from the castle by her jealous husband and lived as a hermit.",
+ "Bonstetten (c. 1443–c. 1504), dean of Einsiedeln, was a humanist and historian who wrote on the Swiss Confederation and Burgundian Wars.",
+ "Ida's historical existence is uncertain; the legend appears about three hundred years after the time it describes.",
+ "Albert Büchi (ed., Albrecht von Bonstetten: Briefe und ausgewählte Schriften, 1893)");
+D("lesueurbruno","roman","Eustache Le Sueur, The Life of Saint Bruno (twenty-two paintings)",1645,"1645–1648",
+ "Painted for the small cloister of the Charterhouse of Paris; now in the Musée du Louvre.","—",
+ "A cycle of paintings on the life of Bruno, founder of the Carthusians, beginning with the sermon at the funeral of the Paris doctor Raymond Diocrès, whose corpse rose to proclaim its damnation.",
+ "The Diocrès legend appears in Carthusian sources from the fourteenth or fifteenth century and in the Roman Breviary until it was removed under Pope Urban VIII.",
+ "The story has no basis in Bruno's own writings or early lives.",
+ "Alain Mérot (Eustache Le Sueur, 1987)");
+D("anthonylegends","roman","The later medieval legends of Saint Anthony of Padua (Benignitas, Rigaldina and the Liber miraculorum)",1300,"c. 1300–1350",
+ "Manuscripts in Padua (Biblioteca Antoniana) and elsewhere.","Latin",
+ "Lives and miracle collections of Anthony of Padua (d. 1231) that add to the first life, the Assidua (1232), stories such as the sermon to the fish and the mule that knelt before the Eucharist.",
+ "The mule miracle is placed at Toulouse, Bourges or Rimini in different versions.",
+ "These later legends cannot be checked against the earliest sources.",
+ "Vergilio Gamboso (ed., Fonti agiografiche antoniane, 1981–)");
+D("hedwigcodex","slavic","The Hedwig Codex (Legenda maior de beata Hedwigi, illustrated)",1353,"1353",
+ "Made for Duke Ludwig I of Liegnitz and Brieg; now in the J. Paul Getty Museum, Los Angeles (Ms. Ludwig XI 7).","Latin",
+ "A richly illustrated life of Saint Hedwig of Silesia (d. 1243), with scenes of her walking barefoot with her shoes in her hand, her charity and her miracles.",
+ "The Legenda maior was written around 1300 after her canonization in 1267.",
+ "The codex is one of the most important Silesian manuscripts of the fourteenth century.",
+ "Wolfgang Braunfels (ed., Der Hedwigs-Codex von 1353, 1972)");
+D("tumbeor","roman","Del tumbeor Nostre Dame (The Tumbler of Our Lady)",1250,"thirteenth century",
+ "Manuscripts in Paris, Bibliothèque de l'Arsenal, and elsewhere; edited by Wendelin Foerster in Romania (1873).","Old French",
+ "A miracle tale in verse of a minstrel turned monk who honours the Virgin by tumbling before her altar and is comforted by her.",
+ "The story was retold by Anatole France (Le Jongleur de Notre-Dame, 1892) and set as an opera by Massenet (1902).",
+ "The monastery is named as Clairvaux; the tale belongs to the large literature of Marian miracles.",
+ "Jan M. Ziolkowski (The Juggler of Notre Dame and the Medievalizing of Modernity, 2018)");
+// German Romantic tales
+D("hoffmannelixiere","norse","E. T. A. Hoffmann, Die Elixiere des Teufels (The Devil's Elixirs)",1815,"1815–1816",
+ "First edition Berlin: Duncker und Humblot, 1815–1816, in two volumes.","German",
+ "Hoffmann's novel of the monk Medardus, who drinks a relic elixir of the devil and is pursued through crimes and madness by his double.",
+ "Modelled on Matthew Lewis's The Monk (1796); a classic of the German Gothic and of the doppelgänger theme.",
+ "The novel's family curse and the double have been read in psychological terms since Freud's essay 'The Uncanny' (1919).",
+ "Rüdiger Safranski (E. T. A. Hoffmann: Das Leben eines skeptischen Phantasten, 1984)");
+D("fouquegalgen","norse","Friedrich de la Motte Fouqué, 'Das Galgenmännlein' (The Gallows Mannikin)",1810,"1810",
+ "First printed in 1810.","German",
+ "A tale of a bottle imp that brings riches but can only be sold for less than its price and damns its last owner.",
+ "The 'Galgenmännlein' was a mandrake root or imp said to grow under the gallows; Fouqué's tale is the source of Stevenson's 'The Bottle Imp'.",
+ "Grimm's Deutsche Sagen also records beliefs about the Galgenmännlein.",
+ "Arno Schmidt (Fouqué und einige seiner Zeitgenossen, 1958)");
+D("novalislehrlinge","norse","Novalis, Die Lehrlinge zu Saïs (The Novices of Sais)",1802,"written 1798–1799; printed 1802",
+ "First printed in Novalis's Schriften, edited by Friedrich Schlegel and Ludwig Tieck (Berlin, 1802).","German",
+ "An unfinished philosophical novel on nature and knowledge set at the temple of Isis at Sais, containing the tale of Hyacinth and Rosebud.",
+ "Novalis answers Schiller's 'Das verschleierte Bild zu Sais': in his tale, the one who lifts the veil of Isis finds his beloved, that is, himself.",
+ "The fragment is central to the Romantic myth of nature.",
+ "Richard Samuel and Paul Kluckhohn (eds., Novalis: Schriften, 1960–2006)");
+D("goethewanderjahre","norse","Johann Wolfgang von Goethe, Wilhelm Meisters Wanderjahre (Wilhelm Meister's Journeyman Years)",1821,"1821 (revised 1829)",
+ "First edition Stuttgart and Tübingen: Cotta, 1821.","German",
+ "Goethe's late novel of renunciation, with inset tales such as 'Die neue Melusine', 'Der Mann von funfzig Jahren' and 'Die gefährliche Wette'.",
+ "'Die neue Melusine' reworks the medieval Melusine and the folk motif of the dwarf bride.",
+ "Goethe said he had told the tale aloud long before he wrote it down.",
+ "Ehrhard Bahr (The Novel as Archive: The Genesis, Reception, and Criticism of Goethe's Wilhelm Meisters Wanderjahre, 1998)");
+D("goethemaerchen","norse","Johann Wolfgang von Goethe, 'Das Märchen' (The Fairy Tale of the Green Snake and the Beautiful Lily)",1795,"1795",
+ "Printed as the close of Unterhaltungen deutscher Ausgewanderten in Schiller's journal Die Horen (1795).","German",
+ "A symbolic fairy tale of a green snake, an old man with a lamp, the beautiful Lily and a temple rising under a river.",
+ "Written in answer to the French Revolution as a picture of renewal; Rudolf Steiner and others gave it esoteric readings.",
+ "Its meaning was disputed already among Goethe's contemporaries, and Goethe refused to explain it.",
+ "Katharina Mommsen (Goethe: Märchen, 1984)");
+// Victorian and American literary tales
+D("macdonaldphotogen","celtic","George MacDonald, 'The History of Photogen and Nycteris' (The Day Boy and the Night Girl)",1879,"1879; collected 1882",
+ "First printed in The Graphic (Christmas number, 1879); collected in The Gifts of the Child Christ and Other Tales (London: Sampson Low, 1882).","English",
+ "A literary fairy tale of a boy raised never to see the night and a girl raised never to see the day by the witch Watho.",
+ "MacDonald (1824–1905), a Scottish minister and novelist, was a pioneer of the modern fantasy story and a strong influence on Lewis Carroll, C. S. Lewis and J. R. R. Tolkien.",
+ "Read as a Christian allegory of light and darkness.",
+ "Rolland Hein (George MacDonald: Victorian Mythmaker, 1993)");
+D("barriepeterpan","celtic","J. M. Barrie, Peter Pan, or the Boy Who Wouldn't Grow Up (play) and Peter and Wendy (novel)",1904,"play first staged 1904; novel 1911",
+ "First performed at the Duke of York's Theatre, London, 27 December 1904; novel London: Hodder and Stoughton, 1911; Barrie gave the rights to Great Ormond Street Hospital in 1929.","English",
+ "The story of Peter Pan, the boy who would not grow up, the Darling children, the Lost Boys and Captain Hook in the Neverland.",
+ "Peter first appeared in Barrie's novel The Little White Bird (1902), as a baby who flew out of his nursery to Kensington Gardens.",
+ "Barrie drew on Scottish fairy lore of children taken by fairies and on the boys of the Llewelyn Davies family.",
+ "Andrew Birkin (J. M. Barrie and the Lost Boys, 1979); Jacqueline Rose (The Case of Peter Pan, 1984)");
+D("stevensonballads","celtic","Robert Louis Stevenson, Ballads",1890,"1890",
+ "First edition London: Chatto and Windus, 1890.","English",
+ "Stevenson's narrative poems, including 'The Song of Rahero' and 'The Feast of Famine' from the South Seas and 'Ticonderoga' and 'Heather Ale' from Scotland.",
+ "The Ticonderoga legend of Duncan Campbell of Inverawe, who died after the attack on Fort Carillon in July 1758, was told in Highland families.",
+ "Campbell's grave is at Fort Edward, New York; the ghost story is first recorded in the nineteenth century.",
+ "Roger C. Lewis (ed., The Collected Poems of Robert Louis Stevenson, 2003)");
+D("stevensonmerrymen","celtic","Robert Louis Stevenson, The Merry Men and Other Tales and Fables",1887,"1887 ('Thrawn Janet' first printed in Cornhill Magazine, 1881)",
+ "First edition London: Chatto and Windus, 1887.","English and Scots",
+ "Six stories, including 'Thrawn Janet', written in Scots, 'Markheim', 'Olalla' and 'The Merry Men'.",
+ "'Thrawn Janet' draws on Scottish witch belief and on the Calvinist ministers of the seventeenth and eighteenth centuries.",
+ "Often counted among the finest ghost stories in Scots.",
+ "Roger Swearingen (The Prose Writings of Robert Louis Stevenson, 1980)");
+D("stevensonislandnights","polynesian","Robert Louis Stevenson, Island Nights' Entertainments",1893,"1893 ('The Bottle Imp' first printed in 1891)",
+ "First edition London: Cassell, 1893; 'The Bottle Imp' first appeared in the New York Herald and Black and White (1891) and in a Samoan translation.","English",
+ "Three South Sea stories: 'The Beach of Falesá', 'The Bottle Imp' and 'The Isle of Voices'.",
+ "Stevenson said 'The Bottle Imp' came from an old play he had seen; the bottle-imp tale is a German and European motif set by him in Hawaii.",
+ "Written in Samoa, where Stevenson was called Tusitala, 'teller of tales'.",
+ "Roslyn Jolly (Robert Louis Stevenson in the Pacific, 2009)");
+D("hawthornesnowimage","nativeamerican","Nathaniel Hawthorne, The Snow-Image, and Other Twice-Told Tales",1852,"1852 ('The Great Stone Face' first printed in 1850)",
+ "First edition Boston: Ticknor, Reed and Fields, 1852.","English",
+ "Hawthorne's last collection of tales, including 'The Great Stone Face', 'The Snow-Image' and 'Ethan Brand'.",
+ "The Great Stone Face was inspired by the Old Man of the Mountain, a granite profile in Franconia Notch, New Hampshire, which collapsed in 2003.",
+ "The tale is often read as a portrait of Emerson or of Hawthorne's ideal of the poet.",
+ "Nina Baym (The Shape of Hawthorne's Career, 1976)");
+D("hawthornetwicetold","nativeamerican","Nathaniel Hawthorne, Twice-Told Tales",1837,"1837 (enlarged 1842)",
+ "First edition Boston: American Stationers Company, 1837.","English",
+ "Hawthorne's first collection of stories, including 'Dr. Heidegger's Experiment', 'The Minister's Black Veil' and 'The May-Pole of Merry Mount'.",
+ "'Dr. Heidegger's Experiment' uses the legend of the Fountain of Youth that Juan Ponce de León was said to have sought in Florida.",
+ "Poe's review of the 1842 edition is a classic statement of the theory of the short story.",
+ "Nina Baym (The Shape of Hawthorne's Career, 1976)");
+D("stocktongriffin","nativeamerican","Frank R. Stockton, The Bee-Man of Orn and Other Fanciful Tales",1887,"1887 ('The Griffin and the Minor Canon' first printed in St. Nicholas, 1885)",
+ "First edition New York: Charles Scribner's Sons, 1887.","English",
+ "Stockton's literary fairy tales, including 'The Griffin and the Minor Canon' and 'The Bee-Man of Orn'.",
+ "Stockton, an editor of St. Nicholas Magazine, wrote humorous fairy tales that turn the conventions of the form on their heads.",
+ "Maurice Sendak illustrated both stories in the 1960s.",
+ "Henry L. Golemba (Frank R. Stockton, 1981)");
+D("nervalmain","roman","Gérard de Nerval, La Main enchantée (The Enchanted Hand)",1832,"1832",
+ "First printed as La Main de gloire in Le Cabinet de lecture, 1832; revised as La Main enchantée (1852).","French",
+ "A fantastic tale set in early seventeenth-century Paris about a clerk whose bewitched hand leads him to the gallows.",
+ "Nerval used the old belief in the 'hand of glory', the hand of a hanged man used by thieves and magicians.",
+ "One of the early French contes fantastiques written under the influence of Hoffmann.",
+ "Claude Pichois and Michel Brix (eds., Œuvres complètes, Bibliothèque de la Pléiade, 1984–1993)");
+D("nervalvoyage","roman","Gérard de Nerval, Voyage en Orient (Journey to the Orient)",1851,"1851",
+ "First complete edition Paris: Charpentier, 1851; parts appeared in journals from 1843.","French",
+ "An account of Nerval's travels in Egypt, Lebanon and Constantinople, with tales told in the cafés, among them the story of the queen of Sheba and Adoniram, master of the Temple works.",
+ "The Adoniram story reworks the masonic legend of Hiram Abiff, the Temple architect murdered by three workmen.",
+ "Nerval presented it as a tale told by a Persian storyteller; it is largely his own invention on masonic and kabbalistic themes.",
+ "Claude Pichois and Michel Brix (eds., Œuvres complètes, Bibliothèque de la Pléiade, 1984–1993)");
+D("garshinattalea","slavic","Vsevolod Garshin, Attalea princeps",1880,"1880",
+ "First printed in the journal Russkoe bogatstvo, 1880 (after being refused by Otechestvennye zapiski).","Russian",
+ "A fable-like story of a palm in a glass hothouse that breaks through the roof to reach the sky and finds only cold and death.",
+ "Garshin (1855–1888) wrote it in the political climate of the 1870s; it was read as a parable of the revolutionary who breaks free and perishes.",
+ "Saltykov-Shchedrin is said to have rejected it for its pessimism.",
+ "Peter Henry (A Hamlet of His Time: Vsevolod Garshin, 1983)");
+D("brlicprice","slavic","Ivana Brlić-Mažuranić, Priče iz davnine (Croatian Tales of Long Ago)",1916,"1916",
+ "First edition Zagreb: Matica hrvatska, 1916; English translation by Fanny S. Copeland, 1924.","Croatian",
+ "Eight literary fairy tales built on Slavic mythology, among them 'Šuma Striborova', 'Regoč', 'Ribar Palunko i njegova žena' and 'Kako je Potjeh tražio istinu'.",
+ "Brlić-Mažuranić (1874–1938) used figures such as Svarožić, Stribor, the domaći and the bjesovi, drawing on Slavic and Croatian lore.",
+ "Whether her pagan names reflect genuine Croatian tradition or literary invention has been discussed; she was called 'the Croatian Andersen'.",
+ "Dubravka Zima (studies of Croatian children's literature)");
+// Spanish and Portuguese
+D("tirsoburlador","iberian","Tirso de Molina (attributed), El burlador de Sevilla y convidado de piedra (The Trickster of Seville and the Stone Guest)",1630,"printed 1630 (written c. 1616–1625)",
+ "Printed in Doce comedias nuevas de Lope de Vega Carpio y otros autores (Barcelona, 1630); a related version is Tan largo me lo fiáis.","Spanish",
+ "The first Don Juan play: the seducer Don Juan Tenorio, the murder of the Commander Don Gonzalo de Ulloa and the stone statue that comes to supper and drags him to hell.",
+ "The play joined the figure of the libertine to a widespread folk tale of the skull or statue invited to dinner.",
+ "The attribution to Tirso is disputed; some scholars give the play to Andrés de Claramonte.",
+ "Alfredo Rodríguez López-Vázquez (ed., 1987); James A. Parr (ed., 1994)");
+D("ecamandarim","iberian","Eça de Queirós, O Mandarim (The Mandarin)",1880,"1880",
+ "First edition Porto: Chardron, 1880.","Portuguese",
+ "A short fantastic novel about a Lisbon clerk who kills a Chinese mandarin by ringing a bell and inherits his fortune.",
+ "Eça took the 'mandarin paradox', whether one would kill a stranger far away for gain, from a discussion ascribed to Rousseau and Chateaubriand.",
+ "One of Eça's few fantastic works, written while he was consul in Bristol.",
+ "Carlos Reis (ed., Edição crítica das obras de Eça de Queirós)");
+// French and Provençal
+D("balzacpeau","roman","Honoré de Balzac, La Peau de chagrin (The Wild Ass's Skin)",1831,"1831",
+ "First edition Paris: Gosselin and Canel, 1831; later placed among the 'Études philosophiques' of La Comédie humaine.","French",
+ "A philosophical novel about a talisman of shagreen that grants every wish of its owner and shrinks, with his life, after each one.",
+ "The inscription on the skin is given in Arabic in the novel; Balzac presents the talisman as an oriental relic sold in a Paris curiosity shop.",
+ "Read as a parable of desire and the spending of life's energy.",
+ "Pierre-Georges Castex (ed., La Comédie humaine, Bibliothèque de la Pléiade, 1976–1981); Graham Robb (Balzac: A Biography, 1994)");
+D("gautierpied","roman","Théophile Gautier, Le Pied de momie (The Mummy's Foot)",1840,"1840",
+ "First printed in Le Musée des familles, September 1840.","French",
+ "A fantastic tale of a Parisian who buys the foot of an Egyptian princess and is visited by its owner.",
+ "Part of Gautier's series of Egyptian and fantastic stories, with Une nuit de Cléopâtre and Le Roman de la momie.",
+ "A witness to the Egyptomania that followed Champollion's decipherment.",
+ "Anne Ubersfeld (Théophile Gautier, 1992)");
+D("gautierarria","roman","Théophile Gautier, Arria Marcella, souvenir de Pompéi",1852,"1852",
+ "First printed in the Revue de Paris, 1852.","French",
+ "A fantastic tale of a young Frenchman who meets, in a Pompeii restored to life, a woman whose form was preserved in the ash of 79 CE.",
+ "Inspired by the cast of a woman's body found in the Villa of Diomedes and shown in the Naples museum.",
+ "Gautier combined antiquarian detail with the theme of love beyond death.",
+ "Anne Ubersfeld (Théophile Gautier, 1992)");
+D("merimeeames","roman","Prosper Mérimée, Les Âmes du purgatoire (The Souls in Purgatory)",1834,"1834",
+ "First printed in the Revue des deux Mondes, August 1834.","French",
+ "A novella about the Sevillian libertine Don Juan de Maraña, who is converted after seeing his own funeral.",
+ "Mérimée fused the Don Juan legend with the historical Miguel de Mañara (1627–1679), founder of the Hospital de la Caridad in Seville, of whom a similar vision was told.",
+ "The vision of one's own funeral is a widespread motif in Spanish legend.",
+ "Pierre Trahard (Prosper Mérimée de 1834 à 1853, 1928)");
+D("maupassantlegende","roman","Guy de Maupassant, 'La Légende du Mont Saint-Michel'",1882,"1882",
+ "First printed in a Paris newspaper in 1882 and later collected in Maupassant's tales.","French",
+ "A comic tale, told to the narrator by a Norman peasant, of how Saint Michael cheated the devil over their shared crops and drove him from the mount.",
+ "Maupassant drew on a widespread folk tale of the division of the crop between a saint or a peasant and the devil.",
+ "The tale is a literary retelling, not a record of local tradition.",
+ "Louis Forestier (ed., Contes et nouvelles, Bibliothèque de la Pléiade, 1974–1979)");
+D("daudetmoulin","roman","Alphonse Daudet, Lettres de mon moulin (Letters from My Windmill)",1869,"1869 (enlarged edition 1879)",
+ "First edition Paris: Hetzel, 1869; many of the letters first appeared in newspapers from 1866.","French",
+ "Stories of Provence presented as letters from a windmill at Fontvieille, among them 'La Chèvre de M. Seguin', 'La Mule du pape', 'Le Secret de maître Cornille', 'L'Élixir du Révérend Père Gaucher' and 'Les Trois Messes basses'.",
+ "Daudet drew on Provençal tales and on the circle of the Félibrige; some pieces were written with Paul Arène.",
+ "Paul Arène's share in the writing has been debated since the 1880s.",
+ "Roger Ripoll (ed., Œuvres, Bibliothèque de la Pléiade, 1986–1994)");
+D("mistralmireio","roman","Frédéric Mistral, Mirèio",1859,"1859",
+ "First edition Avignon: Roumanille, 1859, in Provençal with Mistral's French translation.","Occitan (Provençal)",
+ "An epic in twelve cantos of the love of Mirèio and Vincent, full of Provençal legend: the drowned of the Rhône, the witch Taven and the Holy Marys of the sea.",
+ "Praised by Lamartine, it made Mistral the leading poet of the Provençal revival; he received the Nobel Prize in 1904.",
+ "The legend of the Saintes-Maries, who landed in Provence after the Resurrection, is medieval.",
+ "Claude Mauron (Frédéric Mistral, 1993)");
+// Russian, Hungarian
+D("chekhovblackmonk","slavic","Anton Chekhov, Chernyi monakh (The Black Monk)",1894,"1894",
+ "First printed in the journal Artist, January 1894.","Russian",
+ "A story of a scholar who has visions of a black monk, the subject of a legend of a mirage endlessly reflected through the world.",
+ "Chekhov said the idea came to him in a dream; the legend of the monk is his own invention in the form of a folk tale.",
+ "Read both as a study of madness and as a parable of genius and mediocrity.",
+ "Donald Rayfield (Anton Chekhov: A Life, 1997)");
+D("aranyballadak","finnish","János Arany, ballads (Arany János balladái)",1853,"1853–1877",
+ "Printed in Hungarian periodicals and in Arany's collected poems (Kisebb költeményei, 1856, and later editions).","Hungarian",
+ "Arany's literary ballads, among them 'Ágnes asszony' (1853), 'A walesi bárdok' (1857), 'Szondi két apródja' and 'Tetemre hívás' (1877).",
+ "'The Bards of Wales' was written after Hungary's defeat in 1849, when Arany refused to write a poem welcoming Emperor Franz Joseph; the legend of Edward I's massacre of the Welsh bards goes back to the sixteenth century.",
+ "Edward I's massacre of the bards is not historical.",
+ "Dezső Keresztury (Arany János, 1971)");
+D("vorosmartycsongor","finnish","Mihály Vörösmarty, Csongor és Tünde (Csongor and Tünde)",1830,"written 1830, printed 1831",
+ "First printed Pest, 1831.","Hungarian",
+ "A verse drama of a prince's search for the fairy Tünde, with the witch Mirígy, three devils' sons and the three roads of wealth, power and learning.",
+ "Vörösmarty took the frame from the sixteenth-century Hungarian verse romance of Árgirus and the fairy maiden by Albert Gergei.",
+ "Often staged and set to music; a key work of Hungarian Romanticism.",
+ "Dezső Tóth (Vörösmarty Mihály, 1957)");
+// Persian, and the Italian Serendip
+D("jamihaftawrang","persian","Jāmī, Haft Awrang (The Seven Thrones)",1480,"1468–1485",
+ "Many manuscripts; the most famous is the illustrated copy made for Sultan Ibrahim Mirza in 1556–1565, now in the Freer Gallery of Art, Washington (F1946.12).","Persian",
+ "Seven masnavīs by ʿAbd al-Raḥmān Jāmī (1414–1492) of Herat, including Yūsuf and Zulaykhā, Laylī and Majnūn, and the allegory of Salāmān and Absāl.",
+ "Jāmī based Salāmān and Absāl on a Hellenistic allegory known in Arabic through Ḥunayn ibn Isḥāq and Avicenna.",
+ "Edward FitzGerald's English version of Salámán and Absál (1856) was his first Persian translation.",
+ "Marianna Shreve Simpson (Sultan Ibrahim Mirza's Haft Awrang, 1997); Edward FitzGerald (tr., 1856)");
+D("hashtbihisht","persian","Amīr Khusraw Dihlavī, Hasht Bihisht (The Eight Paradises)",1302,"1302",
+ "Many manuscripts, including illustrated copies of the fifteenth and sixteenth centuries.","Persian",
+ "A masnavī answering Nizami's Haft Paykar, in which Bahrām Gūr hears tales from princesses in eight pavilions; it includes the story of the three princes who describe a camel they have never seen.",
+ "Amīr Khusraw (1253–1325) of Delhi was poet to the Delhi sultans and a disciple of the Sufi Niẓām al-Dīn Awliyāʾ.",
+ "The camel story came to Europe through the Italian Peregrinaggio of 1557.",
+ "Sunil Sharma (Amir Khusraw: The Poet of Sultans and Sufis, 2005)");
+D("peregrinaggio","persian","Cristoforo Armeno, Peregrinaggio di tre giovani figliuoli del re di Serendippo (The Travels of Three Young Sons of the King of Serendip)",1557,"1557",
+ "First edition Venice: Michele Tramezzino, 1557.","Italian",
+ "Tales framed by the travels of three princes of Serendip (Sri Lanka), adapted from Amīr Khusraw's Hasht Bihisht; the first tells how they describe a lost camel from its traces.",
+ "Horace Walpole coined the word 'serendipity' from it in 1754; Voltaire adapted the camel story in Zadig (1747).",
+ "Nothing is known of 'Cristoforo the Armenian' beyond the book's claim that he translated the tales from Persian.",
+ "Theodore G. Remer (Serendipity and the Three Princes, 1965); Robert K. Merton and Elinor Barber (The Travels and Adventures of Serendipity, 2004)");
+D("moorelallarookh","persian","Thomas Moore, Lalla Rookh: An Oriental Romance",1817,"1817",
+ "First edition London: Longman, 1817.","English",
+ "Four verse tales told to the Mughal princess Lalla Rookh on her journey to Kashmir, including 'The Veiled Prophet of Khorassan' and 'Paradise and the Peri'.",
+ "The Peri, a fairy of Persian lore excluded from paradise, became a favourite Romantic figure; Schumann set the tale as an oratorio (1843).",
+ "Moore drew on d'Herbelot's Bibliothèque orientale and travellers' accounts.",
+ "Jeffery Vail (The Literary Relationship of Lord Byron and Thomas Moore, 2001)");
+})();
+MS.parallels.push(
+ { id:"holyhouse", title:"The house carried by angels: Walsingham and Loreto", v:"strong",
+   bible:"—", quran:"—", texts:["pynsonwalsingham","teramanoloreto"],
+   same:"The house of the Annunciation at Nazareth is brought to Europe, or copied there, by a miracle, and angels set it down on the spot where it now stands after human efforts to place it fail.",
+   diff:"At Walsingham (ballad printed c. 1496, dating the vision to 1061) the Virgin shows the widow Richeldis the house in a vision and angels move the copy she has built. At Loreto (Teramano, c. 1470) angels carry the original house itself from Nazareth to Dalmatia and then, in several moves, to Loreto.",
+   view:"Both legends served great pilgrimage shrines; Walsingham claimed a copy, Loreto the house itself. Historians see the Loreto story as a later explanation of stones brought from the Holy Land in the 1290s." }
+);
