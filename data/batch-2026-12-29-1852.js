@@ -364,3 +364,43 @@ MS.parallels.push(
    diff:"In Grushenka's fable in The Brothers Karamazov (1880) the woman once gave an onion to a beggar, and her guardian angel pulls her up by the onion until it breaks. In Selma Lagerlöf's Christ Legends (1904) she is the mother of Saint Peter, drawn up by an angel at Peter's prayer.",
    view:"Folklorists classify the story as the international tale type 'Peter's mother fallen from heaven' (Aarne–Thompson–Uther 804), known in many Slavic, Baltic, Scandinavian, Italian and Spanish versions." }
 );
+// English, Irish and Scottish literary fairy tales (same run)
+(function(){
+function D(id,t,name,yr,date,copy,lang,what,context,scholars,who,flag){var o={id:id,t:t,name:name,yr:yr,date:date,copy:copy,lang:lang,what:what,context:context,scholars:scholars,who:who};if(flag)o.flag=flag;MS.texts.push(o);}
+D("wildehappyprince","celtic","Oscar Wilde, The Happy Prince and Other Tales",1888,"1888",
+ "Printed in London by David Nutt in May 1888, with illustrations by Walter Crane and Jacomb Hood.","English",
+ "Five literary fairy tales: The Happy Prince, The Nightingale and the Rose, The Selfish Giant, The Devoted Friend and The Remarkable Rocket.",
+ "Wilde, son of the Irish folklorists Sir William and Lady Wilde, wrote them in the manner of Andersen, with a strong Christian and social sting.",
+ "Among the most widely read literary fairy tales in English.",
+ "Richard Ellmann (Oscar Wilde, 1987); Jarlath Killeen (The Fairy Tales of Oscar Wilde, 2007)");
+D("wildepomegranates","celtic","Oscar Wilde, A House of Pomegranates",1891,"1891",
+ "Printed in London by James R. Osgood, McIlvaine and Co. in 1891, with designs by Charles Ricketts and Charles Shannon.","English",
+ "Four longer fairy tales: The Young King, The Birthday of the Infanta, The Fisherman and his Soul and The Star-Child.",
+ "Wilde's second collection, more ornate and darker than the first.",
+ "The Fisherman and his Soul reworks Andersen's Little Mermaid and the folk motif of the man who sells his shadow.",
+ "Richard Ellmann; Jarlath Killeen");
+D("macdonaldlight","celtic","George MacDonald, The Light Princess",1864,"1864",
+ "First printed within MacDonald's novel Adela Cathcart (London: Hurst and Blackett, 1864), and separately in Dealings with the Fairies (1867).","English",
+ "A comic fairy tale of a princess cursed at her christening to have no gravity, who can be serious only in the water of the lake.",
+ "MacDonald, a Scottish Congregationalist minister turned novelist, admired by Lewis Carroll, C. S. Lewis and Tolkien.",
+ "A classic of Victorian literary fairy tale.",
+ "Rolland Hein (George MacDonald: Victorian Mythmaker, 1993)");
+D("ruskingoldenriver","norse","John Ruskin, The King of the Golden River, or the Black Brothers: A Legend of Stiria",1851,"written 1841; printed 1851",
+ "Written in 1841 for the twelve-year-old Effie Gray; printed in London by Smith, Elder and Co. in 1851 (dated 1851, issued December 1850), with illustrations by Richard Doyle.","English",
+ "A fairy tale of the Treasure Valley in the Alps, the cruel brothers Hans and Schwartz, their kind brother Gluck, the South-West Wind and the dwarf king of the Golden River.",
+ "Ruskin's only fairy tale, inspired by Alpine scenery and by the Grimms and Dickens.",
+ "A classic of Victorian children's literature.",
+ "Tim Hilton (John Ruskin, 2 vols., 1985–2000)");
+D("dickenscarol","norse","Charles Dickens, A Christmas Carol in Prose, Being a Ghost Story of Christmas",1843,"1843",
+ "Published in London by Chapman and Hall on 19 December 1843; Dickens's manuscript is in the Morgan Library, New York.","English",
+ "The miser Ebenezer Scrooge is visited on Christmas Eve by the ghost of his partner Marley and by three spirits of Christmas.",
+ "Written in six weeks, in the tradition of Christmas ghost stories told by the fire; it helped shape the modern celebration of Christmas.",
+ "One of the most adapted stories in English.",
+ "Peter Ackroyd (Dickens, 1990); Claire Tomalin (Charles Dickens: A Life, 2011)");
+D("kiplingjustso","norse","Rudyard Kipling, Just So Stories for Little Children",1902,"1902 (several first printed 1897–1902)",
+ "Printed in London by Macmillan in 1902, with Kipling's own illustrations; several stories first appeared in St Nicholas Magazine and the Ladies' Home Journal.","English",
+ "Twelve 'how and why' stories told to Kipling's daughter Josephine: how the whale got his throat, the camel his hump, the leopard his spots, the elephant his trunk, and The Cat that Walked by Himself.",
+ "Kipling modelled them on the origin tales of folk tradition, including African and Indian animal stories, and on the bedtime story told in the same words every night.",
+ "One of the best-loved books of English children's literature.",
+ "Charles Allen (Kipling Sahib, 2007); Andrew Lycett (Rudyard Kipling, 1999)");
+})();

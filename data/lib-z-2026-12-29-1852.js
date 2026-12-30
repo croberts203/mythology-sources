@@ -126,3 +126,64 @@ MS.lib = (MS.lib||"") + `
 @wfruhwald|Wolfgang Frühwald|1935–2019|Germanist (Munich)|norse|Clemens Brentano and German Romanticism.
 1977|Das Spätwerk Clemens Brentanos (1815–1842)|B
 `;
+MS.lib = (MS.lib||"") + `
+@rellmann|Richard Ellmann|1918–1987|Literary biographer (Oxford and Emory)|celtic|The lives of Wilde, Joyce and Yeats.
+1948|Yeats: The Man and the Masks|B
+1959|James Joyce|B
+1987|Oscar Wilde|B
+@jkilleen|Jarlath Killeen|—|Literary scholar (Trinity College Dublin)|celtic|Wilde's fairy tales and Irish Catholic folk belief.
+2007|The Fairy Tales of Oscar Wilde|B
+@rhein|Rolland Hein|1932–|Literary scholar (Wheaton College)|celtic|The life and myth-making of George MacDonald.
+1993|George MacDonald: Victorian Mythmaker|B
+@thilton|Tim Hilton|1941–2023|Art critic and biographer|norse|The two-volume life of John Ruskin.
+1985|John Ruskin: The Early Years, 1819–1859|B
+2000|John Ruskin: The Later Years|B
+@ackroyd|Peter Ackroyd|1949–|Novelist and biographer|norse|Lives of Dickens, Blake and the history of London.
+1990|Dickens|B
+1995|Blake|B
+2000|London: The Biography|B
+@ctomalin|Claire Tomalin|1933–|Biographer|norse|Lives of Dickens, Pepys and Hardy.
+2002|Samuel Pepys: The Unequalled Self|B
+2011|Charles Dickens: A Life|B
+@callenkip|Charles Allen|1940–2020|Historian of British India|norse|Kipling's Indian years.
+2007|Kipling Sahib: India and the Making of Rudyard Kipling|B
+@lycett|Andrew Lycett|1948–|Biographer|norse|Lives of Kipling, Conan Doyle and Ian Fleming.
+1999|Rudyard Kipling|B
+2007|The Man Who Created Sherlock Holmes: The Life and Times of Sir Arthur Conan Doyle|B
+@jfrankdost|Joseph Frank|1918–2013|Literary scholar (Princeton and Stanford)|slavic|The five-volume life of Dostoevsky.
+1976|Dostoevsky: The Seeds of Revolt, 1821–1849|B
+2002|Dostoevsky: The Mantle of the Prophet, 1871–1881|B
+2009|Dostoevsky: A Writer in His Time|B
+@belknap|Robert L. Belknap|1929–2014|Slavist (Columbia)|slavic|The structure and sources of The Brothers Karamazov.
+1967|The Structure of The Brothers Karamazov|B
+1990|The Genesis of The Brothers Karamazov|B
+@mmeyeribsen|Michael Meyer|1921–2000|Translator and biographer|norse|The standard English life and translations of Ibsen.
+1967|Ibsen: A Biography (3 vols., 1967–1971)|B
+@tmoi|Toril Moi|1953–|Literary theorist (Duke)|norse|Ibsen and modernism; feminist theory.
+1985|Sexual/Textual Politics: Feminist Literary Theory|B
+2006|Henrik Ibsen and the Birth of Modernism: Art, Theater, Philosophy|B
+@psprengel|Peter Sprengel|1949–|Germanist (Freie Universität Berlin)|norse|Gerhart Hauptmann's life and work.
+1984|Gerhart Hauptmann: Epoche, Werk, Wirkung|B
+2012|Gerhart Hauptmann: Bürgerlichkeit und großer Traum|B
+@hbroch|Hermann Broch|1886–1951|Austrian novelist and essayist|norse|Hofmannsthal and the culture of Vienna.
+1955|Hofmannsthal und seine Zeit|B
+@jsammons|Jeffrey L. Sammons|1936–|Germanist (Yale)|norse|Heinrich Heine.
+1979|Heinrich Heine: A Modern Biography|B
+@dfanger|Donald Fanger|1929–2023|Slavist (Harvard)|slavic|Gogol and the Russian novel of the city.
+1965|Dostoevsky and Romantic Realism|B
+1979|The Creation of Nikolai Gogol|B
+@ramaguire|Robert A. Maguire|1930–2005|Slavist (Columbia)|slavic|Gogol's art.
+1994|Exploring Gogol|B
+@vnabokov|Vladimir Nabokov|1899–1977|Novelist and critic|slavic|A writer's study of Gogol; translator of Pushkin.
+1944|Nikolai Gogol|B
+1964|Eugene Onegin, by Aleksandr Pushkin (translation and commentary)|T
+@akahn|Andrew Kahn|—|Slavist (Oxford)|slavic|Pushkin's poetry.
+1998|Pushkin's The Bronze Horseman|B
+@dajackson|David A. Jackson|—|Germanist (Cardiff)|norse|Theodor Storm.
+1992|Theodor Storm: The Life and Works of a Democratic Humanitarian|B
+@anwilson|A. N. Wilson|1950–|Biographer and novelist|slavic|Lives of Tolstoy and of Victorian England.
+1988|Tolstoy|B
+@rosbartlett|Rosamund Bartlett|—|Historian of Russian culture|slavic|Tolstoy and Chekhov.
+2004|Chekhov: Scenes from a Life|B
+2010|Tolstoy: A Russian Life|B
+`;
