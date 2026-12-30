@@ -258,7 +258,7 @@ D("holbergklim","norse","Ludvig Holberg, Nicolai Klimii iter subterraneum (Niels
 })();
 
 (function(){const add=(pid,ids)=>{const p=MS.parallels.find(x=>x.id===pid);if(p)ids.forEach(i=>{if(!p.texts.includes(i))p.texts.push(i)})};
- add("fablestravel",["reinaertshistorie"]);add("bridalquest",["livistros"]);})();
+ add("fablestravel",["reinaertshistorie"]);add("bridalquest",["livistros"]);add("appleshot",["childballads"]);})();
 
 MS.parallels.push(
  { id:"redridinghood", title:"The girl, the wolf and the red garment: Egbert of Liège, Perrault and the Grimms", v:"shared",
