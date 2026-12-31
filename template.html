@@ -223,7 +223,8 @@ section>h2:first-child::after,section h2.bar::after{content:"";display:block;wid
     <a href="#traditions">Mythologies</a><a href="#myths">Myths</a><a href="#chronicle">Chronicle</a><a href="#blog">Blog</a><a href="#texts">Documents</a><a href="#features">Deep dives</a><a href="#parallels">Parallels</a><a href="#timeline">Timeline</a><a href="#library">Library</a><a href="#method">How we work</a>
   </nav>
 </header>
-<main id="app"></main>
+<main id="app"><!--HOME--></main>
+<script>if(location.hash.length>1)document.getElementById("app").innerHTML='<p class="sub" style="padding:2rem 0">Loading…</p>'</script>
 <footer>
   <p>Contact: <a href="mailto:chris@mythologysources.com">chris@mythologysources.com</a></p>
   <p><b>Mythology Sources</b> — a sister site of <a href="https://biblestruth.com/">Bible Sources</a> and <a href="https://quransources.com/">Quran Sources</a>.</p>

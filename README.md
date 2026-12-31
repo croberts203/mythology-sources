@@ -4,6 +4,7 @@ Sister site of Bible Sources (biblestruth.com) and Quran Sources (quransources.c
 
 - `data.js` — all content (traditions, documents, parallels, scholars). Add entries here.
 - `template.html` — the page; `python build.py` writes `site/index.html`.
+- `site/index.html` must stay small: Google reads only the first 2 MB of a page. The content is loaded from `site/data.js` (generated), and `pages.js` writes a plain home page into `index.html`. `build.py` stops if the page grows past 1.5 MB.
 - Pushing to `main` deploys with GitHub Pages (Actions).
 - `site/CNAME` holds the custom domain. DNS: four A records for `@` (185.199.108.153, .109.153, .110.153, .111.153) and a CNAME `www` → `croberts203.github.io`.
 
