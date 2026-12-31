@@ -1,6 +1,6 @@
 // Validates all content: node check.js  (exit 1 on any problem)
 global.window={};const fs=require('fs');
-const files=['data.js','data2.js','data3.js',...fs.readdirSync('data').filter(f=>/^batch-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...fs.readdirSync('data').filter(f=>/^feature-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...fs.readdirSync('data').filter(f=>/^myths-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...fs.readdirSync('data').filter(f=>/^blog-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...(fs.existsSync('data/images.js')?['data/images.js']:[])];
+const files=['data.js','data2.js','data3.js',...fs.readdirSync('data').filter(f=>/^batch-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...fs.readdirSync('data').filter(f=>/^feature-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...fs.readdirSync('data').filter(f=>/^myths-.*\.js$/.test(f)).sort().map(f=>'data/'+f),...fs.readdirSync('data').filter(f=>/^blog-.*\.js$/.test(f)).sort().map(f=>'data/'+f),'data/figures.js',...(fs.existsSync('data/images.js')?['data/images.js']:[])];
 eval(files.map(f=>fs.readFileSync(f,'utf8')).join('\n'));
 let bad=0;const err=m=>{console.log('ERROR',m);bad++};
 const ids=new Set();MS.texts.forEach(t=>{if(ids.has(t.id))err('duplicate text id '+t.id);ids.add(t.id);
@@ -22,6 +22,11 @@ console.log((MS.features||[]).length+' deep dives');
   const txt=JSON.stringify(p.body)+JSON.stringify(p.sources||[]);for(const m of txt.matchAll(/\[\[(myth|text|parallel|feature|t|author|post|library):([a-z0-9-]+)\|/g)){const k=m[1],i=m[2];const ok=k==='myth'?myths.has(i):k==='text'?ids.has(i):k==='parallel'?pids2.has(i):k==='feature'?fe.has(i):k==='t'?tr.has(i):true;if(!ok)err('post '+p.id+' bad link '+k+':'+i)}
   p.body.forEach(b=>{if(b[0]==='myths')b[1].forEach(i=>{if(!myths.has(i))err('post '+p.id+' bad myth card '+i)});if(b[0]==='docs')b[1].forEach(i=>{if(!ids.has(i))err('post '+p.id+' bad doc card '+i)})})});console.log((MS.posts||[]).length+' blog posts')}
 Object.keys(MS.images||{}).forEach(k=>{if(!ids.has(k))err('image for unknown text '+k)});console.log(Object.keys(MS.images||{}).length+' pictures');
+// Gods, heroes and reading paths
+{const my=new Set();(MS.myths||'').split('\n').forEach(l=>{const f=l.trim().split('|');if(f.length===5)my.add(f[0])});const pi=new Set(MS.parallels.map(p=>p.id)),fe=new Set(MS.features.map(f=>f.id)),go=new Set();
+ MS.figures.forEach(g=>{if(go.has(g.id))err('duplicate god '+g.id);go.add(g.id);if(!MS.traditions.find(t=>t.id===g.t))err('god '+g.id+' bad mythology');g.myths.forEach(i=>my.has(i)||err('god '+g.id+' unknown myth '+i));g.docs.forEach(i=>ids.has(i)||err('god '+g.id+' unknown document '+i));g.par.forEach(i=>pi.has(i)||err('god '+g.id+' unknown parallel '+i));g.f.forEach(i=>fe.has(i)||err('god '+g.id+' unknown story '+i));g.books.forEach(i=>MS.books[i]||err('god '+g.id+' unknown book '+i));if(!MS.figPics[g.id])err('god '+g.id+' has no picture')});
+ Object.keys(MS.figPics).forEach(k=>{if(k.startsWith('story-')?!fe.has(k.slice(6)):!go.has(k))err('picture for unknown '+k)});
+ MS.paths.forEach(p=>p.days.forEach(d=>d[1].forEach(([k,i])=>{if(!({feature:fe,god:go,myth:my,parallel:pi})[k]?.has(i))err('path '+p.id+' unknown '+k+' '+i)})));console.log(go.size+' gods and heroes, '+MS.paths.length+' reading paths')}
 // Library: no work listed twice for the same author (same title ignoring accents, punctuation and notes in brackets, or the same year with one title a longer form of the other)
 {const norm=t=>t.normalize('NFD').replace(/\p{M}/gu,'').replace(/\(.*?\)/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'');const by={};let nw=0;
  fs.readdirSync('data').filter(f=>/^lib-.*\.js$/.test(f)).sort().forEach(f=>{let cur=null;fs.readFileSync('data/'+f,'utf8').split('\n').forEach(l=>{l=l.trim();if(l[0]==='@'||l[0]==='+'){cur=l.slice(1).split('|')[0];return}

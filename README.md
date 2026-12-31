@@ -12,3 +12,9 @@ Sister site of Bible Sources (biblestruth.com) and Quran Sources (quransources.c
 ## Search pages
 
 The app is one page, so search engines saw only one address. `pages.js` (run by `build.py`, so on every deploy) writes plain pages for each mythology, document, parallel, deep dive and blog post, plus `site/sitemap.xml`. They are generated and git-ignored: never edit or commit them. A document gets its own page only when it has enough on it (`hasPage` in `pages.js`).
+
+## Gods, full stories, reading paths and fast loading (Dec 31, 2026)
+- `data/figures.js`: gods and heroes (`MS.figures`), their pictures (`MS.figPics`), books, and reading paths (`MS.paths`). App: `#gods`, `#god-zeus`, `#path`, `#path-norse-7-days`. Plain pages: `/god/zeus/`, `/path/...`. `node check.js` checks every link.
+- Full stories are deep dives: `data/feature-<id>.js`. A picture goes in `MS.figPics["story-<id>"]`.
+- `split.js` (run by `build.py`) writes a small `site/data.js` and one file per mythology in `site/d/`. In `template.html`, `needs(view, arg)` says which files a screen needs; a new screen that shows myths or document text must be added there.
+- Myth of the day: `split.js` picks 366 short myths suitable for all readers.
